@@ -60,12 +60,22 @@ always points at `@main`, so the payload channel stays open even if the catalog 
 
 ## Updating data
 
-1. Regenerate the affected country/festival files from the source (Overpass/OSM for tunnels).
-2. Update the catalog entry (`bytes`, `tunnelCount`, `bbox`, `generatedAt`, `sha256`).
-3. `node tools/validate.mjs` — must pass.
-4. Commit, push to `main`; CI validates again. Tag `data-YYYY.MM` when a snapshot is worth keeping.
+The pipeline runs **locally** — there is no CI that rebuilds payloads (GitHub Actions minutes
+are not available for the private app repo, and private-repo minutes cost money anyway). From a
+checkout of `fog-explorer` next to a clone of this repo:
 
-Never hand-edit a payload file: `sha256` is checked in CI and a mismatch fails the build.
+```bash
+node scripts/publish-data.mjs --what tunnels --countries IT,ES [--dry-run]
+node scripts/publish-data.mjs --what festivals [--update-bundle] [--dry-run]
+node scripts/publish-data.mjs --what all
+```
+
+That builds the payloads, refreshes `bytes`/`sha256`/`tunnelCount` via `tools/normalize.mjs`,
+runs `tools/validate.mjs`, and commits + pushes to this repo. Rebuilds that change nothing
+produce no commit (timestamps and field order are canonicalised).
+
+`tools/validate.mjs` also runs in CI (`.github/workflows/validate.yml`) — free, because this
+repository is public. Never hand-edit a payload file: the checksum check fails the build.
 
 ## Provenance
 
