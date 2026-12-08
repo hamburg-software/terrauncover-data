@@ -1,0 +1,23 @@
+name: validate-data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate catalogs, checksums and payloads
+        run: node tools/validate.mjs
+      - name: Repo size guard (jsDelivr limit is ~150 MB)
+        run: |
+          bytes=$(git ls-files -z | du -cb --files0-from=- | tail -1 | cut -f1)
+          echo "tracked size: $bytes bytes"
+          if [ "$bytes" -gt 140000000 ]; then echo "::error::repo approaches the jsDelivr limit"; exit 1; fi

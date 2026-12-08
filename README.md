@@ -1,0 +1,73 @@
+# TerraUncover data
+
+Static, versioned geodata for the **TerraUncover** app (offline tunnel bridging, festival layouts,
+and — planned — typical flight routes). Served through jsDelivr; the app bundles a small core and
+caches the rest on device.
+
+**Data licence: [ODbL 1.0](LICENSE-DATA)** (tunnels derive from OpenStreetMap).
+**Scripts licence: [MIT](LICENSE).**
+
+## Layout
+
+```
+tunnels/index.json          catalog of downloadable tunnel regions
+tunnels/<cc>.json           one file per ISO-3166-1 alpha-2 country (lowercase)
+festivals/index.json        festival catalog
+festivals/festival_<id>.json one layout per festival
+tools/validate.mjs          schema/size/checksum validator (run in CI)
+```
+
+Countries bundled with the app (`DE AT CH FR BE NL LU DK PL CZ`) are intentionally absent from
+`tunnels/index.json` — they ship inside the binary and are only ever updated via an app release.
+
+## URLs
+
+```
+https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/tunnels/index.json
+https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/index.json
+```
+
+`@main` is the mutable channel: a data fix reaches installed apps within the jsDelivr cache TTL
+(≈12 h) without an app release. Monthly snapshots are additionally tagged (`data-YYYY.MM`) for
+pinning, auditing and rollback:
+
+```
+https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@data-2026.12/tunnels/index.json
+```
+
+Clients must derive payload URLs from the catalog's own directory (`<catalog-dir>/<file>`), so a
+tag or branch swap needs exactly one changed URL.
+
+## Catalog fields
+
+`tunnels/index.json`
+
+| field | meaning |
+|---|---|
+| `v` | catalog format version (`1`) |
+| `attribution` | human-readable attribution (shown in the app) |
+| `regions[].id` | ISO-3166-1 alpha-2, uppercase |
+| `regions[].file` | payload filename, relative to the catalog |
+| `regions[].bytes` | exact payload size, used as a download guard |
+| `regions[].tunnelCount` | expected number of tunnels |
+| `regions[].bbox` | `[minLat, minLng, maxLat, maxLng]` |
+| `regions[].generatedAt` | `YYYY-MM-DD` of the source extraction |
+| `regions[].sha256` | payload checksum (optional for clients, mandatory here) |
+
+`festivals/index.json` carries `file`, `bytes` and `sha256` per festival instead of a hard-coded
+`url`; clients resolve the payload next to the catalog.
+
+## Updating data
+
+1. Regenerate the affected country/festival files from the source (Overpass/OSM for tunnels).
+2. Update the catalog entry (`bytes`, `tunnelCount`, `bbox`, `generatedAt`, `sha256`).
+3. `node tools/validate.mjs` — must pass.
+4. Commit, push to `main`; CI validates again. Tag `data-YYYY.MM` when a snapshot is worth keeping.
+
+Never hand-edit a payload file: `sha256` is checked in CI and a mismatch fails the build.
+
+## Provenance
+
+Contents were migrated on 2026-12-08 from the legacy secret gist
+`gist.github.com/Karl-von-Heinz/a4f087c3ef8affe9e094b42c1d8f50a7` (166 tunnel regions,
+18 festival layouts). The same payloads, unchanged, plus checksums.

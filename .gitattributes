@@ -1,0 +1,2 @@
+# Payloads are data, not source: keep diffs reviewable and avoid huge textual conflicts.
+*.json -text

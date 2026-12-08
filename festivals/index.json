@@ -1,0 +1,330 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-07",
+ "festivals": [
+  {
+   "id": "hoernerfest",
+   "name": "Hörnerfest",
+   "shortName": "Hörnerfest",
+   "city": "Brande-Hörnerkirchen",
+   "region": "Schleswig-Holstein",
+   "center": [
+    53.83505,
+    9.7393
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 8,
+   "stageCount": 2,
+   "updatedAt": "2026-12-07",
+   "file": "festival_hoernerfest.json",
+   "bytes": 2296,
+   "sha256": "4deb551ae286aa04fcc47ecc59d760869cb513816e779136dbb34787a201bf2c"
+  },
+  {
+   "id": "wacken",
+   "name": "Wacken Open Air (W:O:A)",
+   "shortName": "Wacken",
+   "city": "Wacken",
+   "region": "Schleswig-Holstein",
+   "center": [
+    54.0279,
+    9.3578
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 7,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_wacken.json",
+   "bytes": 1586,
+   "sha256": "c8aff503670c8d2f54575359e50bd568435b6d933cd53b04f7e76693bfb80108"
+  },
+  {
+   "id": "rock_am_ring",
+   "name": "Rock am Ring",
+   "shortName": "Rock am Ring",
+   "city": "Nürburg (Nürburgring)",
+   "region": "Rheinland-Pfalz",
+   "center": [
+    50.3356,
+    6.9475
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 6,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_rock_am_ring.json",
+   "bytes": 1369,
+   "sha256": "f824ca7a8eca830d390e1460e13650259543366da5ee03f2517c46010280eb3b"
+  },
+  {
+   "id": "rock_im_park",
+   "name": "Rock im Park",
+   "shortName": "Rock im Park",
+   "city": "Nürnberg",
+   "region": "Bayern",
+   "center": [
+    49.4317,
+    11.1235
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 5,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_rock_im_park.json",
+   "bytes": 1203,
+   "sha256": "ddbc571cb248a35db2113338512bd851475062b6e9c3185864cc6325141487f0"
+  },
+  {
+   "id": "hurricane",
+   "name": "Hurricane Festival",
+   "shortName": "Hurricane",
+   "city": "Scheeßel",
+   "region": "Niedersachsen",
+   "center": [
+    53.1687,
+    9.4867
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 7,
+   "stageCount": 4,
+   "updatedAt": "2026-12-07",
+   "file": "festival_hurricane.json",
+   "bytes": 1484,
+   "sha256": "15e9df5d9120820b003e8cf1d94770f404a342ea9aebe5c9ea8c7cb276aece17"
+  },
+  {
+   "id": "southside",
+   "name": "Southside Festival",
+   "shortName": "Southside",
+   "city": "Neuhausen ob Eck",
+   "region": "Baden-Württemberg",
+   "center": [
+    47.9815,
+    8.8981
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 6,
+   "stageCount": 4,
+   "updatedAt": "2026-12-07",
+   "file": "festival_southside.json",
+   "bytes": 1314,
+   "sha256": "c02525ee3b9eb760dc49d1c26bac98b7fb2a687a2c2ede2efb28697e57d77f4b"
+  },
+  {
+   "id": "summer_breeze",
+   "name": "Summer Breeze Open Air",
+   "shortName": "Summer Breeze",
+   "city": "Dinkelsbühl (Sinbronn)",
+   "region": "Bayern",
+   "center": [
+    49.0914,
+    10.3714
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 6,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_summer_breeze.json",
+   "bytes": 1368,
+   "sha256": "5c5bf0d084259d31ccb46c8cf5029f3916862dccaadc84b8fdf45570346c7de6"
+  },
+  {
+   "id": "deichbrand",
+   "name": "DEICHBRAND Festival",
+   "shortName": "Deichbrand",
+   "city": "Cuxhaven / Nordholz",
+   "region": "Niedersachsen",
+   "center": [
+    53.7675,
+    8.6586
+   ],
+   "typicalMonth": "Juli",
+   "zoneCount": 5,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_deichbrand.json",
+   "bytes": 1172,
+   "sha256": "ab9f0a4bbb82cef887c8e890b88408a1e6cad8ef9199ae7704708552500813ec"
+  },
+  {
+   "id": "fusion",
+   "name": "Fusion Festival",
+   "shortName": "Fusion",
+   "city": "Lärz (Müritz Airpark)",
+   "region": "Mecklenburg-Vorpommern",
+   "center": [
+    53.3079,
+    12.7429
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 6,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_fusion.json",
+   "bytes": 1407,
+   "sha256": "6069d631f5813f95bb98b5bedd635a33cd290c2e2632bc227baf692b82b13f84"
+  },
+  {
+   "id": "highfield",
+   "name": "Highfield Festival",
+   "shortName": "Highfield",
+   "city": "Großpösna (Störmthaler See)",
+   "region": "Sachsen",
+   "center": [
+    51.2408,
+    12.4525
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 4,
+   "stageCount": 2,
+   "updatedAt": "2026-12-07",
+   "file": "festival_highfield.json",
+   "bytes": 1033,
+   "sha256": "a9c309d722783bea544b4eb31b44b7f8bc6ad3a550de488eed9c92c8a687a2bf"
+  },
+  {
+   "id": "mera_luna",
+   "name": "M'era Luna Festival",
+   "shortName": "M'era Luna",
+   "city": "Hildesheim-Drispenstedt",
+   "region": "Niedersachsen",
+   "center": [
+    52.1795,
+    9.9462
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 5,
+   "stageCount": 2,
+   "updatedAt": "2026-12-07",
+   "file": "festival_mera_luna.json",
+   "bytes": 1196,
+   "sha256": "0b6bc677a9f045cd77d622ad0af6a7a04b89b8a47914bd3a670d38cc0f15e5f5"
+  },
+  {
+   "id": "parookaville",
+   "name": "PAROOKAVILLE",
+   "shortName": "Parookaville",
+   "city": "Weeze (Airport)",
+   "region": "Nordrhein-Westfalen",
+   "center": [
+    51.6024,
+    6.1422
+   ],
+   "typicalMonth": "Juli",
+   "zoneCount": 5,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_parookaville.json",
+   "bytes": 1155,
+   "sha256": "bc8a9c0cb4223ad3f35daabce1f5042645cc64f66537302ca2b78d9417f4e5a4"
+  },
+  {
+   "id": "airbeat_one",
+   "name": "Airbeat One",
+   "shortName": "Airbeat One",
+   "city": "Neustadt-Glewe",
+   "region": "Mecklenburg-Vorpommern",
+   "center": [
+    53.3635,
+    11.6132
+   ],
+   "typicalMonth": "Juli",
+   "zoneCount": 5,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_airbeat_one.json",
+   "bytes": 1187,
+   "sha256": "62c7dc78f1d8b711be2c22c447f9378cfb75b6f3891008f5c733f73ef4066b4c"
+  },
+  {
+   "id": "nature_one",
+   "name": "NATURE ONE",
+   "shortName": "Nature One",
+   "city": "Kastellaun (Pydna)",
+   "region": "Rheinland-Pfalz",
+   "center": [
+    50.0493,
+    7.4239
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 5,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_nature_one.json",
+   "bytes": 1174,
+   "sha256": "d6149a5a8f3bb5d41bf54a95a3b2284d9d13bd03f5a2ba55da59f3034c66d776"
+  },
+  {
+   "id": "full_force",
+   "name": "Full Force Festival",
+   "shortName": "Full Force",
+   "city": "Gräfenhainichen (Ferropolis)",
+   "region": "Sachsen-Anhalt",
+   "center": [
+    51.7544,
+    12.4488
+   ],
+   "typicalMonth": "Juni",
+   "zoneCount": 5,
+   "stageCount": 3,
+   "updatedAt": "2026-12-07",
+   "file": "festival_full_force.json",
+   "bytes": 1236,
+   "sha256": "dd1a895aca23edcf1a894c2d79d56e307263b23b7bedc4c4669ea4df94301d5e"
+  },
+  {
+   "id": "splash",
+   "name": "splash! Festival",
+   "shortName": "splash!",
+   "city": "Gräfenhainichen (Ferropolis)",
+   "region": "Sachsen-Anhalt",
+   "center": [
+    51.7544,
+    12.4488
+   ],
+   "typicalMonth": "Juli",
+   "zoneCount": 4,
+   "stageCount": 2,
+   "updatedAt": "2026-12-07",
+   "file": "festival_splash.json",
+   "bytes": 1035,
+   "sha256": "7208b1eda4121528796456f6fcec91df73a597a898717220a0c8f0a993c33686"
+  },
+  {
+   "id": "reload",
+   "name": "Reload Festival",
+   "shortName": "Reload",
+   "city": "Sulingen",
+   "region": "Niedersachsen",
+   "center": [
+    52.6889,
+    8.8035
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 4,
+   "stageCount": 2,
+   "updatedAt": "2026-12-07",
+   "file": "festival_reload.json",
+   "bytes": 997,
+   "sha256": "57c9cd245f9dfc55d7dae153af9386916d5b6c78f7ae4be75ad2c6b36a0401a0"
+  },
+  {
+   "id": "taubertal",
+   "name": "Taubertal-Festival",
+   "shortName": "Taubertal",
+   "city": "Rothenburg ob der Tauber",
+   "region": "Bayern",
+   "center": [
+    49.3739,
+    10.1728
+   ],
+   "typicalMonth": "August",
+   "zoneCount": 4,
+   "stageCount": 2,
+   "updatedAt": "2026-12-07",
+   "file": "festival_taubertal.json",
+   "bytes": 1062,
+   "sha256": "ef4815e79b5d4769c49de833235206d6aa9cc71bb5a82510312ae9f4caf174e8"
+  }
+ ]
+}

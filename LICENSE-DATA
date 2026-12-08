@@ -1,0 +1,22 @@
+Open Database License (ODbL) v1.0 — Datenlizenz
+
+Alle Daten in diesem Repository (Verzeichnisse `tunnels/` und `festivals/`, einschließlich der
+Katalogdateien) stehen unter der Open Database License (ODbL) v1.0.
+
+Vollständiger Lizenztext: https://opendatacommons.org/licenses/odbl/1-0/
+Human-readable summary:  https://opendatacommons.org/licenses/odbl/summary/
+
+Kurz zusammengefasst verpflichtet die ODbL dazu:
+
+1. **Attribution** — jede öffentliche Nutzung muss die Quelle nennen
+   ("© OpenStreetMap-Mitwirkende, ODbL" sowie dieses Repository).
+2. **Share-Alike** — abgeleitete Datenbanken müssen wieder unter der ODbL stehen. Die App selbst
+   (Code) bleibt davon unberührt; betroffen sind nur abgeleitete Datensätze.
+3. **Keep open** — wer die Daten weiterverbreitet, muss die Lizenzbedingungen weitergeben.
+
+Quellen der Inhalte:
+
+- `tunnels/*.json` — abgeleitet aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL 1.0).
+- `festivals/*.json` — eigene Erhebung (Layouts, Bühnen, Campgrounds, Zonen).
+
+Die Skripte und Workflows (`.github/`, `tools/`) stehen unter der MIT-Lizenz, siehe LICENSE.
