@@ -10,6 +10,31 @@ import { createHash } from 'node:crypto';
 import { dirname, resolve, basename } from 'node:path';
 
 const [mode, ...paths] = process.argv.slice(2);
+
+// Stable key order + canonical comparison, so a rebuild of unchanged data is byte-identical.
+const FIELD_ORDER = ['id', 'name', 'shortName', 'city', 'region', 'center', 'typicalMonth',
+  'zoneCount', 'stageCount', 'updatedAt', 'file', 'bytes', 'sha256', 'url'];
+function orderedEntry(entry) {
+  const out = {};
+  for (const k of FIELD_ORDER) if (k in entry) out[k] = entry[k];
+  for (const k of Object.keys(entry).sort()) if (!(k in out)) out[k] = entry[k];
+  return out;
+}
+function canon(value) {
+  if (Array.isArray(value)) return '[' + value.map(canon).join(',') + ']';
+  if (value && typeof value === 'object') {
+    return '{' + Object.keys(value).sort().map((k) => JSON.stringify(k) + ':' + canon(value[k])).join(',') + '}';
+  }
+  return JSON.stringify(value);
+}
+const TUNNEL_FIELD_ORDER = ['id', 'name', 'continent', 'file', 'bytes', 'tunnelCount', 'bbox',
+  'generatedAt', 'sha256'];
+function orderedTunnel(entry) {
+  const out = {};
+  for (const k of TUNNEL_FIELD_ORDER) if (k in entry) out[k] = entry[k];
+  for (const k of Object.keys(entry).sort()) if (!(k in out)) out[k] = entry[k];
+  return out;
+}
 const PUBLIC_BASE = 'https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main';
 
 if (mode === 'tunnels' && paths[0]) {
@@ -32,6 +57,7 @@ if (mode === 'tunnels' && paths[0]) {
     region.sha256 = sha;
     region.tunnelCount = tunnelCount;
   }
+  cat.regions = (cat.regions ?? []).map(orderedTunnel);
   writeFileSync(catalogPath, JSON.stringify(cat, null, 1));
   console.log(`tunnels: ${cat.regions.length} regions, ${updated} entries refreshed`);
 } else if (mode === 'festivals' && paths[0] && paths[1]) {
@@ -49,17 +75,41 @@ if (mode === 'tunnels' && paths[0]) {
     }
     const buf = readFileSync(abs);
     const copyTarget = resolve(outDir, file);
-    if (copyTarget !== abs) writeFileSync(copyTarget, buf);
-    return {
+    // The builder stamps today's date on every run; keep the published `updatedAt` when the
+    // actual layout did not change, so a rebuild of unchanged data produces no commit.
+    let payload = JSON.parse(buf.toString('utf8'));
+    if (existsSync(copyTarget)) {
+      try {
+        const prev = JSON.parse(readFileSync(copyTarget, 'utf8'));
+        const strip = (o) => JSON.stringify({ ...o, updatedAt: null });
+        if (prev.updatedAt && strip(prev) === strip(payload)) payload = { ...payload, updatedAt: prev.updatedAt };
+      } catch {
+        // unreadable old payload: fall through and publish the new one
+      }
+    }
+    const outBuf = Buffer.from(JSON.stringify(payload));
+    if (copyTarget !== abs) writeFileSync(copyTarget, outBuf);
+    return orderedEntry({
       ...f,
       id,
       file,
-      bytes: buf.length,
-      sha256: createHash('sha256').update(buf).digest('hex'),
+      updatedAt: payload.updatedAt ?? f.updatedAt,
+      bytes: outBuf.length,
+      sha256: createHash('sha256').update(outBuf).digest('hex'),
       url: `${PUBLIC_BASE}/festivals/${file}`,
-    };
+    });
   });
-  const out = { version: 1, generatedAt: src.generatedAt, festivals };
+  // Keep the catalog timestamp stable when the entry list itself did not change.
+  let generatedAt = src.generatedAt;
+  if (existsSync(outPath)) {
+    try {
+      const prev = JSON.parse(readFileSync(outPath, 'utf8'));
+      if (canon(prev.festivals) === canon(festivals) && prev.generatedAt) generatedAt = prev.generatedAt;
+    } catch {
+      // ignore a broken previous catalog
+    }
+  }
+  const out = { version: 1, generatedAt, festivals };
   writeFileSync(outPath, JSON.stringify(out, null, 1));
   console.log(`festivals: ${festivals.length} entries written to ${basename(outPath)}`);
 } else {
