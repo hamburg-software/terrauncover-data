@@ -54,8 +54,9 @@ tag or branch swap needs exactly one changed URL.
 | `regions[].generatedAt` | `YYYY-MM-DD` of the source extraction |
 | `regions[].sha256` | payload checksum (optional for clients, mandatory here) |
 
-`festivals/index.json` carries `file`, `bytes` and `sha256` per festival instead of a hard-coded
-`url`; clients resolve the payload next to the catalog.
+`festivals/index.json` carries `file`, `bytes`, `sha256` and a compatibility `url` per festival.
+The `url` is kept because shipped clients (≤ 4.7.x) download that absolute address directly; it
+always points at `@main`, so the payload channel stays open even if the catalog host changes.
 
 ## Updating data
 

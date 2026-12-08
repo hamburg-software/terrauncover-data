@@ -14,6 +14,7 @@ const abs = (p) => resolve(root, p);
 // sha256 is exact; tunnelCount only has to be plausible.
 const MAX_PAYLOAD_BYTES = 35 * 1024 * 1024; // matches the client-side download guard
 const MAX_CATALOG_BYTES = 2 * 1024 * 1024;
+const FESTIVAL_URL_PREFIX = 'https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/';
 
 function loadCatalog(rel, maxBytes) {
   const p = abs(rel);
@@ -99,7 +100,12 @@ if (fest) {
     ids.add(f.id);
     const expected = `festival_${f.id}.json`;
     if (f.file !== expected) fail(`${festRel}: ${f.id} file must be ${expected}`);
-    if (f.url !== undefined) fail(`${festRel}: ${f.id} must not hard-code a url (clients resolve file next to the catalog)`);
+    // Clients (up to the 4.7.x line) consume an absolute url; it must point at this repo's
+    // @main branch so a tag bump or host move never strands installed apps.
+    if (typeof f.url !== 'string' || !f.url.startsWith(FESTIVAL_URL_PREFIX))
+      fail(`${festRel}: ${f.id} url must start with ${FESTIVAL_URL_PREFIX}`);
+    else if (!f.url.endsWith(`/festivals/${expected}`))
+      fail(`${festRel}: ${f.id} url does not match its file name`);
     checkPayload(`festivals/${f.file}`, f, 'festival');
   }
 }

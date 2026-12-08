@@ -18,7 +18,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_hoernerfest.json",
    "bytes": 2296,
-   "sha256": "4deb551ae286aa04fcc47ecc59d760869cb513816e779136dbb34787a201bf2c"
+   "sha256": "4deb551ae286aa04fcc47ecc59d760869cb513816e779136dbb34787a201bf2c",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_hoernerfest.json"
   },
   {
    "id": "wacken",
@@ -36,7 +37,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_wacken.json",
    "bytes": 1586,
-   "sha256": "c8aff503670c8d2f54575359e50bd568435b6d933cd53b04f7e76693bfb80108"
+   "sha256": "c8aff503670c8d2f54575359e50bd568435b6d933cd53b04f7e76693bfb80108",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_wacken.json"
   },
   {
    "id": "rock_am_ring",
@@ -54,7 +56,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_rock_am_ring.json",
    "bytes": 1369,
-   "sha256": "f824ca7a8eca830d390e1460e13650259543366da5ee03f2517c46010280eb3b"
+   "sha256": "f824ca7a8eca830d390e1460e13650259543366da5ee03f2517c46010280eb3b",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rock_am_ring.json"
   },
   {
    "id": "rock_im_park",
@@ -72,7 +75,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_rock_im_park.json",
    "bytes": 1203,
-   "sha256": "ddbc571cb248a35db2113338512bd851475062b6e9c3185864cc6325141487f0"
+   "sha256": "ddbc571cb248a35db2113338512bd851475062b6e9c3185864cc6325141487f0",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rock_im_park.json"
   },
   {
    "id": "hurricane",
@@ -90,7 +94,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_hurricane.json",
    "bytes": 1484,
-   "sha256": "15e9df5d9120820b003e8cf1d94770f404a342ea9aebe5c9ea8c7cb276aece17"
+   "sha256": "15e9df5d9120820b003e8cf1d94770f404a342ea9aebe5c9ea8c7cb276aece17",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_hurricane.json"
   },
   {
    "id": "southside",
@@ -108,7 +113,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_southside.json",
    "bytes": 1314,
-   "sha256": "c02525ee3b9eb760dc49d1c26bac98b7fb2a687a2c2ede2efb28697e57d77f4b"
+   "sha256": "c02525ee3b9eb760dc49d1c26bac98b7fb2a687a2c2ede2efb28697e57d77f4b",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_southside.json"
   },
   {
    "id": "summer_breeze",
@@ -126,7 +132,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_summer_breeze.json",
    "bytes": 1368,
-   "sha256": "5c5bf0d084259d31ccb46c8cf5029f3916862dccaadc84b8fdf45570346c7de6"
+   "sha256": "5c5bf0d084259d31ccb46c8cf5029f3916862dccaadc84b8fdf45570346c7de6",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_summer_breeze.json"
   },
   {
    "id": "deichbrand",
@@ -144,7 +151,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_deichbrand.json",
    "bytes": 1172,
-   "sha256": "ab9f0a4bbb82cef887c8e890b88408a1e6cad8ef9199ae7704708552500813ec"
+   "sha256": "ab9f0a4bbb82cef887c8e890b88408a1e6cad8ef9199ae7704708552500813ec",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_deichbrand.json"
   },
   {
    "id": "fusion",
@@ -162,7 +170,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_fusion.json",
    "bytes": 1407,
-   "sha256": "6069d631f5813f95bb98b5bedd635a33cd290c2e2632bc227baf692b82b13f84"
+   "sha256": "6069d631f5813f95bb98b5bedd635a33cd290c2e2632bc227baf692b82b13f84",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_fusion.json"
   },
   {
    "id": "highfield",
@@ -180,7 +189,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_highfield.json",
    "bytes": 1033,
-   "sha256": "a9c309d722783bea544b4eb31b44b7f8bc6ad3a550de488eed9c92c8a687a2bf"
+   "sha256": "a9c309d722783bea544b4eb31b44b7f8bc6ad3a550de488eed9c92c8a687a2bf",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_highfield.json"
   },
   {
    "id": "mera_luna",
@@ -198,7 +208,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_mera_luna.json",
    "bytes": 1196,
-   "sha256": "0b6bc677a9f045cd77d622ad0af6a7a04b89b8a47914bd3a670d38cc0f15e5f5"
+   "sha256": "0b6bc677a9f045cd77d622ad0af6a7a04b89b8a47914bd3a670d38cc0f15e5f5",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_mera_luna.json"
   },
   {
    "id": "parookaville",
@@ -216,7 +227,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_parookaville.json",
    "bytes": 1155,
-   "sha256": "bc8a9c0cb4223ad3f35daabce1f5042645cc64f66537302ca2b78d9417f4e5a4"
+   "sha256": "bc8a9c0cb4223ad3f35daabce1f5042645cc64f66537302ca2b78d9417f4e5a4",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_parookaville.json"
   },
   {
    "id": "airbeat_one",
@@ -234,7 +246,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_airbeat_one.json",
    "bytes": 1187,
-   "sha256": "62c7dc78f1d8b711be2c22c447f9378cfb75b6f3891008f5c733f73ef4066b4c"
+   "sha256": "62c7dc78f1d8b711be2c22c447f9378cfb75b6f3891008f5c733f73ef4066b4c",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_airbeat_one.json"
   },
   {
    "id": "nature_one",
@@ -252,7 +265,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_nature_one.json",
    "bytes": 1174,
-   "sha256": "d6149a5a8f3bb5d41bf54a95a3b2284d9d13bd03f5a2ba55da59f3034c66d776"
+   "sha256": "d6149a5a8f3bb5d41bf54a95a3b2284d9d13bd03f5a2ba55da59f3034c66d776",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_nature_one.json"
   },
   {
    "id": "full_force",
@@ -270,7 +284,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_full_force.json",
    "bytes": 1236,
-   "sha256": "dd1a895aca23edcf1a894c2d79d56e307263b23b7bedc4c4669ea4df94301d5e"
+   "sha256": "dd1a895aca23edcf1a894c2d79d56e307263b23b7bedc4c4669ea4df94301d5e",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_full_force.json"
   },
   {
    "id": "splash",
@@ -288,7 +303,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_splash.json",
    "bytes": 1035,
-   "sha256": "7208b1eda4121528796456f6fcec91df73a597a898717220a0c8f0a993c33686"
+   "sha256": "7208b1eda4121528796456f6fcec91df73a597a898717220a0c8f0a993c33686",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_splash.json"
   },
   {
    "id": "reload",
@@ -306,7 +322,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_reload.json",
    "bytes": 997,
-   "sha256": "57c9cd245f9dfc55d7dae153af9386916d5b6c78f7ae4be75ad2c6b36a0401a0"
+   "sha256": "57c9cd245f9dfc55d7dae153af9386916d5b6c78f7ae4be75ad2c6b36a0401a0",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_reload.json"
   },
   {
    "id": "taubertal",
@@ -324,7 +341,8 @@
    "updatedAt": "2026-12-07",
    "file": "festival_taubertal.json",
    "bytes": 1062,
-   "sha256": "ef4815e79b5d4769c49de833235206d6aa9cc71bb5a82510312ae9f4caf174e8"
+   "sha256": "ef4815e79b5d4769c49de833235206d6aa9cc71bb5a82510312ae9f4caf174e8",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_taubertal.json"
   }
  ]
 }
