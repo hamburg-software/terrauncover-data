@@ -7,64 +7,64 @@
    "name": "Afghanistan",
    "continent": "AS",
    "file": "af.json",
-   "bytes": 676,
-   "tunnelCount": 13,
+   "bytes": 618,
+   "tunnelCount": 12,
    "bbox": [
     68.4074,
     34.4516,
-    70.6613,
-    38.3565
+    70.3621,
+    37.8568
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e79a1506ece3953e114be43516b8578b0cd01b57c9dd33eab064efba4d9854d1"
+   "generatedAt": "2026-12-08",
+   "sha256": "883f45164dafda6569d3fa0818433729e078e06bd3e194f4a4291ca1a868afd9"
   },
   {
    "id": "EG",
    "name": "Ägypten",
    "continent": "AF",
    "file": "eg.json",
-   "bytes": 17955,
-   "tunnelCount": 291,
+   "bytes": 17563,
+   "tunnelCount": 290,
    "bbox": [
     28.9517,
     22.3371,
     34.4312,
     31.2461
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "ad3baf1ef77401a5f4d4361118674b9e17c1600c8b657e401b3a2255ac15a5b8"
+   "generatedAt": "2026-12-08",
+   "sha256": "893fe65b49e49d308cea0c6eb36f89bcf22d966cb1647cbf040731144e11713b"
   },
   {
    "id": "AL",
    "name": "Albanien",
    "continent": "EU",
    "file": "al.json",
-   "bytes": 4506,
-   "tunnelCount": 74,
+   "bytes": 4608,
+   "tunnelCount": 76,
    "bbox": [
     19.3076,
     40.0586,
     20.6345,
     42.1087
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e34a2c82a55665563b42e0f3fe6fa3fceadfbcd94c5612df3d12a06a8ae4f452"
+   "generatedAt": "2026-12-08",
+   "sha256": "1e3332fe6d3cdc687283da2abfffe7812cc5ab2a3960806fda1cb78db1dd89bb"
   },
   {
    "id": "DZ",
    "name": "Algerien",
    "continent": "AF",
    "file": "dz.json",
-   "bytes": 19225,
-   "tunnelCount": 356,
+   "bytes": 19515,
+   "tunnelCount": 362,
    "bbox": [
     -1.9274,
     24.0285,
     8.4357,
     36.8968
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "b582c6a246a39602ef3da90aac41e1d1fdaceadbc0b2a2dc58071ef2173d136d"
+   "generatedAt": "2026-12-08",
+   "sha256": "1bb861f76980bfb9f00a2316b2d808756d143d64d206c423bd2fb8c499a88f59"
   },
   {
    "id": "AD",
@@ -95,24 +95,19 @@
     13.5191,
     -8.897
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "2b02ecd19beccedc2a5735417a2d4cb9b048cbb6bb4400c8ae140faf8d37b68e"
+   "generatedAt": "2026-12-08",
+   "sha256": "e846692f36632e23c4e58caa7bb416e54f6b8e206c905716e7fd71dd5bde651b"
   },
   {
    "id": "AG",
    "name": "Antigua und Barbuda",
    "continent": "NA",
    "file": "ag.json",
-   "bytes": 154,
-   "tunnelCount": 1,
-   "bbox": [
-    -62.1955,
-    16.7909,
-    -62.1955,
-    16.7917
-   ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e1d1c0e290b229912db9258af581edd7fd0d93bd480e4115f38fe167cad76e9e"
+   "bytes": 98,
+   "tunnelCount": 0,
+   "bbox": null,
+   "generatedAt": "2026-12-08",
+   "sha256": "bf03470e05261c1909c2d8ece116ea01875c1a98ec60dbc35983890c3bfa6c63"
   },
   {
    "id": "GQ",
@@ -135,48 +130,48 @@
    "name": "Argentinien",
    "continent": "SA",
    "file": "ar.json",
-   "bytes": 20736,
-   "tunnelCount": 250,
+   "bytes": 20850,
+   "tunnelCount": 248,
    "bbox": [
     -70.5974,
     -46.4546,
     -55.766,
-    -22.2042
+    -24.2783
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "986449e8eaa4ed1bbba45e0a051f60480449b094a70bd020234e01003bcf5cb5"
+   "generatedAt": "2026-12-08",
+   "sha256": "422e722467d5390284727b09351d9e4b12b2d2bac2c45a3e098b2900daaf8acc"
   },
   {
    "id": "AM",
    "name": "Armenien",
    "continent": "AS",
    "file": "am.json",
-   "bytes": 4087,
-   "tunnelCount": 67,
+   "bytes": 4452,
+   "tunnelCount": 72,
    "bbox": [
     43.886,
-    40.0349,
-    45.149,
+    38.8899,
+    46.4403,
     41.1448
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "bf4715439e215e2f45db4f2eeb7eae96bd362e200bba1c4339957afbab892550"
+   "generatedAt": "2026-12-08",
+   "sha256": "112c1007bbfc86a48ef7ee761bd4d4b5f605c945993ee1b8241d3ecb59270264"
   },
   {
    "id": "AZ",
    "name": "Aserbaidschan",
    "continent": "AS",
    "file": "az.json",
-   "bytes": 9089,
-   "tunnelCount": 116,
+   "bytes": 9106,
+   "tunnelCount": 119,
    "bbox": [
     45.4009,
-    38.4412,
+    38.8768,
     50.0506,
     41.6373
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "36f947af1813365ceb08998989d553d452498202ff8e06006aca9b8b6c5f61c8"
+   "generatedAt": "2026-12-08",
+   "sha256": "c83f81902b02c3388f4f0af4ea8a7eaeb7bc93e4ee706faad2332074d505245a"
   },
   {
    "id": "ET",
@@ -191,24 +186,24 @@
     39.9968,
     13.3561
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "9602216e54ac7a5e7c75f1e2e062f74516b0dc360a0fc756450b9d7145582f17"
+   "generatedAt": "2026-12-08",
+   "sha256": "9080ca723d04dd8e9e89e4efb8de1b54d01d8d59404ee396b7109a2fcc1c5660"
   },
   {
    "id": "AU",
    "name": "Australien",
    "continent": "OC",
    "file": "au.json",
-   "bytes": 97330,
-   "tunnelCount": 1088,
+   "bytes": 99253,
+   "tunnelCount": 1113,
    "bbox": [
     114.5854,
     -42.9764,
     153.5488,
     -12.3901
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "398b1d206ef4cda3319a35b8a02e863981b296ff0e811c2ab412e34d7f555a25"
+   "generatedAt": "2026-12-08",
+   "sha256": "64f77d507d33dcb1e0368ebc898e5dc20b54f4b63783aaf4067c1af783036ca9"
   },
   {
    "id": "BS",
@@ -223,56 +218,56 @@
     -77.3205,
     25.0854
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "47dcdbd9541ca470801b202d05a66c69c92c0437755e95363b2897bc7ce98688"
+   "generatedAt": "2026-12-08",
+   "sha256": "129b2750be221347cfe2b93d2f4a4291db01d8cde214f48cf23b05f4973a32e6"
   },
   {
    "id": "BH",
    "name": "Bahrain",
    "continent": "AS",
    "file": "bh.json",
-   "bytes": 449,
+   "bytes": 424,
    "tunnelCount": 11,
    "bbox": [
     50.5071,
     26.0974,
-    50.6031,
+    50.603,
     26.2172
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "77acde419b69b0052ae987fdf5ca6b40479e907bd255d56f16819bbf0f14de50"
+   "generatedAt": "2026-12-08",
+   "sha256": "2adae37946d4a8640ae221462a4a76614ae4f05ae86ccbcba6bbe86bdedc9623"
   },
   {
    "id": "BD",
    "name": "Bangladesch",
    "continent": "AS",
    "file": "bd.json",
-   "bytes": 1078,
-   "tunnelCount": 16,
+   "bytes": 947,
+   "tunnelCount": 11,
    "bbox": [
     89.8434,
     21.4286,
     92.4532,
     24.9291
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "f742fe0e46a9274fbef9f2b104aa0133ab16de4c979af2bbe2401d1745609f5e"
+   "generatedAt": "2026-12-08",
+   "sha256": "1f6d7f7a59566ffe5d2fa2f4f80d1d1b7e37956d87a2977975736d3583eba565"
   },
   {
    "id": "BY",
    "name": "Belarus",
    "continent": "EU",
    "file": "by.json",
-   "bytes": 12910,
-   "tunnelCount": 143,
+   "bytes": 13792,
+   "tunnelCount": 150,
    "bbox": [
     23.6593,
     52.0768,
     30.9969,
     55.5059
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8b5ad6d1ee260778d865c09d4c8c15dc6eecddc4003d23aec4b4db2ce2c3b336"
+   "generatedAt": "2026-12-08",
+   "sha256": "f8375ead70ab6e16b25dbedf8e68675f1a502a5292959ea45a9302c924076f37"
   },
   {
    "id": "BZ",
@@ -287,40 +282,40 @@
     -88.6531,
     17.2038
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "d55afbe393506dd17040c6525fd565fabe3c7900e48dfed6dbcf6b1429713296"
+   "generatedAt": "2026-12-08",
+   "sha256": "0578feccec428621843c2b0b5f04c63c1c9e173c907bbc95110ed9b6d5fd3b50"
   },
   {
    "id": "BT",
    "name": "Bhutan",
    "continent": "AS",
    "file": "bt.json",
-   "bytes": 298,
-   "tunnelCount": 2,
+   "bytes": 207,
+   "tunnelCount": 1,
    "bbox": [
     89.943,
     27.3087,
-    91.2617,
-    28.0763
+    89.9548,
+    27.3172
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "96f3ce4a7b0808b2c6f46030abebaedb81abc4afddb6b044efe4dc43c6146aff"
+   "generatedAt": "2026-12-08",
+   "sha256": "72eae276168e2b5ec91b41a6ea930911387923014508276c8429fb04a1a7e365"
   },
   {
    "id": "BO",
    "name": "Bolivien",
    "continent": "SA",
    "file": "bo.json",
-   "bytes": 3066,
-   "tunnelCount": 62,
+   "bytes": 3321,
+   "tunnelCount": 65,
    "bbox": [
     -68.1373,
     -22.715,
     -63.1667,
     -16.2134
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "02d853cb65a2024b31efcacdd27c58543c760a40e8bbf5ac068b15924876f274"
+   "generatedAt": "2026-12-08",
+   "sha256": "8cfe773aa9e26caeafe096d7324680d0ebe8681e65860b7261ee613a1d1192ae"
   },
   {
    "id": "BA",
@@ -359,16 +354,16 @@
    "name": "Brasilien",
    "continent": "SA",
    "file": "br.json",
-   "bytes": 89592,
-   "tunnelCount": 1263,
+   "bytes": 89622,
+   "tunnelCount": 1276,
    "bbox": [
     -60.0485,
     -31.8644,
     -34.8827,
     -1.3549
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "a9e431d9d077de87cb014e2d30dea2857d926ae552e8879fe3b9cd65b8501588"
+   "generatedAt": "2026-12-08",
+   "sha256": "e1539d3da4599b2418c3733854f29b2011a91f2b371b38ecd8cb5d57c1ab3e08"
   },
   {
    "id": "BN",
@@ -383,15 +378,15 @@
     114.9382,
     4.9212
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "fdd90e35b3664433a789f7f4077c4df1ae91c99645e09f71619ea2e9f565e6fd"
+   "generatedAt": "2026-12-08",
+   "sha256": "2eae821bf9ced3957c9a6efc22511e3d9017ea3a4a8f322ce339688b0cb5fff3"
   },
   {
    "id": "BG",
    "name": "Bulgarien",
    "continent": "EU",
    "file": "bg.json",
-   "bytes": 28225,
+   "bytes": 28233,
    "tunnelCount": 360,
    "bbox": [
     22.5272,
@@ -399,8 +394,8 @@
     27.9229,
     43.8652
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "cd747bf0e4a9e221405bfcbc43f3fec4c6dc60208832442a1d5d26f2179d66e7"
+   "generatedAt": "2026-12-08",
+   "sha256": "d4ce9db1e1d46d89322fec8f1ed6a2f3daf7a17c4e05cbd428e9b8f937770d1f"
   },
   {
    "id": "BF",
@@ -423,32 +418,32 @@
    "name": "Chile",
    "continent": "SA",
    "file": "cl.json",
-   "bytes": 47719,
-   "tunnelCount": 391,
+   "bytes": 48642,
+   "tunnelCount": 400,
    "bbox": [
-    -73.6426,
+    -73.7651,
     -45.4979,
     -68.2255,
     -18.2454
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7dcd0dfda6f9ab37c52010bcff2a69b4b9f1f5a689b142a894836b9d3ad8c5b2"
+   "generatedAt": "2026-12-08",
+   "sha256": "b614e6093daeefdbfaa2a0ea8b910ce6bd19231dcf2fec84d5b4fd6423eb7cb6"
   },
   {
    "id": "CN",
    "name": "China",
    "continent": "AS",
    "file": "cn.json",
-   "bytes": 5106958,
-   "tunnelCount": 72726,
+   "bytes": 5339221,
+   "tunnelCount": 75215,
    "bbox": [
     73.9611,
-    18.204,
+    18.2012,
     132.1962,
     52.9586
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "405946535a94dfe8f3cf32cda710d6695eaee6b792e118fbf16eb02fe9a157ab"
+   "generatedAt": "2026-12-08",
+   "sha256": "922df2eb6ee3f639142aa376163b4d66d70aff40c5be6bd54469770efb8ef545"
   },
   {
    "id": "CR",
@@ -463,8 +458,8 @@
     -83.9446,
     10.9413
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "93f97a60cb5cb8e4d5d78820cb51a9dd0d4d8b7ba23141d7b9e08381b9496745"
+   "generatedAt": "2026-12-08",
+   "sha256": "03f047e292e7a51dee968cf4f1657a870a92a4e02e54abfc63ede6f9aeb2290b"
   },
   {
    "id": "CI",
@@ -490,13 +485,13 @@
    "bytes": 3429,
    "tunnelCount": 35,
    "bbox": [
-    -70.8348,
+    -70.8347,
     18.444,
     -68.5544,
     19.6383
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "68251d69b8f7881bcd3f929f061d00c00699e377da061d59dca89e06e40a46fa"
+   "generatedAt": "2026-12-08",
+   "sha256": "2fd78ebd0a14e4aa234ccdacb7d82105e58b9fa1c7e653475378d4521e03b073"
   },
   {
    "id": "DJ",
@@ -519,32 +514,32 @@
    "name": "Ecuador",
    "continent": "SA",
    "file": "ec.json",
-   "bytes": 10098,
-   "tunnelCount": 121,
+   "bytes": 9581,
+   "tunnelCount": 120,
    "bbox": [
     -90.4245,
     -3.9943,
     -78.1466,
     0.3961
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "9fc4f51e026fcd596c2abf9ad5466d9005f98f8b3091038089cbac050dfc5ffa"
+   "generatedAt": "2026-12-08",
+   "sha256": "09c9df941a931d2a8226fa9ef565d49e32647ec0d792efcc9aec406e7dfa54cd"
   },
   {
    "id": "SV",
    "name": "El Salvador",
    "continent": "NA",
    "file": "sv.json",
-   "bytes": 939,
-   "tunnelCount": 20,
+   "bytes": 978,
+   "tunnelCount": 21,
    "bbox": [
     -89.5756,
     13.4985,
     -89.1173,
     13.79
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "f06fcf84275dc796b6058445de5107650d0e125cad4798be9253073954ab8aba"
+   "generatedAt": "2026-12-08",
+   "sha256": "6154d7fa9fd8fcf8bf34e3a40f941adfd3512af2c8bdfe411ec567258f64d955"
   },
   {
    "id": "ER",
@@ -559,24 +554,24 @@
     39.1478,
     15.6086
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "bbf73c904eab35477c17a65ed04e034f47837f71df463d8d93abd8ea8fd246e2"
+   "generatedAt": "2026-12-08",
+   "sha256": "324f746ae9cb85bfeb37bf83e851bc438ab71d154601e3716ba127e676dee6c8"
   },
   {
    "id": "EE",
    "name": "Estland",
    "continent": "EU",
    "file": "ee.json",
-   "bytes": 2260,
-   "tunnelCount": 45,
+   "bytes": 2382,
+   "tunnelCount": 47,
    "bbox": [
     24.3771,
     58.3668,
     28.1904,
     59.4885
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7e1a9b193a214df95341c0f912b10c569dddbd5758fbf6b48195b727a91a9d86"
+   "generatedAt": "2026-12-08",
+   "sha256": "6e9a12a1f2797fef4a658e9fcea1a9c70d379ca68cb6e689f8cd88f9286a6c1c"
   },
   {
    "id": "SZ",
@@ -591,24 +586,24 @@
     31.3886,
     -26.3252
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e157f9e434d47aa687d41999cef68d0a78908b23f52a08c9585566552b9af380"
+   "generatedAt": "2026-12-08",
+   "sha256": "4302ea280d5c4a1ece6c3d0b3748ab363da0b0c3844440f2ed767c13f65350ef"
   },
   {
    "id": "FO",
    "name": "Färöer",
    "continent": "EU",
    "file": "fo.json",
-   "bytes": 4807,
-   "tunnelCount": 30,
+   "bytes": 4938,
+   "tunnelCount": 31,
    "bbox": [
     -7.4274,
     61.413,
     -6.5088,
     62.3562
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "5a709198424f3bb7574b10c44b50a394ff9627094eeb80d376fb60ccf244dee3"
+   "generatedAt": "2026-12-08",
+   "sha256": "9547d52693d7af1aee8b454e1486efc311397ff8dc6d596eda29074b1c1784d2"
   },
   {
    "id": "FJ",
@@ -663,16 +658,16 @@
    "name": "Georgien",
    "continent": "AS",
    "file": "ge.json",
-   "bytes": 16866,
-   "tunnelCount": 263,
+   "bytes": 17012,
+   "tunnelCount": 261,
    "bbox": [
     40.1984,
     41.1895,
     45.8411,
     43.4396
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "d75ca87da3666db46612b93a10fe55c534572e5c081e6394c82b25f5e18029cc"
+   "generatedAt": "2026-12-08",
+   "sha256": "7c7b8721cf5bc782f1ac1754084c38d9c73ceb259ea80091b640544c13f81352"
   },
   {
    "id": "GH",
@@ -687,24 +682,24 @@
     0.5982,
     10.1087
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c84fcda335827b54ca9b99d02894596ed21e2a64fe076f57c8d0bfcf0e79e1f8"
+   "generatedAt": "2026-12-08",
+   "sha256": "e2226d2cee906e0bd05327ee170792352f324b5a9b023f4a9e7ddb30e01618c2"
   },
   {
    "id": "GI",
    "name": "Gibraltar",
    "continent": "EU",
    "file": "gi.json",
-   "bytes": 599,
-   "tunnelCount": 6,
+   "bytes": 851,
+   "tunnelCount": 9,
    "bbox": [
     -5.3537,
     36.1123,
-    -5.3403,
-    36.1348
+    -5.3396,
+    36.153
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8955db2c777178599a96a45cfff3523119696355fcb691d5f4db1b0a00bff060"
+   "generatedAt": "2026-12-08",
+   "sha256": "1f1e6bb6a361623355d4114582fd20e76ecfe5f0ad4ea1a34d314f1dab5be2ba"
   },
   {
    "id": "GD",
@@ -743,32 +738,27 @@
    "name": "Grönland",
    "continent": "NA",
    "file": "gl.json",
-   "bytes": 275,
-   "tunnelCount": 5,
-   "bbox": [
-    -52.891,
-    63.9183,
-    -50.7028,
-    65.4186
-   ],
-   "generatedAt": "2026-12-05",
-   "sha256": "0163bb5e39da4b1920d799928f31cd3decde91fc632ee58538ba2a088960c3bd"
+   "bytes": 88,
+   "tunnelCount": 0,
+   "bbox": null,
+   "generatedAt": "2026-12-08",
+   "sha256": "c4fdfa394f7484f220231864c35f88182924a9695e8b2075d3be9736e1883be4"
   },
   {
    "id": "GT",
    "name": "Guatemala",
    "continent": "NA",
    "file": "gt.json",
-   "bytes": 3101,
-   "tunnelCount": 49,
+   "bytes": 3242,
+   "tunnelCount": 51,
    "bbox": [
     -91.5081,
     14.4974,
     -90.454,
     14.7542
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "9179b1c0c2768350d280f53e25ad3c641f1fd8671cc6209acb597b91897495bf"
+   "generatedAt": "2026-12-08",
+   "sha256": "44658d8189bd631ec4cdba3ad72a3b04473c0fb69e1cf4ebd5a0bb291051e34c"
   },
   {
    "id": "GN",
@@ -783,15 +773,15 @@
     -8.8727,
     10.9823
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "75e4244f16f5ff67f828bf63006df92b8ab2e5efedcc7e0df3e9e739ab79cd72"
+   "generatedAt": "2026-12-08",
+   "sha256": "6e41412e07c492c039a753798fcdbdf7e25105f3d95826ec5fc6f571a5e60a8c"
   },
   {
    "id": "HN",
    "name": "Honduras",
    "continent": "NA",
    "file": "hn.json",
-   "bytes": 2149,
+   "bytes": 2151,
    "tunnelCount": 11,
    "bbox": [
     -89.1471,
@@ -799,104 +789,104 @@
     -87.1647,
     14.8392
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "05e768c80d4a6f4a890e26bc5834d61bd988fd38f63aad3dc3b442a0655dc0f1"
+   "generatedAt": "2026-12-08",
+   "sha256": "810c0cc420d704bcb6cd8f0abeb639d759c5d6902073607633bc03406e759a1e"
   },
   {
    "id": "HK",
    "name": "Hongkong",
    "continent": "AS",
    "file": "hk.json",
-   "bytes": 56147,
-   "tunnelCount": 509,
+   "bytes": 58510,
+   "tunnelCount": 520,
    "bbox": [
-    113.7843,
+    113.9075,
     22.21,
     114.2748,
-    22.556
+    22.5529
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8029a102ecfd3ddc974ba5430962273f7b58e5deaeca843b595d1863850ffb40"
+   "generatedAt": "2026-12-08",
+   "sha256": "cff8f3c7ff72727d8e1577edad2d528cf9bb71d694ec1535c685fa3547a285df"
   },
   {
    "id": "IN",
    "name": "Indien",
    "continent": "AS",
    "file": "in.json",
-   "bytes": 146126,
-   "tunnelCount": 2067,
+   "bytes": 148343,
+   "tunnelCount": 2085,
    "bbox": [
     69.2747,
     8.1655,
     94.8855,
-    34.3055
+    34.3895
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "bb742a1b4462f1b83199e8c20cedbea425f6e5446a704d544d4068a3106a6295"
+   "generatedAt": "2026-12-08",
+   "sha256": "89c976216c169337a9cde1ba151a6cb43c76f305b7efd76ed4b3890bad9fd6fe"
   },
   {
    "id": "ID",
    "name": "Indonesien",
    "continent": "AS",
    "file": "id.json",
-   "bytes": 12885,
-   "tunnelCount": 224,
+   "bytes": 12988,
+   "tunnelCount": 226,
    "bbox": [
     95.3182,
     -8.9033,
     137.0967,
     5.5535
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "1fae653ef18c22354948dbb1505a6354ea30c0add2c48c55395cb6952c75a410"
+   "generatedAt": "2026-12-08",
+   "sha256": "8395cb2ba83d64509bf0b42f5f1b51a1becff0df7a1025939d5a9f4cbc529eab"
   },
   {
    "id": "IQ",
    "name": "Irak",
    "continent": "AS",
    "file": "iq.json",
-   "bytes": 4435,
-   "tunnelCount": 99,
+   "bytes": 4412,
+   "tunnelCount": 98,
    "bbox": [
     42.6476,
     30.0972,
     47.9505,
     37.2465
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "b5e2c4e3b350cae6dde26aa1f6ed29890fe5b230d5832373c16a0c5593a823f6"
+   "generatedAt": "2026-12-08",
+   "sha256": "65b3539f2c047b663c67fd1331985a780156dd9887d0b1ba373103308566fb0c"
   },
   {
    "id": "IR",
    "name": "Iran",
    "continent": "AS",
    "file": "ir.json",
-   "bytes": 91717,
-   "tunnelCount": 1537,
+   "bytes": 92157,
+   "tunnelCount": 1540,
    "bbox": [
     44.5264,
     25.2815,
     60.8796,
-    39.3369
+    39.1525
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7ee894da5bdfb7466f8d579fab70324f7dba228923ceeee7ffd4ec85c93fd6fd"
+   "generatedAt": "2026-12-08",
+   "sha256": "d754bd051874789df4128ea525c1b2624ddc74ee4cd22a89b27cdf5f07b7820a"
   },
   {
    "id": "IE",
    "name": "Irland",
    "continent": "EU",
    "file": "ie.json",
-   "bytes": 6391,
-   "tunnelCount": 101,
+   "bytes": 6317,
+   "tunnelCount": 98,
    "bbox": [
     -9.5871,
     51.7842,
     -6.0742,
     54.2692
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "939248884c26ada0aef7c50153e11754cb61f8a070b5bd9fde28c9eef131a937"
+   "generatedAt": "2026-12-08",
+   "sha256": "153bac52d4784132cfd1ade5831241d1b4178fe378dd4eab96ff778aa13892a4"
   },
   {
    "id": "IS",
@@ -919,32 +909,32 @@
    "name": "Israel",
    "continent": "AS",
    "file": "il.json",
-   "bytes": 23144,
-   "tunnelCount": 306,
+   "bytes": 24144,
+   "tunnelCount": 316,
    "bbox": [
     34.5856,
     31.0844,
     35.8309,
-    32.9242
+    33.0935
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "ce54f2ee8fbd8c7f601f9d75864d887f77b39fb112c7bfcddf4624593d0ee756"
+   "generatedAt": "2026-12-08",
+   "sha256": "93249c237dc620c628dc6d4c22ba0e80b1f47c20b61d1ff07b333698cb967325"
   },
   {
    "id": "IT",
    "name": "Italien",
    "continent": "EU",
    "file": "it.json",
-   "bytes": 689997,
-   "tunnelCount": 10264,
+   "bytes": 690424,
+   "tunnelCount": 10267,
    "bbox": [
     6.6821,
     36.7565,
     18.2517,
     47.2518
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "d5bf7a93facb053c44e2430a4d209b925b2825e63664832f4ea257b697f27ec6"
+   "generatedAt": "2026-12-08",
+   "sha256": "28c6c3bffeb822d2d4b1bb21cb4e3ad23bc5f4f3045ff43179f96e8c4754eaeb"
   },
   {
    "id": "JM",
@@ -959,24 +949,24 @@
     -77.138,
     18.3168
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "6609e1cb491ae2aa0c6b97bcd137a767556403d9dba24413fa3911eeba1e683c"
+   "generatedAt": "2026-12-08",
+   "sha256": "8a87ab995ff6d10745e0c3f3c31d08d197f143de66e8ed4148e2753abaa48dff"
   },
   {
    "id": "JP",
    "name": "Japan",
    "continent": "AS",
    "file": "jp.json",
-   "bytes": 1417165,
-   "tunnelCount": 20621,
+   "bytes": 1425039,
+   "tunnelCount": 20721,
    "bbox": [
     123.7469,
     24.3616,
     145.2581,
     45.3499
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "786ee288657c6f02705dc54a76c136df5de255e732f6b5cb0bba5415416b182d"
+   "generatedAt": "2026-12-08",
+   "sha256": "0022fb97e6b541d4159c00fff364c1867b29d2cca6d2712bb9979259083f71db"
   },
   {
    "id": "YE",
@@ -991,40 +981,40 @@
     52.1758,
     15.7733
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "aed6f5bfa92319e48cb1e4fd96a01cdf7bf76d10b4b65a7fa433e51d85e43a01"
+   "generatedAt": "2026-12-08",
+   "sha256": "029971a8d70ebaa46eb3785e54689af05082194fa1027d655e5354b8067eace5"
   },
   {
    "id": "JO",
    "name": "Jordanien",
    "continent": "AS",
    "file": "jo.json",
-   "bytes": 5080,
-   "tunnelCount": 105,
+   "bytes": 5037,
+   "tunnelCount": 104,
    "bbox": [
     34.98,
     29.4745,
     36.0989,
-    32.7266
+    32.5573
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "11e7b9220ae547a6d395a9cda58721294283d674575ec7752ae209677a7f67de"
+   "generatedAt": "2026-12-08",
+   "sha256": "7394f798f7bca2cb05e2dcc2d1b9829d12fb2a322df91e2e7dc7572c7c43bdad"
   },
   {
    "id": "KH",
    "name": "Kambodscha",
    "continent": "AS",
    "file": "kh.json",
-   "bytes": 1227,
-   "tunnelCount": 26,
+   "bytes": 1097,
+   "tunnelCount": 24,
    "bbox": [
-    102.3571,
+    103.7176,
     10.7306,
     105.0197,
-    13.4324
+    13.3779
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c2ea9ad81fdf5041cf0f1948f5cd98d480ca6c6583536477b578614f9e8dc63f"
+   "generatedAt": "2026-12-08",
+   "sha256": "6c570f972ced13ae26658c469607a1ccdef5822fb265b7157b762f59ff7d264d"
   },
   {
    "id": "CM",
@@ -1039,24 +1029,24 @@
     11.5236,
     5.1657
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "9d97e1c1c7f8ec97e38142438e14f8fbed08874d0b44af68140940e264051a48"
+   "generatedAt": "2026-12-08",
+   "sha256": "3bb804c909504a511e94ba73af51af205a03ba45b3b3ef0319f98239c2e83f5b"
   },
   {
    "id": "CA",
    "name": "Kanada",
    "continent": "NA",
    "file": "ca.json",
-   "bytes": 82870,
-   "tunnelCount": 1115,
+   "bytes": 82474,
+   "tunnelCount": 1105,
    "bbox": [
     -129.4099,
     42.2352,
     -52.7316,
     57.2562
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "15cf43ded9cde8e90186a6377ce854262e5346ee9ece0d532cde624034a9e463"
+   "generatedAt": "2026-12-09",
+   "sha256": "30a0d9cbd1d1e9b2df17c0d902e3b5ee5845aaffffdf8485257a798e2e982252"
   },
   {
    "id": "CV",
@@ -1071,47 +1061,47 @@
     -23.5335,
     17.1177
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "42197c371177df371205554884d7a50e596466da3f12f2e799173350dc8a563a"
+   "generatedAt": "2026-12-09",
+   "sha256": "bf757f6d9f2c224bf4bd5197af14710768059c9c986e7d6d47dc73da923a60b5"
   },
   {
    "id": "KZ",
    "name": "Kasachstan",
    "continent": "AS",
    "file": "kz.json",
-   "bytes": 4010,
-   "tunnelCount": 57,
+   "bytes": 4367,
+   "tunnelCount": 64,
    "bbox": [
     51.3626,
-    42.3019,
+    41.4701,
     82.7242,
     53.1676
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "29f5879e6a454a5c76885e1a6af377a56eaf77cffcb6e932e9ed36aaca8c5620"
+   "generatedAt": "2026-12-09",
+   "sha256": "037077633a25c4e9ae2f1e0a818f74969d0929cf107a65fab4b3abbe12184887"
   },
   {
    "id": "QA",
    "name": "Katar",
    "continent": "AS",
    "file": "qa.json",
-   "bytes": 18938,
-   "tunnelCount": 274,
+   "bytes": 19068,
+   "tunnelCount": 275,
    "bbox": [
     51.3203,
     25.0218,
     51.6167,
     25.6426
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "b90abdb931e9b4779409d07f03a1dde281f735ff9d7035abb05302cde0a9c255"
+   "generatedAt": "2026-12-09",
+   "sha256": "f96314b72c6a7d0859f65bbcf439d6ba58de8766e163dfa63f6860ef1c5b5f83"
   },
   {
    "id": "KE",
    "name": "Kenia",
    "continent": "AF",
    "file": "ke.json",
-   "bytes": 1200,
+   "bytes": 1195,
    "tunnelCount": 18,
    "bbox": [
     34.756,
@@ -1119,40 +1109,40 @@
     39.6333,
     1.0315
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7b5e5c43ea2f364476ec40d43ac61d7806947cecb08c3705ec8f12ca4f9412d3"
+   "generatedAt": "2026-12-09",
+   "sha256": "9f4eba95d0fc14cc74e9cb010b9dce0f5c38243387e65f30fdc7635f1e0097dd"
   },
   {
    "id": "KG",
    "name": "Kirgisistan",
    "continent": "AS",
    "file": "kg.json",
-   "bytes": 1357,
-   "tunnelCount": 29,
+   "bytes": 1391,
+   "tunnelCount": 30,
    "bbox": [
     70.1753,
     39.6324,
     76.1755,
     42.8747
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "4fb45e981812096e15dc0ef2c36c8c3131dc7d6714a3d5d0920d8958998d80b8"
+   "generatedAt": "2026-12-09",
+   "sha256": "4b63edc82ebc573367c81a7f2e8d4bafd8d528faf49d3d2756825514fc588c76"
   },
   {
    "id": "CO",
    "name": "Kolumbien",
    "continent": "SA",
    "file": "co.json",
-   "bytes": 19188,
-   "tunnelCount": 347,
+   "bytes": 20156,
+   "tunnelCount": 354,
    "bbox": [
     -77.3297,
     1.2252,
     -72.4098,
     11.0249
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "3338f7dd2bd87ca59dd09131e9ee8b92e998723e585ecc47090aedd6d859f874"
+   "generatedAt": "2026-12-09",
+   "sha256": "55d4cbc1b104780528a8ae2233ae476b54449e2e95425b0f8ac9c9e83aa1371d"
   },
   {
    "id": "CG",
@@ -1167,24 +1157,24 @@
     13.7771,
     -4.1986
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "71a7ca08dfdce91a9f12494f706f9d255769a201fc558b58d0abab607e311e6f"
+   "generatedAt": "2026-12-09",
+   "sha256": "cf042cd75b7e30bc9c11babdf248aedb472d1505e830ab2f5ce46a7614ca9fed"
   },
   {
    "id": "CD",
    "name": "Kongo (Dem. Rep.)",
    "continent": "AF",
    "file": "cd.json",
-   "bytes": 2965,
-   "tunnelCount": 16,
+   "bytes": 2061,
+   "tunnelCount": 14,
    "bbox": [
     14.8706,
     -10.1257,
     30.7789,
-    3.6588
+    3.5091
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "f1fc58ec341e19ec129f7da571a4d52b5cbe43a858cd9aa82006941bb3f9ba99"
+   "generatedAt": "2026-12-09",
+   "sha256": "f933301034757d8a0123fb549abe13c9f25bac2c35d7ba92363b1b0fb05a943b"
   },
   {
    "id": "XK",
@@ -1223,16 +1213,16 @@
    "name": "Kuba",
    "continent": "NA",
    "file": "cu.json",
-   "bytes": 953,
-   "tunnelCount": 18,
+   "bytes": 994,
+   "tunnelCount": 19,
    "bbox": [
     -83.7352,
     20.0474,
     -75.7017,
     23.1506
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "bbbe6fc9e91a465e33a525d6d0297f27a7d0a8178afe0002002899f1eba1ad2c"
+   "generatedAt": "2026-12-09",
+   "sha256": "97b6349b7da6610c50b2a76d36731bbe6cd14e4f71fca8a38fc79fea3f5aad7f"
   },
   {
    "id": "KW",
@@ -1247,24 +1237,24 @@
     48.1005,
     29.5177
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "b6827fb3bc3d070787b3d121509fd34e5c7f3114d8d7c1e10711bc74b2778ab7"
+   "generatedAt": "2026-12-09",
+   "sha256": "f22199f75b2831c1d4407449c0aee29df524b156d528e4d9d1c0281b218965f1"
   },
   {
    "id": "LA",
    "name": "Laos",
    "continent": "AS",
    "file": "la.json",
-   "bytes": 9663,
-   "tunnelCount": 81,
+   "bytes": 9867,
+   "tunnelCount": 83,
    "bbox": [
     101.6364,
     15.1326,
     105.4686,
-    21.1532
+    21.1797
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8dd69472fa439797c82724055932eff3e7a9db9ea0bd5b62544a9d7c24167b67"
+   "generatedAt": "2026-12-09",
+   "sha256": "8d9a45f5c0f53ceb3ba5b949da98420d690de1992e2638b8d1271354b0e6c89b"
   },
   {
    "id": "LS",
@@ -1279,8 +1269,8 @@
     28.511,
     -28.776
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8ed1f7ac9071cb5e5b3ff321b0f68948c0d6e0b75fb4cc2236b61f6152b6f1d0"
+   "generatedAt": "2026-12-09",
+   "sha256": "6cfb6ce7701ecee71ac299ccc88de75140bdd567b804f11aad0a54fdbff75871"
   },
   {
    "id": "LV",
@@ -1303,16 +1293,16 @@
    "name": "Libanon",
    "continent": "AS",
    "file": "lb.json",
-   "bytes": 3468,
+   "bytes": 3580,
    "tunnelCount": 61,
    "bbox": [
-    35.1041,
-    33.0925,
+    35.3906,
+    33.6005,
     35.703,
     34.3129
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e637a592be0a4b5d896a146a38e70749e616a0737e0ed8aac45a2305be881de3"
+   "generatedAt": "2026-12-09",
+   "sha256": "35bf418528f8e905c479f262ef77b9a2d40d5b1b620676e9c8458183f9ffd49d"
   },
   {
    "id": "LR",
@@ -1383,16 +1373,16 @@
    "name": "Macau",
    "continent": "AS",
    "file": "mo.json",
-   "bytes": 10273,
-   "tunnelCount": 100,
+   "bytes": 6787,
+   "tunnelCount": 73,
    "bbox": [
-    113.5127,
-    22.1019,
+    113.5293,
+    22.1291,
     113.5805,
-    22.2201
+    22.216
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e08e8db1ef200b1c74556313b58df14d9450dd976268543d9580a69fb8765f9c"
+   "generatedAt": "2026-12-09",
+   "sha256": "13c09062cb951d1ee724aa4160c6ad31b0a50cff8c51245416cddbc3aa08e924"
   },
   {
    "id": "MG",
@@ -1407,40 +1397,40 @@
     48.7736,
     -18.7791
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "4fc7e949c096beea8a78f702a8800bed3f0b57e2ee6891838b2d7adf450444fc"
+   "generatedAt": "2026-12-09",
+   "sha256": "cce1d4e17b52dbdc6a2799f228a25f65452f70ed3f5f2985a5a7cfdea100adf2"
   },
   {
    "id": "MW",
    "name": "Malawi",
    "continent": "AF",
    "file": "mw.json",
-   "bytes": 773,
-   "tunnelCount": 8,
+   "bytes": 1224,
+   "tunnelCount": 10,
    "bbox": [
     33.3587,
     -16.7693,
-    35.5946,
+    35.6913,
     -9.672
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "5b9d2497a2aaad5a10d513642d50232b9d111b20aedd29bd16390e9e5eba94b8"
+   "generatedAt": "2026-12-09",
+   "sha256": "10348db500c93e1dddd2b609f1bcd47c1b4ef42917faeb503bff13a02dd3b253"
   },
   {
    "id": "MY",
    "name": "Malaysia",
    "continent": "AS",
    "file": "my.json",
-   "bytes": 23321,
-   "tunnelCount": 350,
+   "bytes": 22491,
+   "tunnelCount": 346,
    "bbox": [
     100.2647,
     1.3763,
     116.138,
     6.191
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "6347def73e044c0465fa6e50119d24302fc6f3cabc718d85fcea21b10e977659"
+   "generatedAt": "2026-12-09",
+   "sha256": "67e5765d1710a91f9c54f9226ceec9b3064aaec3e9b8f3dc05f46bced585a59b"
   },
   {
    "id": "MT",
@@ -1463,16 +1453,16 @@
    "name": "Marokko",
    "continent": "AF",
    "file": "ma.json",
-   "bytes": 6761,
-   "tunnelCount": 127,
+   "bytes": 6247,
+   "tunnelCount": 116,
    "bbox": [
     -10.122,
     29.3638,
     -1.8407,
     35.8851
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e9b1d0dbb3ccec0890a5b3a8c409246bf69a0f2e93c3f413858a85bfbb2f6db1"
+   "generatedAt": "2026-12-09",
+   "sha256": "4e900a5f9a5aa5f46268f6264166b7e3984d48b9750e73885ee49a6523a331f5"
   },
   {
    "id": "MR",
@@ -1487,8 +1477,8 @@
     -12.9992,
     21.3441
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "a61132010863834875f06fb7c83ce65c32ffb06046cc00ad3440fa8864d00fe1"
+   "generatedAt": "2026-12-09",
+   "sha256": "288c3bbbe7350b99632ed885d2da213c208aaf5e81a9ab001341fa5ea5de546c"
   },
   {
    "id": "MU",
@@ -1503,24 +1493,24 @@
     57.6417,
     -20.1019
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "adc80f4289a111752cf2b30e4e8eb9dd127ec6705f2bdb08f7aeefe0211377c3"
+   "generatedAt": "2026-12-09",
+   "sha256": "9743b3bc2d7c71f9a0b489c22f0a0b1f83e44b5960e40ae6321acd0bda595d9c"
   },
   {
    "id": "MX",
    "name": "Mexiko",
    "continent": "NA",
    "file": "mx.json",
-   "bytes": 72559,
-   "tunnelCount": 1224,
+   "bytes": 77281,
+   "tunnelCount": 1230,
    "bbox": [
     -117.1159,
     16.0056,
     -86.8296,
     32.655
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "1dea2b7c9d7a2ff25cee4c9ebbf08c55af2570d43f9ba0bca4fc360f216e60de"
+   "generatedAt": "2026-12-09",
+   "sha256": "7716878d1909671bcf9d7a4853925ffcdd1452366e5178017170b133106ff8b6"
   },
   {
    "id": "MD",
@@ -1567,8 +1557,8 @@
     107.2858,
     49.0296
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "f44578dd91a0aacb124540b0bea40a7701e9808fbe7eaa635c047c63013ebcb7"
+   "generatedAt": "2026-12-09",
+   "sha256": "2aa8a35e9ddc643fc1714323588ffe6b0b1fe615c937c9d08a6212bf98f80a02"
   },
   {
    "id": "ME",
@@ -1591,16 +1581,16 @@
    "name": "Myanmar",
    "continent": "AS",
    "file": "mm.json",
-   "bytes": 1274,
+   "bytes": 1236,
    "tunnelCount": 27,
    "bbox": [
     92.4495,
     16.4431,
     98.4681,
-    23.1035
+    25.3906
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "30bdd90734a6a5146f30b72d6de6102a85e827c7789d7183db4f21b69158c25a"
+   "generatedAt": "2026-12-09",
+   "sha256": "cbabf2cfcb04fb8e2ac352468557e14a1b6f5b21803b04fb8fa970e547ee66c0"
   },
   {
    "id": "NA",
@@ -1615,40 +1605,40 @@
     17.1014,
     -22.4357
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8e918171fca210ca8a44fd86c34617d9936b043b182b0128861dad14f1607fc1"
+   "generatedAt": "2026-12-09",
+   "sha256": "b5ae57a0f86ae452f5d3d58b7e24719d912d91eb7e97ee8c463d6af4d5ba3b29"
   },
   {
    "id": "NP",
    "name": "Nepal",
    "continent": "AS",
    "file": "np.json",
-   "bytes": 1516,
-   "tunnelCount": 15,
+   "bytes": 1448,
+   "tunnelCount": 14,
    "bbox": [
     81.7848,
     27.3741,
     87.8494,
-    28.7081
+    28.4895
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "4e5ce8eebbf759c95f88afddbc3e591d5caf9f6b9344af3d6a5ea902c8915640"
+   "generatedAt": "2026-12-09",
+   "sha256": "0686e8d4ea43f7ddb32bf2859d82ba9e34b932e26145541bcd347b1d80bf2afe"
   },
   {
    "id": "NZ",
    "name": "Neuseeland",
    "continent": "OC",
    "file": "nz.json",
-   "bytes": 16509,
-   "tunnelCount": 305,
+   "bytes": 16795,
+   "tunnelCount": 300,
    "bbox": [
     167.2728,
     -46.4174,
     177.8974,
     -35.3949
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c0501e569b4c09f930129acb1141af378bb3f2db93567f8a6f957adc7546b79c"
+   "generatedAt": "2026-12-09",
+   "sha256": "390527679b476b741a31151e53a41c5b5e5dbf52716005c980d3ce015a5918f4"
   },
   {
    "id": "NI",
@@ -1679,8 +1669,8 @@
     7.1504,
     13.4768
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "f9b16e241fc194b12ede38b842ced151e24f1da867cbe3c142b95ece3ea98b14"
+   "generatedAt": "2026-12-09",
+   "sha256": "8ef4693d67d9412e1a34a1b73d70c75cabd2df1eb39bd70a3b07edb68a5de625"
   },
   {
    "id": "NG",
@@ -1695,72 +1685,72 @@
     9.4939,
     11.983
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "09d765a833641ce0a08d2ee1e6558162c974d330344a7bb2817bc5eb80f53907"
+   "generatedAt": "2026-12-09",
+   "sha256": "0ecfcaf67a5aff9da9ed234a804c2dca5be77bb458a00f8a1ea53b5b4e46eab4"
   },
   {
    "id": "KP",
    "name": "Nordkorea",
    "continent": "AS",
    "file": "kp.json",
-   "bytes": 31875,
-   "tunnelCount": 750,
+   "bytes": 32751,
+   "tunnelCount": 770,
    "bbox": [
     124.4794,
-    37.9698,
+    37.917,
     130.5166,
     42.9808
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "50549f3e0257919f88f7ecde0090eaaf2eb7fffd89b2401f0b19860b86b14620"
+   "generatedAt": "2026-12-09",
+   "sha256": "87ff8862283150549b148b4c6098466b0bb63720d4c32beceea4cd48f3797574"
   },
   {
    "id": "MK",
    "name": "Nordmazedonien",
    "continent": "EU",
    "file": "mk.json",
-   "bytes": 3400,
-   "tunnelCount": 81,
+   "bytes": 3537,
+   "tunnelCount": 83,
    "bbox": [
     20.7867,
     40.9858,
     22.5311,
     42.1382
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "b8b4da01a3130100cb6962bfeee6347a1f153667ffb7b653f22527f8c3305ef2"
+   "generatedAt": "2026-12-09",
+   "sha256": "89b9e06f7f8fdfa8a93c25a6a311bf13bb4ab09df81b894c52bfb4f5b89c25bc"
   },
   {
    "id": "NO",
    "name": "Norwegen",
    "continent": "EU",
    "file": "no.json",
-   "bytes": 345372,
-   "tunnelCount": 2831,
+   "bytes": 345480,
+   "tunnelCount": 2832,
    "bbox": [
     4.9361,
     58.028,
     31.1036,
     71.1709
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "9a076f7c29b46bb2edde38215c3ad919b6a00f34e099f7c28b0de7b652a572b8"
+   "generatedAt": "2026-12-09",
+   "sha256": "23c76ed4acf5bb5620366d546ea581c2dcf03dc218c79827cbef647760b181dd"
   },
   {
    "id": "OM",
    "name": "Oman",
    "continent": "AS",
    "file": "om.json",
-   "bytes": 2127,
-   "tunnelCount": 46,
+   "bytes": 1988,
+   "tunnelCount": 41,
    "bbox": [
-    54.1149,
+    54.6219,
     17.0145,
     59.227,
-    25.3017
+    24.517
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "cce55177975b34bd966ce1e368380c98210658a35180ecd8d4f13c06096153c2"
+   "generatedAt": "2026-12-09",
+   "sha256": "6cdcf74ba8d85503469609521b2107f0281667ac19e38f52a7477b46ecbdc96d"
   },
   {
    "id": "TL",
@@ -1775,47 +1765,42 @@
     126.8209,
     -8.4672
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "387d3d6e3dec29e48fe0209d791008b1657e5832d002a744cc10f893ed696fb3"
+   "generatedAt": "2026-12-09",
+   "sha256": "2c97d9a4161303ef6789f2667b65aaac05062284d43227153c41b0b03c7065ce"
   },
   {
    "id": "PK",
    "name": "Pakistan",
    "continent": "AS",
    "file": "pk.json",
-   "bytes": 8608,
-   "tunnelCount": 228,
+   "bytes": 8678,
+   "tunnelCount": 229,
    "bbox": [
     66.5181,
     24.8121,
     74.9565,
     36.7948
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7f1c6216360995694024c3fd079ae2f09e71162df13c4836e6a982de9b4aadd4"
+   "generatedAt": "2026-12-09",
+   "sha256": "c5b6d2ce9097f71904f5f532affbce0b199ad37e2a596efafffa8ff06b3c64fe"
   },
   {
    "id": "PS",
    "name": "Palästina",
    "continent": "AS",
    "file": "ps.json",
-   "bytes": 1477,
-   "tunnelCount": 13,
-   "bbox": [
-    35.0024,
-    31.7049,
-    35.2899,
-    32.3252
-   ],
-   "generatedAt": "2026-12-05",
-   "sha256": "d90a054d268396948aa870f6ecbc42b3dfa916be600caf49abb8e68defe00ce1"
+   "bytes": 89,
+   "tunnelCount": 0,
+   "bbox": null,
+   "generatedAt": "2026-12-09",
+   "sha256": "f121baa86a63589de2f0356ce681087c47b3c19ba9745437e8998c38df746093"
   },
   {
    "id": "PA",
    "name": "Panama",
    "continent": "NA",
    "file": "pa.json",
-   "bytes": 1839,
+   "bytes": 1858,
    "tunnelCount": 12,
    "bbox": [
     -80.1311,
@@ -1823,8 +1808,8 @@
     -79.5131,
     9.0101
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "ae2999e508103fd2c296c8c0fcbc4266e6648e139352139449d864eb42b2b2f4"
+   "generatedAt": "2026-12-09",
+   "sha256": "1a203fef44cf118edcbb5daccb59ee917f616c08cb545d7372650a74f8a1f1ec"
   },
   {
    "id": "PG",
@@ -1839,63 +1824,63 @@
     147.2667,
     -5.3337
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "4756b3ae30d6ebcf319c2019e6a5a3a1314f2aa8cd731337a2bc485d9262bbbf"
+   "generatedAt": "2026-12-09",
+   "sha256": "cff022d6793b2785f40aecc82941be8e3a5b0b09325a99a6decd088498cdc8c9"
   },
   {
    "id": "PY",
    "name": "Paraguay",
    "continent": "SA",
    "file": "py.json",
-   "bytes": 1328,
-   "tunnelCount": 23,
+   "bytes": 1552,
+   "tunnelCount": 27,
    "bbox": [
-    -57.6049,
-    -25.3961,
-    -57.1407,
+    -57.6174,
+    -25.4157,
+    -54.5968,
     -25.2464
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "9c9f6513b93b2e4bcc3d4194d5108e8e661f22a509782ade6acd88aafad5778c"
+   "generatedAt": "2026-12-09",
+   "sha256": "9fec338f8b62d55f31c3bdc76fdd51e5918d567fda0325aedde9239ba2f88a32"
   },
   {
    "id": "PE",
    "name": "Peru",
    "continent": "SA",
    "file": "pe.json",
-   "bytes": 12875,
-   "tunnelCount": 258,
+   "bytes": 13012,
+   "tunnelCount": 259,
    "bbox": [
     -80.6976,
     -17.7671,
     -70.4505,
     -4.8968
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "03d359b91084b022cb584f92e3d3b1c83953eeb283978567a8a27601bb1b56b8"
+   "generatedAt": "2026-12-09",
+   "sha256": "43ebfd4cca8782e49dd7ae4424c8bf35cf2bcc40b3f66c5aa4b1d2ce8f55b4ae"
   },
   {
    "id": "PH",
    "name": "Philippinen",
    "continent": "AS",
    "file": "ph.json",
-   "bytes": 7012,
-   "tunnelCount": 98,
+   "bytes": 7238,
+   "tunnelCount": 102,
    "bbox": [
     120.3225,
-    6.758,
+    7.5593,
     125.8697,
     18.1654
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "5f52f2e3d60bcda1440012929cf2ea39c46acbd0200cc00151c9b867dce2e005"
+   "generatedAt": "2026-12-09",
+   "sha256": "8de1a54227f42f45505707e7104dbd3ed86972abe24576726862e081607bbd28"
   },
   {
    "id": "PT",
    "name": "Portugal",
    "continent": "EU",
    "file": "pt.json",
-   "bytes": 72911,
+   "bytes": 72929,
    "tunnelCount": 922,
    "bbox": [
     -27.982,
@@ -1903,8 +1888,8 @@
     -6.2652,
     41.9814
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "83345af9165000b3ca43c28eb266e72fa52eb24d77ab71811c13f7120be4c352"
+   "generatedAt": "2026-12-09",
+   "sha256": "ba8225f9194cc0b58426e0949ac6fbbb9c88448afbeb9a3e501a77d4742ce983"
   },
   {
    "id": "PR",
@@ -1919,8 +1904,8 @@
     -65.8735,
     18.483
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "a79c9b6198062ae1883da4293cfd707f10c4ee8699eaadba2063bd133eb5bc76"
+   "generatedAt": "2026-12-09",
+   "sha256": "238b9cf5f3d439372447907935a9cf9358be2694392082cef1e29e90975918e9"
   },
   {
    "id": "RW",
@@ -1943,48 +1928,48 @@
    "name": "Rumänien",
    "continent": "EU",
    "file": "ro.json",
-   "bytes": 33511,
-   "tunnelCount": 533,
+   "bytes": 37002,
+   "tunnelCount": 549,
    "bbox": [
     21.212,
     44.2137,
     28.6074,
     47.8977
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "99a768177d05e45a9854e3b1e328a5f9c7b01878c5acb3675f34d25032d53c67"
+   "generatedAt": "2026-12-09",
+   "sha256": "3d45620b7feaeb99de5a025c4359efa5c7c3e9f1e6070014f4885dc845f67950"
   },
   {
    "id": "RU",
    "name": "Russland",
    "continent": "EU",
    "file": "ru.json",
-   "bytes": 193667,
-   "tunnelCount": 2095,
+   "bytes": 195372,
+   "tunnelCount": 2116,
    "bbox": [
     20.196,
     41.6395,
     177.8995,
     68.8624
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "2304df2815866c596fb64f69ebbaadbd75812388022c22bc608abc83dbe2c4b5"
+   "generatedAt": "2026-12-09",
+   "sha256": "f85c21145c8eba610e3b9ead2d79dfc4d0f9444ea02fb866b26fe39e7af51399"
   },
   {
    "id": "ZM",
    "name": "Sambia",
    "continent": "AF",
    "file": "zm.json",
-   "bytes": 194,
-   "tunnelCount": 1,
+   "bytes": 220,
+   "tunnelCount": 2,
    "bbox": [
     28.4466,
     -15.3252,
-    28.4485,
-    -15.3251
+    32.7637,
+    -9.3153
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8db9f78299951e13ed28fb0168ec9203970c2ece6dc9aa1abd64d4889c111b7c"
+   "generatedAt": "2026-12-09",
+   "sha256": "6b4be8fe4f108257f92d1e8b80ef767253d004fd5e820435ae2bbefc7c2937a2"
   },
   {
    "id": "SM",
@@ -2015,40 +2000,40 @@
     6.5559,
     0.3119
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "780503f52946db0bfab37e8fcf6d495bce47143a565f67e3c5b4a4410b355721"
+   "generatedAt": "2026-12-09",
+   "sha256": "e0ecab9d437580a6127bc61b01b09c91c4e79a21904796c0d07d1ceb151686dd"
   },
   {
    "id": "SA",
    "name": "Saudi-Arabien",
    "continent": "AS",
    "file": "sa.json",
-   "bytes": 28863,
-   "tunnelCount": 647,
+   "bytes": 29107,
+   "tunnelCount": 646,
    "bbox": [
     34.9557,
     17.4303,
     50.2099,
     30.9202
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "fc1a94bf33bbeed882faa17c1c2465c1c2fe529605d46692809fd1796e1f9eb2"
+   "generatedAt": "2026-12-09",
+   "sha256": "4472a37afaa14eb7c4a428b16c3d0d3e85b5a7b93b2c5f1e43e066074e8706d7"
   },
   {
    "id": "SE",
    "name": "Schweden",
    "continent": "EU",
    "file": "se.json",
-   "bytes": 76837,
-   "tunnelCount": 913,
+   "bytes": 77303,
+   "tunnelCount": 919,
    "bbox": [
     11.2433,
     55.5478,
     22.8841,
     68.4314
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "2825cd3fefeff2f272fd44d98b27a422c05c33858e0db35fea35792521266728"
+   "generatedAt": "2026-12-09",
+   "sha256": "488578274df3862fbfb343096bdf2b0d8e5ec3bdab911fe1128fc8f232372bc3"
   },
   {
    "id": "SN",
@@ -2063,8 +2048,8 @@
     -16.8684,
     14.8064
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c952ced8a9613bd56436c93eaad6ce004f8d1e011831058a2ea576ad66d13b61"
+   "generatedAt": "2026-12-09",
+   "sha256": "07d414ff47f3e5515abaa8cbc23bf05bbf5a3b069e0871375be8ee4150a21068"
   },
   {
    "id": "RS",
@@ -2095,24 +2080,24 @@
     30.9438,
     -17.6881
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8eea30f0a662e98472e41fdd7e7369f1e3a3fbe870a4c4f656dba4c17720a7d3"
+   "generatedAt": "2026-12-09",
+   "sha256": "277b24d5905532933b83a4b3882044d89dcc5e8f7651c1f5f3761f5de9c4d65d"
   },
   {
    "id": "SG",
    "name": "Singapur",
    "continent": "AS",
    "file": "sg.json",
-   "bytes": 64991,
-   "tunnelCount": 612,
+   "bytes": 73366,
+   "tunnelCount": 659,
    "bbox": [
     103.6353,
-    1.2423,
-    104.003,
-    1.4524
+    1.2422,
+    104.0027,
+    1.4647
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "3d9c88b1066ad3b28c649521c8eb3d28ce5846bd76694f55e73ea3c033008471"
+   "generatedAt": "2026-12-09",
+   "sha256": "ca41455bbbe4f94e2cf98d6af9808cb56a8b5dad0d751093190c64d800a142cc"
   },
   {
    "id": "SK",
@@ -2167,7 +2152,7 @@
    "name": "Spanien",
    "continent": "EU",
    "file": "es.json",
-   "bytes": 524792,
+   "bytes": 525076,
    "tunnelCount": 7118,
    "bbox": [
     -18.1463,
@@ -2175,24 +2160,24 @@
     4.3144,
     43.7367
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "2ee473d681a18d765b7952ab81faf1eb506590574d474d0f0b3a3d4d5a002e56"
+   "generatedAt": "2026-12-09",
+   "sha256": "baab44ece9bbab6fada19e2680cddd08c49ec814dfa4aef89c068373559cf61a"
   },
   {
    "id": "LK",
    "name": "Sri Lanka",
    "continent": "AS",
    "file": "lk.json",
-   "bytes": 2755,
-   "tunnelCount": 39,
+   "bytes": 2617,
+   "tunnelCount": 38,
    "bbox": [
     79.9044,
     5.9594,
     81.602,
     8.8377
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "1250456886f55890634d374107a38a16d366530b13165472db9f48f32939fed9"
+   "generatedAt": "2026-12-09",
+   "sha256": "432559f38f4db7dec9047a7f3560ff74b7358d99d89f9068c5b88c34fcf3e612"
   },
   {
    "id": "KN",
@@ -2231,16 +2216,16 @@
    "name": "Südafrika",
    "continent": "AF",
    "file": "za.json",
-   "bytes": 22777,
-   "tunnelCount": 347,
+   "bytes": 22486,
+   "tunnelCount": 346,
    "bbox": [
     18.3179,
     -34.1496,
     32.162,
     -22.1912
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "56f7367293dc501eafc4cc53853910a3cf7439b0d63e64eb56b5f4f8c56373b7"
+   "generatedAt": "2026-12-09",
+   "sha256": "30f5db8553d68600fac5e222828d762f1aa1d9805a08bbb37213101442f10fa3"
   },
   {
    "id": "SD",
@@ -2263,32 +2248,32 @@
    "name": "Südkorea",
    "continent": "AS",
    "file": "kr.json",
-   "bytes": 462346,
-   "tunnelCount": 7161,
+   "bytes": 467120,
+   "tunnelCount": 7242,
    "bbox": [
     126.2902,
     33.504,
     130.9125,
     38.5895
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7dde140b265fb5353d881dbb00f6f1780ab74b4ae0eb0a65f8f7e092aa06ab0d"
+   "generatedAt": "2026-12-09",
+   "sha256": "6f3fd09dbdcb051264e4af8ad658c519f70374c0ca517c1253281aaf66d9e55c"
   },
   {
    "id": "SS",
    "name": "Südsudan",
    "continent": "AF",
    "file": "ss.json",
-   "bytes": 158,
-   "tunnelCount": 1,
+   "bytes": 183,
+   "tunnelCount": 2,
    "bbox": [
     30.6763,
-    4.0975,
-    30.6898,
+    3.658,
+    30.7395,
     4.0979
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "e3eb56141830ffa3f7367c1219a8b9bc8ad4546ef7e32b24b131ee82d6e9ef85"
+   "generatedAt": "2026-12-09",
+   "sha256": "eb113621f2c87ceebd6af659764e14b6efe4d72e4642b05e6712addd482cb7c6"
   },
   {
    "id": "SY",
@@ -2303,72 +2288,72 @@
     40.7505,
     36.2919
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "280b945f7d782050a1ee7a958189169e7dded3e713c43847c79026980b7d6756"
+   "generatedAt": "2026-12-09",
+   "sha256": "d25c02b02cd978aad4a6fadbdee95d739be5a18b51073ba0a7ec2fdaacd2f808"
   },
   {
    "id": "TJ",
    "name": "Tadschikistan",
    "continent": "AS",
    "file": "tj.json",
-   "bytes": 2127,
-   "tunnelCount": 45,
+   "bytes": 2389,
+   "tunnelCount": 49,
    "bbox": [
     68.554,
     38.2765,
     71.0665,
     40.0378
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "50f1c7c6d842ca1f59284853f7147950c260964d9171028df6919068c1ed0032"
+   "generatedAt": "2026-12-09",
+   "sha256": "62567f69fc295be05b992332dbd833f526c3b6c6a0954d6004b8f0688b616b6e"
   },
   {
    "id": "TW",
    "name": "Taiwan",
    "continent": "AS",
    "file": "tw.json",
-   "bytes": 113084,
-   "tunnelCount": 1459,
+   "bytes": 116748,
+   "tunnelCount": 1480,
    "bbox": [
-    118.2526,
+    118.2122,
     21.967,
     121.9584,
-    25.2891
+    26.3651
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "d5cc621d358aaddf262afbd2d0f8b98c2fabadbffba80064828c04227609dcfe"
+   "generatedAt": "2026-12-09",
+   "sha256": "5561441b3b3938163e5627f65b758aa12433716f34cedc4e01d6d91ffea2dcaa"
   },
   {
    "id": "TZ",
    "name": "Tansania",
    "continent": "AF",
    "file": "tz.json",
-   "bytes": 2519,
-   "tunnelCount": 41,
+   "bytes": 2654,
+   "tunnelCount": 43,
    "bbox": [
-    32.763,
+    31.8945,
     -9.3157,
     39.2475,
     -2.6532
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "78c2b7736bc27593fc4bccb8ee1d8e9fd028e4c2d4c2a9783ef5ed6f20dc8f24"
+   "generatedAt": "2026-12-09",
+   "sha256": "bf305665747b497661b791826af27d5860293301cf25d82846e7aabb9a5a376b"
   },
   {
    "id": "TH",
    "name": "Thailand",
    "continent": "AS",
    "file": "th.json",
-   "bytes": 10872,
-   "tunnelCount": 171,
+   "bytes": 11241,
+   "tunnelCount": 177,
    "bbox": [
     98.3383,
     5.7683,
-    103.6122,
+    105.4686,
     18.8678
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7ee165887c9b74c61fb54b63928e6e9951a65c24ad6e5971b457804daa687c0a"
+   "generatedAt": "2026-12-09",
+   "sha256": "38acc12156f26911d1379e149f24c393d3a7025bf9e0bea657e7fb6a28317d39"
   },
   {
    "id": "TG",
@@ -2391,39 +2376,39 @@
    "name": "Trinidad und Tobago",
    "continent": "NA",
    "file": "tt.json",
-   "bytes": 163,
-   "tunnelCount": 1,
+   "bytes": 201,
+   "tunnelCount": 2,
    "bbox": [
     -61.3063,
     10.3988,
-    -61.3049,
-    10.4005
+    -60.8394,
+    11.1526
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "b9bb7ecb2f92134f4ca0544575e7c317c978f343cf0311353366f2c3d55f8d5e"
+   "generatedAt": "2026-12-09",
+   "sha256": "3258fb3f077a434f9f4fd0bc8217550612ba1d795a6587b01a7017ad35a513ec"
   },
   {
    "id": "TD",
    "name": "Tschad",
    "continent": "AF",
    "file": "td.json",
-   "bytes": 172,
-   "tunnelCount": 1,
+   "bytes": 239,
+   "tunnelCount": 2,
    "bbox": [
     16.0534,
-    8.6059,
-    16.0543,
+    7.9617,
+    17.9207,
     8.6065
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "8b3a496715490804dee9e7e42e9ef42653a1d61b31befc041b7e441a57b85fee"
+   "generatedAt": "2026-12-09",
+   "sha256": "76ecb8a7484048812060bcadedace2f98c18eee76657146d9ffdd6246d2afc94"
   },
   {
    "id": "TN",
    "name": "Tunesien",
    "continent": "AF",
    "file": "tn.json",
-   "bytes": 2891,
+   "bytes": 2960,
    "tunnelCount": 47,
    "bbox": [
     8.3344,
@@ -2431,24 +2416,24 @@
     10.5613,
     36.8695
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "7c402de737cb0055d3536ab891a279af0db647b2491bbb720b7283117d569a2c"
+   "generatedAt": "2026-12-09",
+   "sha256": "fd7d0a41e9ee9664b6e92f480dc287180bf6103fc11e8a040fa278968ba10f74"
   },
   {
    "id": "TR",
    "name": "Türkei",
    "continent": "EU",
    "file": "tr.json",
-   "bytes": 223503,
-   "tunnelCount": 3654,
+   "bytes": 223706,
+   "tunnelCount": 3658,
    "bbox": [
     26.3166,
     36.041,
     44.3664,
     41.9636
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "a9aac4801fe32d12753eceedaac837957af94d203384dd484bb878f3c234da22"
+   "generatedAt": "2026-12-09",
+   "sha256": "dee567d998019c8bd9a245af06b9f76ed7e6f91c4143217bd1cb331376b7c685"
   },
   {
    "id": "TM",
@@ -2463,24 +2448,24 @@
     66.3741,
     38.1591
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "91fbf3e53d8de46a1a5c086fc5bfbe4da24d4e99080527ee501e5d2458ca1934"
+   "generatedAt": "2026-12-09",
+   "sha256": "c55e3bd409fb8a75c147953b2dc7eebdee3615bce08f72ac841a13714ec1d76f"
   },
   {
    "id": "UG",
    "name": "Uganda",
    "continent": "AF",
    "file": "ug.json",
-   "bytes": 1731,
-   "tunnelCount": 11,
+   "bytes": 977,
+   "tunnelCount": 8,
    "bbox": [
-    29.5843,
-    -1.288,
+    31.3697,
+    -0.6913,
     33.7393,
-    3.4148
+    3.3185
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c5a6e7555fac8415e59cae12cea0835a8442a8916231bc86923707e2a9f1da8f"
+   "generatedAt": "2026-12-09",
+   "sha256": "d0b01739037eb0d771911ed018da6ee48f554bb8b82d9ba6f3a977bacbf05051"
   },
   {
    "id": "UA",
@@ -2551,23 +2536,23 @@
    "name": "Usbekistan",
    "continent": "AS",
    "file": "uz.json",
-   "bytes": 11357,
-   "tunnelCount": 144,
+   "bytes": 11312,
+   "tunnelCount": 142,
    "bbox": [
     60.3754,
     38.0299,
     72.0327,
     41.552
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "4a28b4b621ac84c0cd4db1cfcf758e60eb784e7f7f6075da020e22bad5cfdcfb"
+   "generatedAt": "2026-12-09",
+   "sha256": "1a0778608d961a53abb3eb5b49071ed1c90d953b73bd3bae2c33570286514bc1"
   },
   {
    "id": "VE",
    "name": "Venezuela",
    "continent": "SA",
    "file": "ve.json",
-   "bytes": 14298,
+   "bytes": 14688,
    "tunnelCount": 122,
    "bbox": [
     -72.2456,
@@ -2575,31 +2560,31 @@
     -62.6981,
     10.5967
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "4a2c8f6ec0a42350ee1f855ac06a2b592362fd8daeee91bfaac13a4a5bbdd869"
+   "generatedAt": "2026-12-09",
+   "sha256": "eec3eafe4bdbf3a42242b96fe39a1c4862b1582b03c3386ab725232fc0fc5208"
   },
   {
    "id": "AE",
    "name": "Vereinigte Arabische Emirate",
    "continent": "AS",
    "file": "ae.json",
-   "bytes": 21019,
-   "tunnelCount": 337,
+   "bytes": 21466,
+   "tunnelCount": 345,
    "bbox": [
     51.6768,
     23.6617,
     56.3606,
     25.5146
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "be68d1c022700a93fbb983c9905c13db45941b1081139b359e5ed140e5dd542b"
+   "generatedAt": "2026-12-09",
+   "sha256": "3b72694eeb9fc80f2f460df2d3e23574b4cd6783a954cb051e19634e4ff75938"
   },
   {
    "id": "GB",
    "name": "Vereinigtes Königreich",
    "continent": "EU",
    "file": "gb.json",
-   "bytes": 213048,
+   "bytes": 213052,
    "tunnelCount": 2986,
    "bbox": [
     -7.3155,
@@ -2607,40 +2592,35 @@
     1.7805,
     57.65
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c748d8c4a8eaecea22be267df25d61c20a40e3e31a2e230726f607c5db00137b"
+   "generatedAt": "2026-12-09",
+   "sha256": "51a73d7337f5c3b133af46bcf75aab0bf0d801c0c6f0375b28882cbe0f5da7ba"
   },
   {
    "id": "VN",
    "name": "Vietnam",
    "continent": "AS",
    "file": "vn.json",
-   "bytes": 9158,
+   "bytes": 9532,
    "tunnelCount": 191,
    "bbox": [
     103.7464,
     9.6531,
     109.3999,
-    22.7757
+    22.9873
    ],
-   "generatedAt": "2026-12-05",
-   "sha256": "c44c6ebf2426c681fe96c070a6f16c4c36b94889383c8eacd5c9173ff724f23b"
+   "generatedAt": "2026-12-09",
+   "sha256": "8427620448b564902873efa411abf8379ff85be04f49b249f64eca2c1dd1fa11"
   },
   {
    "id": "CF",
    "name": "Zentralafrikanische Republik",
    "continent": "AF",
    "file": "cf.json",
-   "bytes": 200,
-   "tunnelCount": 1,
-   "bbox": [
-    17.9192,
-    7.9617,
-    17.9207,
-    7.9622
-   ],
-   "generatedAt": "2026-12-05",
-   "sha256": "12f5cac70c609501b7de32090919d755a662f3f6d8638f12e8777618b9d25d61"
+   "bytes": 107,
+   "tunnelCount": 0,
+   "bbox": null,
+   "generatedAt": "2026-12-09",
+   "sha256": "8701dd3e708bcad622ee6992cc61b87d9015e5bca4332fdf3f3cb85dddce5368"
   },
   {
    "id": "CY",
