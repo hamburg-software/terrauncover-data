@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "generatedAt": "2026-12-14",
+ "attribution": "© OpenStreetMap contributors (ODbL)",
+ "license": "ODbL-1.0",
+ "bundled": [
+  "DE"
+ ],
+ "regions": [
+  {
+   "id": "AT",
+   "name": "Austria",
+   "file": "at.json",
+   "bytes": 326593,
+   "gzipBytes": 182819,
+   "sha256": "94d3e9ed8de4b9e86180e663d0c048dfdc6af400a970da879adffb8567d51173",
+   "trackCount": 8117,
+   "stationCount": 1775,
+   "bbox": [
+    9.5589,
+    46.46,
+    17.1316,
+    48.9419
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "austria-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CH",
+   "name": "Switzerland",
+   "file": "ch.json",
+   "bytes": 365565,
+   "gzipBytes": 198340,
+   "sha256": "e6f58f07f6d118d972633a07a649814b6b38b4e1c99525aa05a3f06fb2ccf966",
+   "trackCount": 9768,
+   "stationCount": 2022,
+   "bbox": [
+    5.9112,
+    45.8292,
+    10.2885,
+    47.7487
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "switzerland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-ALS",
+   "name": "France – Alsace",
+   "file": "fr-als.json",
+   "bytes": 42377,
+   "gzipBytes": 23199,
+   "sha256": "fdd051f2ae38a2319cc73d106b1cdf498949a2df472961c9fb4d698841f4db56",
+   "trackCount": 1312,
+   "stationCount": 177,
+   "bbox": [
+    6.969,
+    47.5746,
+    8.2101,
+    49.0374
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "alsace-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-AQU",
+   "name": "France – Aquitaine",
+   "file": "fr-aqu.json",
+   "bytes": 73741,
+   "gzipBytes": 41226,
+   "sha256": "b5d0d75edf5946baf082656db8f679c4c457b58641647f764ff9d5f8fc727158",
+   "trackCount": 2391,
+   "stationCount": 227,
+   "bbox": [
+    -1.7919,
+    42.8646,
+    1.4398,
+    45.6097
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "aquitaine-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-AUV",
+   "name": "France – Auvergne",
+   "file": "fr-auv.json",
+   "bytes": 60481,
+   "gzipBytes": 35370,
+   "sha256": "32e1886aba8a2e963f9a0abce67e7beb766712da287af2c89e01d0b79b0f6b52",
+   "trackCount": 1695,
+   "stationCount": 130,
+   "bbox": [
+    2.0581,
+    44.6651,
+    4.3946,
+    46.6963
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "auvergne-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-BN",
+   "name": "France – Basse-Normandie",
+   "file": "fr-bn.json",
+   "bytes": 34502,
+   "gzipBytes": 19972,
+   "sha256": "1cc0d31eb3b37c98ff8eee8a3de81640ac9cc4f7291b1cd55b3daf1c1f3bae35",
+   "trackCount": 1077,
+   "stationCount": 62,
+   "bbox": [
+    -1.7842,
+    48.2491,
+    0.9515,
+    49.6335
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "basse-normandie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-BOU",
+   "name": "France – Bourgogne",
+   "file": "fr-bou.json",
+   "bytes": 86881,
+   "gzipBytes": 49733,
+   "sha256": "f1385daf64ec8e317cb32d6ba66c641903ab0f755788d1abde086a0334f754ee",
+   "trackCount": 2613,
+   "stationCount": 140,
+   "bbox": [
+    2.8506,
+    46.1741,
+    5.5771,
+    48.3858
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "bourgogne-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-BRE",
+   "name": "France – Bretagne",
+   "file": "fr-bre.json",
+   "bytes": 61407,
+   "gzipBytes": 35358,
+   "sha256": "be9eafa892d4c2918d13a38d89ee45a007e8b87bca497097c73e17acacb59934",
+   "trackCount": 1837,
+   "stationCount": 172,
+   "bbox": [
+    -4.5292,
+    47.4847,
+    -0.9929,
+    48.778
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "bretagne-latest.osm.pbf"
+   ]
+  }
+ ]
+}
