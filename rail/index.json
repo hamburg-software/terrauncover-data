@@ -8,6 +8,27 @@
  ],
  "regions": [
   {
+   "id": "AL",
+   "name": "Albania",
+   "file": "al.json",
+   "bytes": 12446,
+   "gzipBytes": 7368,
+   "sha256": "6a3fc9c95795c7897cb4c1600a844ab0eece5f4ca733ef7ea506df6b5a368ea5",
+   "trackCount": 363,
+   "stationCount": 42,
+   "bbox": [
+    19.4031,
+    40.3231,
+    20.6452,
+    42.3367
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "albania-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "AT",
    "name": "Austria",
    "file": "at.json",
@@ -26,6 +47,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "austria-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BA",
+   "name": "Bosnia-Herzegovina",
+   "file": "ba.json",
+   "bytes": 41658,
+   "gzipBytes": 24934,
+   "sha256": "7520f8df2a6e709f2474071c9e6e8730dad4ef95da6b9e6762db035fc7899af7",
+   "trackCount": 993,
+   "stationCount": 174,
+   "bbox": [
+    15.882,
+    42.8063,
+    19.5279,
+    45.2622
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "bosnia-herzegovina-latest.osm.pbf"
    ]
   },
   {
@@ -110,6 +152,48 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "denmark-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "ES",
+   "name": "Spain",
+   "file": "es.json",
+   "bytes": 687480,
+   "gzipBytes": 391866,
+   "sha256": "f3821cde17caa8a95c09b199b3afa42b773be058f19189667edc7c395bebb961",
+   "trackCount": 18256,
+   "stationCount": 2635,
+   "bbox": [
+    -8.7836,
+    36.1209,
+    3.2031,
+    43.7441
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "spain-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FI",
+   "name": "Finland",
+   "file": "fi.json",
+   "bytes": 154211,
+   "gzipBytes": 89150,
+   "sha256": "693ee758fb04869de469ca580b48c5421c67fb89c20d9354fdf400cd38328050",
+   "trackCount": 4327,
+   "stationCount": 338,
+   "bbox": [
+    21.3526,
+    59.8269,
+    30.9511,
+    67.352
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "finland-latest.osm.pbf"
    ]
   },
   {
@@ -806,6 +890,27 @@
    ]
   },
   {
+   "id": "IT-SU",
+   "name": "Italy – Sud",
+   "file": "it-su.json",
+   "bytes": 239498,
+   "gzipBytes": 130960,
+   "sha256": "0d7422897d202df52f97e4f0f100ef586338484995831533e907be17c4834611",
+   "trackCount": 7065,
+   "stationCount": 974,
+   "bbox": [
+    13.0136,
+    37.9166,
+    18.4812,
+    42.9195
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "sud-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LU",
    "name": "Luxembourg",
    "file": "lu.json",
@@ -845,6 +950,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "netherlands-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "NO",
+   "name": "Norway",
+   "file": "no.json",
+   "bytes": 197259,
+   "gzipBytes": 115302,
+   "sha256": "51c37a06f3e7631560a3213279e59edf06a1d65d577602b6f57384ab759a5d5e",
+   "trackCount": 5065,
+   "stationCount": 571,
+   "bbox": [
+    5.2321,
+    58.0909,
+    29.8185,
+    78.6702
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "norway-latest.osm.pbf"
    ]
   },
   {
@@ -1181,6 +1307,48 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "zachodniopomorskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PT",
+   "name": "Portugal",
+   "file": "pt.json",
+   "bytes": 125823,
+   "gzipBytes": 73011,
+   "sha256": "48dbb0629870fbe0f791e8922fb69c0841dd0dd1e259ba7ad81e44e50f4b2b47",
+   "trackCount": 2912,
+   "stationCount": 698,
+   "bbox": [
+    -9.4182,
+    37.0026,
+    -6.7709,
+    42.158
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "portugal-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SE",
+   "name": "Sweden",
+   "file": "se.json",
+   "bytes": 406916,
+   "gzipBytes": 237577,
+   "sha256": "b4a6952657262716d38410206f812db70b4675d478559f8994237d253feeba3c",
+   "trackCount": 10630,
+   "stationCount": 1092,
+   "bbox": [
+    11.1704,
+    55.3676,
+    24.1759,
+    68.434
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "sweden-latest.osm.pbf"
    ]
   }
  ]
