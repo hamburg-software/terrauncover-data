@@ -29,6 +29,27 @@
    ]
   },
   {
+   "id": "BE",
+   "name": "Belgium",
+   "file": "be.json",
+   "bytes": 245378,
+   "gzipBytes": 133263,
+   "sha256": "041df844fa2e3c7296d1b4c862bed4771a4307e40b2a8004fdd66ed9b757b043",
+   "trackCount": 8201,
+   "stationCount": 811,
+   "bbox": [
+    2.5954,
+    49.4833,
+    6.2065,
+    51.4953
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "belgium-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "CH",
    "name": "Switzerland",
    "file": "ch.json",
@@ -47,6 +68,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "switzerland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "DK",
+   "name": "Denmark",
+   "file": "dk.json",
+   "bytes": 126554,
+   "gzipBytes": 70871,
+   "sha256": "697d2a58a0c6161c57ddebbb450a33c557389503ccbb308ca21b9ce4122a510e",
+   "trackCount": 3563,
+   "stationCount": 640,
+   "bbox": [
+    8.1422,
+    54.5761,
+    12.8925,
+    57.7252
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "denmark-latest.osm.pbf"
    ]
   },
   {
@@ -509,6 +551,132 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "pays-de-la-loire-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-PIC",
+   "name": "France – Picardie",
+   "file": "fr-pic.json",
+   "bytes": 68443,
+   "gzipBytes": 39799,
+   "sha256": "f4b44dc8b748e378cc4339b786bdf95b6e7b92e2ce03db0f2d6c8025a4688104",
+   "trackCount": 2015,
+   "stationCount": 185,
+   "bbox": [
+    1.3764,
+    48.9319,
+    4.2248,
+    50.4078
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "picardie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-RHA",
+   "name": "France – Rhone-Alpes",
+   "file": "fr-rha.json",
+   "bytes": 168361,
+   "gzipBytes": 92696,
+   "sha256": "3d1e509a24257b3829839476b40a65f936ce725c853d1bd4515b5389b00c7a57",
+   "trackCount": 5066,
+   "stationCount": 379,
+   "bbox": [
+    3.7834,
+    44.2535,
+    6.9643,
+    46.4229
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "rhone-alpes-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "LU",
+   "name": "Luxembourg",
+   "file": "lu.json",
+   "bytes": 25186,
+   "gzipBytes": 14309,
+   "sha256": "2548dc81b5c62e795911668c62c32e46e5bcc94ae8465cf7582ba6155f128582",
+   "trackCount": 707,
+   "stationCount": 94,
+   "bbox": [
+    5.8022,
+    49.453,
+    6.5114,
+    50.1789
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "luxembourg-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "NL",
+   "name": "Netherlands",
+   "file": "nl.json",
+   "bytes": 190915,
+   "gzipBytes": 100420,
+   "sha256": "c8f4419c5a05f414d8235f6d28f602f6371fad1972ec3a84085247e5f302dcd7",
+   "trackCount": 6537,
+   "stationCount": 704,
+   "bbox": [
+    3.5929,
+    50.7501,
+    7.2222,
+    53.4625
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "netherlands-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-DS",
+   "name": "Poland – Lower Silesian Voivodeship",
+   "file": "pl-ds.json",
+   "bytes": 75711,
+   "gzipBytes": 43032,
+   "sha256": "5652acffed3ae92d8f500cc1ecaf59ccedb554d722fb44e541f56b39fbb0296c",
+   "trackCount": 1950,
+   "stationCount": 401,
+   "bbox": [
+    14.8096,
+    50.0868,
+    17.6682,
+    51.7916
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "dolnoslaskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-KP",
+   "name": "Poland – Kuyavian-Pomeranian Voivodeship",
+   "file": "pl-kp.json",
+   "bytes": 40219,
+   "gzipBytes": 22679,
+   "sha256": "551fa2747a5011b7944868c42ba6a26ed1342d7b320de96d4194eb23b08b885c",
+   "trackCount": 1103,
+   "stationCount": 235,
+   "bbox": [
+    17.3236,
+    52.302,
+    19.6296,
+    53.8338
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "kujawsko-pomorskie-latest.osm.pbf"
    ]
   }
  ]
