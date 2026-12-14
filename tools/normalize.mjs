@@ -1,6 +1,7 @@
 // Normalizes freshly built payloads into the published catalog format.
 //
 //   node tools/normalize.mjs tunnels   <catalog.json>          (payloads sit next to the catalog)
+//   node tools/normalize.mjs rail      <catalog.json>          (payloads sit next to the catalog)
 //   node tools/normalize.mjs festivals <in-index.json> <out.json>
 //
 // Rewrites bytes + sha256 from the real files (and, for festivals, the canonical file name and
@@ -8,6 +9,7 @@
 import { readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, resolve, basename } from 'node:path';
+import { gzipSync } from 'node:zlib';
 
 const [mode, ...paths] = process.argv.slice(2);
 
@@ -35,6 +37,70 @@ function orderedTunnel(entry) {
   for (const k of Object.keys(entry).sort()) if (!(k in out)) out[k] = entry[k];
   return out;
 }
+const RAIL_CATALOG_FIELD_ORDER = ['v', 'generatedAt', 'attribution', 'license', 'bundled', 'regions'];
+const RAIL_REGION_FIELD_ORDER = ['id', 'name', 'file', 'bytes', 'gzipBytes', 'sha256', 'trackCount',
+  'stationCount', 'bbox', 'generatedAt', 'sourceDate', 'sourceFiles'];
+function orderedRailCatalog(cat) {
+  const out = {};
+  for (const k of RAIL_CATALOG_FIELD_ORDER) if (k in cat) out[k] = cat[k];
+  for (const k of Object.keys(cat).sort()) if (!(k in out)) out[k] = cat[k];
+  return out;
+}
+function orderedRailRegion(entry) {
+  const out = {};
+  for (const k of RAIL_REGION_FIELD_ORDER) if (k in entry) out[k] = entry[k];
+  for (const k of Object.keys(entry).sort()) if (!(k in out)) out[k] = entry[k];
+  return out;
+}
+function computeRailBboxFromPayload(data) {
+  let minLat = Infinity;
+  let minLng = Infinity;
+  let maxLat = -Infinity;
+  let maxLng = -Infinity;
+  const round4 = (v) => Math.round(v * 1e4) / 1e4;
+  for (const tr of data.tracks ?? []) {
+    if (!Array.isArray(tr) || typeof tr[1] !== 'string') continue;
+    const encoded = tr[1];
+    let idx = 0;
+    let lat = 0;
+    let lng = 0;
+    while (idx < encoded.length) {
+      let shift = 0;
+      let res = 0;
+      let b;
+      do {
+        b = encoded.charCodeAt(idx++) - 63;
+        res |= (b & 0x1f) << shift;
+        shift += 5;
+      } while (b >= 0x20 && idx < encoded.length);
+      lat += res & 1 ? ~(res >>> 1) : res >>> 1;
+      shift = 0;
+      res = 0;
+      do {
+        b = encoded.charCodeAt(idx++) - 63;
+        res |= (b & 0x1f) << shift;
+        shift += 5;
+      } while (b >= 0x20 && idx < encoded.length);
+      lng += res & 1 ? ~(res >>> 1) : res >>> 1;
+      const dLat = lat / 1e5;
+      const dLng = lng / 1e5;
+      if (dLat < minLat) minLat = dLat;
+      if (dLat > maxLat) maxLat = dLat;
+      if (dLng < minLng) minLng = dLng;
+      if (dLng > maxLng) maxLng = dLng;
+    }
+  }
+  for (const st of data.stations ?? []) {
+    if (!Array.isArray(st) || st.length < 3) continue;
+    const dLat = st[1] / 1e5;
+    const dLng = st[2] / 1e5;
+    if (dLat < minLat) minLat = dLat;
+    if (dLat > maxLat) maxLat = dLat;
+    if (dLng < minLng) minLng = dLng;
+    if (dLng > maxLng) maxLng = dLng;
+  }
+  return Number.isFinite(minLat) ? [round4(minLng), round4(minLat), round4(maxLng), round4(maxLat)] : null;
+}
 const PUBLIC_BASE = 'https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main';
 
 if (mode === 'tunnels' && paths[0]) {
@@ -60,6 +126,69 @@ if (mode === 'tunnels' && paths[0]) {
   cat.regions = (cat.regions ?? []).map(orderedTunnel);
   writeFileSync(catalogPath, JSON.stringify(cat, null, 1));
   console.log(`tunnels: ${cat.regions.length} regions, ${updated} entries refreshed`);
+} else if (mode === 'rail' && paths[0]) {
+  const catalogPath = resolve(paths[0]);
+  const dir = dirname(catalogPath);
+  const prevCat = JSON.parse(readFileSync(catalogPath, 'utf8'));
+  let updated = 0;
+  const regions = [];
+  for (const region of prevCat.regions ?? []) {
+    const file = resolve(dir, region.file);
+    if (!existsSync(file)) {
+      console.error(`missing payload: ${region.file}`);
+      process.exit(1);
+    }
+    const buf = readFileSync(file);
+    const sha = createHash('sha256').update(buf).digest('hex');
+    const gz = gzipSync(buf).length;
+    const data = JSON.parse(buf.toString('utf8'));
+    const trackCount = Array.isArray(data.tracks) ? data.tracks.length : region.trackCount;
+    const stationCount = Array.isArray(data.stations) ? data.stations.length : region.stationCount;
+    const computedBbox = computeRailBboxFromPayload(data);
+    const hasValidPayloadBbox =
+      Array.isArray(data.bbox) &&
+      data.bbox.length === 4 &&
+      data.bbox.every((n) => typeof n === 'number' && Number.isFinite(n));
+    // Prefer payload's own bbox when it agrees with decoded coordinates within 1e-3 deg
+    // (avoids 0.0001 rounding drift between float64 pre-encoding and 1e5-quantized polylines).
+    const bbox =
+      hasValidPayloadBbox &&
+      (!computedBbox || data.bbox.every((n, i) => Math.abs(n - computedBbox[i]) <= 1e-3))
+        ? data.bbox
+        : computedBbox ?? region.bbox ?? null;
+    const next = orderedRailRegion({
+      ...region,
+      id: data.id ?? region.id,
+      name: data.name ?? region.name,
+      bytes: buf.length,
+      gzipBytes: gz,
+      sha256: sha,
+      trackCount,
+      stationCount,
+      bbox,
+      generatedAt: data.generatedAt ?? region.generatedAt,
+      sourceDate: 'sourceDate' in data ? data.sourceDate : region.sourceDate ?? null,
+      sourceFiles: Array.isArray(data.sourceFiles) ? data.sourceFiles : region.sourceFiles ?? [],
+    });
+    if (canon(region) !== canon(next)) updated++;
+    regions.push(next);
+  }
+  regions.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  let generatedAt = prevCat.generatedAt ?? new Date().toISOString().slice(0, 10);
+  if (updated > 0 && !prevCat.generatedAt) {
+    generatedAt = new Date().toISOString().slice(0, 10);
+  }
+  const outCat = orderedRailCatalog({
+    ...prevCat,
+    v: 1,
+    generatedAt,
+    attribution: prevCat.attribution ?? '© OpenStreetMap contributors (ODbL)',
+    license: prevCat.license ?? 'ODbL-1.0',
+    bundled: Array.isArray(prevCat.bundled) ? prevCat.bundled : ['DE'],
+    regions,
+  });
+  writeFileSync(catalogPath, JSON.stringify(outCat, null, 1) + '\n');
+  console.log(`rail: ${regions.length} regions, ${updated} entries refreshed`);
 } else if (mode === 'festivals' && paths[0] && paths[1]) {
   const src = JSON.parse(readFileSync(resolve(paths[0]), 'utf8'));
   const srcDir = dirname(resolve(paths[0]));
@@ -113,6 +242,6 @@ if (mode === 'tunnels' && paths[0]) {
   writeFileSync(outPath, JSON.stringify(out, null, 1));
   console.log(`festivals: ${festivals.length} entries written to ${basename(outPath)}`);
 } else {
-  console.error('usage: node tools/normalize.mjs tunnels <catalog.json> | festivals <in.json> <out.json>');
+  console.error('usage: node tools/normalize.mjs tunnels <catalog.json> | rail <catalog.json> | festivals <in.json> <out.json>');
   process.exit(2);
 }
