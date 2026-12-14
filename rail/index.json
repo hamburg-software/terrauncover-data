@@ -638,6 +638,174 @@
    ]
   },
   {
+   "id": "GB-ENG",
+   "name": "United Kingdom – England",
+   "file": "gb-eng.json",
+   "bytes": 906026,
+   "gzipBytes": 488168,
+   "sha256": "9b1e279fc2dec8beeb23812a68d0955eafe891d1803090ad779b8f54ca43c065",
+   "trackCount": 28264,
+   "stationCount": 3813,
+   "bbox": [
+    -5.5328,
+    50.1211,
+    1.7805,
+    55.8198
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "england-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "GB-SCT",
+   "name": "United Kingdom – Scotland",
+   "file": "gb-sct.json",
+   "bytes": 148967,
+   "gzipBytes": 86950,
+   "sha256": "698ba13b1712c8238805b4a3bc0b362e891a70fa191ca1d83526183b2cb8e199",
+   "trackCount": 4123,
+   "stationCount": 457,
+   "bbox": [
+    -5.8459,
+    54.7716,
+    -2.0252,
+    58.5902
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "scotland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "GB-WLS",
+   "name": "United Kingdom – Wales",
+   "file": "gb-wls.json",
+   "bytes": 73927,
+   "gzipBytes": 43081,
+   "sha256": "fede4248e38309907f27ca28776d0b5108671950fd4b025f8ce94f241f5c1eb0",
+   "trackCount": 2000,
+   "stationCount": 353,
+   "bbox": [
+    -5.1883,
+    51.3854,
+    -2.6573,
+    53.347
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "wales-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IE",
+   "name": "Ireland and Northern Ireland",
+   "file": "ie.json",
+   "bytes": 78747,
+   "gzipBytes": 44333,
+   "sha256": "010c8418fac7507cfea640604dbdfdedf006c926061e1ad1f13f0b7f33878bf4",
+   "trackCount": 2351,
+   "stationCount": 263,
+   "bbox": [
+    -9.6992,
+    51.7199,
+    -5.6066,
+    55.2312
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "ireland-and-northern-ireland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IT-CE",
+   "name": "Italy – Centro",
+   "file": "it-ce.json",
+   "bytes": 204843,
+   "gzipBytes": 111366,
+   "sha256": "d3e7369176a90e02cd0dcfd662020345847a2729a9c41a21c446767167a57e4d",
+   "trackCount": 6258,
+   "stationCount": 722,
+   "bbox": [
+    9.7824,
+    41.2028,
+    13.9514,
+    44.482
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "centro-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IT-IS",
+   "name": "Italy – Isole",
+   "file": "it-is.json",
+   "bytes": 91872,
+   "gzipBytes": 53196,
+   "sha256": "2f821076f2f50d723f65c4cc09ef533b61a86a00ab11bfee0c247ae0facdf95a",
+   "trackCount": 2304,
+   "stationCount": 404,
+   "bbox": [
+    8.3219,
+    36.7296,
+    15.5627,
+    41.1812
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "isole-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IT-NE",
+   "name": "Italy – Nord-Est",
+   "file": "it-ne.json",
+   "bytes": 180936,
+   "gzipBytes": 96618,
+   "sha256": "98717ce0ccaef51a24d84bd5ae2ff62bee2cb7c6712c7155a84c4c34b6409e88",
+   "trackCount": 5856,
+   "stationCount": 680,
+   "bbox": [
+    9.3941,
+    43.9511,
+    13.9442,
+    47.0453
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "nord-est-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IT-NW",
+   "name": "Italy – Nord-Ovest",
+   "file": "it-nw.json",
+   "bytes": 254515,
+   "gzipBytes": 135536,
+   "sha256": "f6c5977dbea8ff5b4e54426023c65490d0b17940855f9cf2a3313b7a2bb373e3",
+   "trackCount": 7987,
+   "stationCount": 1201,
+   "bbox": [
+    6.6603,
+    43.7775,
+    11.3692,
+    46.3203
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "nord-ovest-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LU",
    "name": "Luxembourg",
    "file": "lu.json",
