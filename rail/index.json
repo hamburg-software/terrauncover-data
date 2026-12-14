@@ -678,6 +678,174 @@
    "sourceFiles": [
     "kujawsko-pomorskie-latest.osm.pbf"
    ]
+  },
+  {
+   "id": "PL-LB",
+   "name": "Poland – Lubusz Voivodeship",
+   "file": "pl-lb.json",
+   "bytes": 31141,
+   "gzipBytes": 17554,
+   "sha256": "5eb71aaab4f244960f04e3fb8e147edac0acbffcacdea63b01bf34de713a5a18",
+   "trackCount": 839,
+   "stationCount": 170,
+   "bbox": [
+    14.5295,
+    51.3638,
+    16.4773,
+    53.0161
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "lubuskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-LD",
+   "name": "Poland – Łódź Voivodeship",
+   "file": "pl-ld.json",
+   "bytes": 40714,
+   "gzipBytes": 22608,
+   "sha256": "7d7633ed041ae2a83fb31bb3e16729040b16e5d7cdfe5c4e2984e1abd9233e89",
+   "trackCount": 1139,
+   "stationCount": 257,
+   "bbox": [
+    18.0104,
+    50.9019,
+    20.5722,
+    52.4024
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "lodzkie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-LU",
+   "name": "Poland – Lublin Voivodeship",
+   "file": "pl-lu.json",
+   "bytes": 37568,
+   "gzipBytes": 21631,
+   "sha256": "e2379a59b5f3c168f3cdb4a23350b02b1ecad6c606899a7486cf9437a054d631",
+   "trackCount": 942,
+   "stationCount": 237,
+   "bbox": [
+    21.7524,
+    50.2286,
+    24.1523,
+    52.1133
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "lubelskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-MA",
+   "name": "Poland – Lesser Poland Voivodeship",
+   "file": "pl-ma.json",
+   "bytes": 53939,
+   "gzipBytes": 30623,
+   "sha256": "5c75b0353347e27cf8dbc42246f4154e57d5fddaaf35ee9811ea17b7600e6a5a",
+   "trackCount": 1360,
+   "stationCount": 286,
+   "bbox": [
+    19.0746,
+    49.2857,
+    21.3331,
+    50.553
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "malopolskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-MZ",
+   "name": "Poland – Mazovian Voivodeship",
+   "file": "pl-mz.json",
+   "bytes": 79798,
+   "gzipBytes": 43192,
+   "sha256": "6e2a4b5a16d7beeab4b482d2290231c18d98dcbfa13101424bfc6912d50868d3",
+   "trackCount": 2171,
+   "stationCount": 635,
+   "bbox": [
+    19.3165,
+    51.0959,
+    23.0093,
+    53.3945
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "mazowieckie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-OP",
+   "name": "Poland – Opole Voivodeship",
+   "file": "pl-op.json",
+   "bytes": 28286,
+   "gzipBytes": 15583,
+   "sha256": "d7d69afca0baf5366f88b131603c71e72dbc5e05daf30017d94d5b2be4bbd964",
+   "trackCount": 785,
+   "stationCount": 168,
+   "bbox": [
+    16.9158,
+    49.9351,
+    18.688,
+    51.2245
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "opolskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-PD",
+   "name": "Poland – Podlaskie Voivodeship",
+   "file": "pl-pd.json",
+   "bytes": 21678,
+   "gzipBytes": 12904,
+   "sha256": "7398f173651e16da64a06db27a725c0119b9c87aa267cb2498b06fa47ede1be7",
+   "trackCount": 512,
+   "stationCount": 143,
+   "bbox": [
+    21.8609,
+    52.3418,
+    24.0081,
+    54.2935
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "podlaskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-PK",
+   "name": "Poland – Subcarpathian Voivodeship",
+   "file": "pl-pk.json",
+   "bytes": 35872,
+   "gzipBytes": 20505,
+   "sha256": "f3328e4551315180a34eac121cacf0c3bf0fc2c7cbe225a49b5f2422f7900bf1",
+   "trackCount": 865,
+   "stationCount": 253,
+   "bbox": [
+    21.0836,
+    48.9865,
+    23.5797,
+    50.8288
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "podkarpackie-latest.osm.pbf"
+   ]
   }
  ]
 }
