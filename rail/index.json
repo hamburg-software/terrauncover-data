@@ -342,6 +342,174 @@
    "sourceFiles": [
     "limousin-latest.osm.pbf"
    ]
+  },
+  {
+   "id": "FR-LOR",
+   "name": "France – Lorraine",
+   "file": "fr-lor.json",
+   "bytes": 95185,
+   "gzipBytes": 54723,
+   "sha256": "3d8763cc7e5289d897e81aa2689f6c4e408dfd22bac32efff0176993ef51a411",
+   "trackCount": 2552,
+   "stationCount": 152,
+   "bbox": [
+    4.9103,
+    47.9375,
+    7.5299,
+    49.5862
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "lorraine-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-LR",
+   "name": "France – Languedoc-Roussillon",
+   "file": "fr-lr.json",
+   "bytes": 70565,
+   "gzipBytes": 41002,
+   "sha256": "f838102d6c3a6c94b05543416b8ac15bfcb796c295df702855c843e6c8fe4f6a",
+   "trackCount": 2100,
+   "stationCount": 150,
+   "bbox": [
+    1.784,
+    42.42,
+    4.8123,
+    44.9203
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "languedoc-roussillon-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-MP",
+   "name": "France – Midi-Pyrenees",
+   "file": "fr-mp.json",
+   "bytes": 75838,
+   "gzipBytes": 43492,
+   "sha256": "ae0c1f0527925a742a628e4933b8f470fad80302c7cf1bdaba7cba67c16fc4d5",
+   "trackCount": 2197,
+   "stationCount": 217,
+   "bbox": [
+    -0.1968,
+    42.5411,
+    3.2265,
+    45.0524
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "midi-pyrenees-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-MQ",
+   "name": "France – Martinique",
+   "file": "fr-mq.json",
+   "bytes": 396,
+   "gzipBytes": 308,
+   "sha256": "f7fadc274ea1eebecd920f80dc243e59a673b10ca0984837b6188f20c4316d6a",
+   "trackCount": 2,
+   "stationCount": 3,
+   "bbox": [
+    -61.0097,
+    14.775,
+    -60.9981,
+    14.7837
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "martinique-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-NPC",
+   "name": "France – Nord-Pas-de-Calais",
+   "file": "fr-npc.json",
+   "bytes": 81969,
+   "gzipBytes": 45627,
+   "sha256": "2e99ed8a293cb095a3e4e2b11ad42ad4be31e70aa37fea2aa345597832776eab",
+   "trackCount": 2615,
+   "stationCount": 276,
+   "bbox": [
+    1.133,
+    49.9435,
+    4.1269,
+    51.0957
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "nord-pas-de-calais-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-PAC",
+   "name": "France – Provence Alpes-Cote-d'Azur",
+   "file": "fr-pac.json",
+   "bytes": 86601,
+   "gzipBytes": 48270,
+   "sha256": "771e58a773d26e49fcb7a7f48c47f551c74fa05286b1a2ab80705c35d8a08ec1",
+   "trackCount": 2504,
+   "stationCount": 260,
+   "bbox": [
+    4.6265,
+    43.1019,
+    7.6091,
+    44.8939
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "provence-alpes-cote-d-azur-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-PC",
+   "name": "France – Poitou-Charentes",
+   "file": "fr-pc.json",
+   "bytes": 54904,
+   "gzipBytes": 31087,
+   "sha256": "570784a0147d271bfee2ef1b2ed8459ac1e99282af851ff8de89d12363c04695",
+   "trackCount": 1749,
+   "stationCount": 108,
+   "bbox": [
+    -1.2413,
+    45.0941,
+    1.1039,
+    47.1204
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "poitou-charentes-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-PDL",
+   "name": "France – Pays de la Loire",
+   "file": "fr-pdl.json",
+   "bytes": 69182,
+   "gzipBytes": 38346,
+   "sha256": "fd8c5acfde01e73e90fcf49a51ba8897af3f0b09ee7e89d5f4f895951611ada8",
+   "trackCount": 2361,
+   "stationCount": 156,
+   "bbox": [
+    -2.5073,
+    46.3139,
+    0.8844,
+    48.4221
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "pays-de-la-loire-latest.osm.pbf"
+   ]
   }
  ]
 }
