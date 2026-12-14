@@ -174,6 +174,174 @@
    "sourceFiles": [
     "bretagne-latest.osm.pbf"
    ]
+  },
+  {
+   "id": "FR-CEN",
+   "name": "France – Centre",
+   "file": "fr-cen.json",
+   "bytes": 75307,
+   "gzipBytes": 43015,
+   "sha256": "aaeb6feca633103f35ed27323632789c494560ded580761f299132baced1efbc",
+   "trackCount": 2366,
+   "stationCount": 190,
+   "bbox": [
+    0.0454,
+    46.3396,
+    3.0667,
+    48.9313
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "centre-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-CHA",
+   "name": "France – Champagne Ardenne",
+   "file": "fr-cha.json",
+   "bytes": 63288,
+   "gzipBytes": 36604,
+   "sha256": "8e81d7a2641b2a8cd3465af44e005caf4e0202ceb72df236d162a6463f054736",
+   "trackCount": 1824,
+   "stationCount": 76,
+   "bbox": [
+    3.4161,
+    47.5739,
+    5.8396,
+    50.1514
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "champagne-ardenne-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-COR",
+   "name": "France – Corse",
+   "file": "fr-cor.json",
+   "bytes": 13251,
+   "gzipBytes": 8256,
+   "sha256": "28972a1052787704f6eb8be122d1c84c4e76f7617f62781283b2d7ade9cb7a42",
+   "trackCount": 244,
+   "stationCount": 65,
+   "bbox": [
+    8.7391,
+    41.9274,
+    9.449,
+    42.7022
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "corse-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-FC",
+   "name": "France – Franche Comte",
+   "file": "fr-fc.json",
+   "bytes": 48395,
+   "gzipBytes": 27679,
+   "sha256": "8f15c566a5db5f7e7fc4ed86725ddb24399c6443de3b41fa8ea90589654aae35",
+   "trackCount": 1377,
+   "stationCount": 88,
+   "bbox": [
+    5.2543,
+    46.3865,
+    7.0149,
+    47.9969
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "franche-comte-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-GP",
+   "name": "France – Guadeloupe",
+   "file": "fr-gp.json",
+   "bytes": 399,
+   "gzipBytes": 315,
+   "sha256": "e1be863efd6c06f251ddff032c916723006fa739c5239b8c375d1ff36a66004f",
+   "trackCount": 2,
+   "stationCount": 3,
+   "bbox": [
+    -61.5166,
+    16.3969,
+    -61.4841,
+    16.4179
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "guadeloupe-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-HN",
+   "name": "France – Haute-Normandie",
+   "file": "fr-hn.json",
+   "bytes": 43637,
+   "gzipBytes": 25068,
+   "sha256": "8e3db63e563a082cd4f1a834521fd32826115d0ea1393cefe13160feadac3902",
+   "trackCount": 1370,
+   "stationCount": 74,
+   "bbox": [
+    0.1104,
+    48.7414,
+    1.8201,
+    50.0639
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "haute-normandie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-IDF",
+   "name": "France – Ile-de-France",
+   "file": "fr-idf.json",
+   "bytes": 194782,
+   "gzipBytes": 106011,
+   "sha256": "b63ddec83e57d5c40002d3abde3413327433c8f0f36e95eff769d25bd8bf9916",
+   "trackCount": 5702,
+   "stationCount": 1089,
+   "bbox": [
+    1.493,
+    48.1527,
+    3.4543,
+    49.1896
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "ile-de-france-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FR-LIM",
+   "name": "France – Limousin",
+   "file": "fr-lim.json",
+   "bytes": 43763,
+   "gzipBytes": 25794,
+   "sha256": "4c2912a73005dfa7b093ba14836e08430e51d4845b2a028943d29d2cf7689874",
+   "trackCount": 1207,
+   "stationCount": 82,
+   "bbox": [
+    0.8098,
+    44.9185,
+    2.5027,
+    46.443
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "limousin-latest.osm.pbf"
+   ]
   }
  ]
 }
