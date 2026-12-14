@@ -71,6 +71,27 @@
    ]
   },
   {
+   "id": "CZ",
+   "name": "Czech Republic",
+   "file": "cz.json",
+   "bytes": 476133,
+   "gzipBytes": 270457,
+   "sha256": "b9130223179a48062f58d95cf5beca7e1293977dc951644c3cf3fccbf111b5a6",
+   "trackCount": 9792,
+   "stationCount": 3102,
+   "bbox": [
+    12.1304,
+    48.5865,
+    18.7682,
+    51.0437
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "czech-republic-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "DK",
    "name": "Denmark",
    "file": "dk.json",
@@ -596,6 +617,27 @@
    ]
   },
   {
+   "id": "GB-CI",
+   "name": "United Kingdom – Channel Islands",
+   "file": "gb-ci.json",
+   "bytes": 564,
+   "gzipBytes": 445,
+   "sha256": "9aa0af9d3cf8cb7d6008e9e5d50bae08d1730fe318d30e4058072a733860a146",
+   "trackCount": 5,
+   "stationCount": 3,
+   "bbox": [
+    -2.2005,
+    49.719,
+    -2.1653,
+    49.7281
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "guernsey-jersey-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LU",
    "name": "Luxembourg",
    "file": "lu.json",
@@ -845,6 +887,132 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "podkarpackie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-PM",
+   "name": "Poland – Pomeranian Voivodeship",
+   "file": "pl-pm.json",
+   "bytes": 44294,
+   "gzipBytes": 25388,
+   "sha256": "1589d0376889214dd4dd5054040692836ca29fc9352b17290b38427cf02384e1",
+   "trackCount": 1104,
+   "stationCount": 290,
+   "bbox": [
+    16.6902,
+    53.3599,
+    19.2984,
+    54.7978
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "pomorskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-SK",
+   "name": "Poland – Świętokrzyskie Voivodeship",
+   "file": "pl-sk.json",
+   "bytes": 27862,
+   "gzipBytes": 16383,
+   "sha256": "a4ecadca6f1ac8ed3a17b29dbd9b236c642abf42bbee0887d28e154601401494",
+   "trackCount": 671,
+   "stationCount": 112,
+   "bbox": [
+    19.739,
+    50.4362,
+    21.8135,
+    51.2771
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "swietokrzyskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-SL",
+   "name": "Poland – Silesian Voivodeship",
+   "file": "pl-sl.json",
+   "bytes": 87524,
+   "gzipBytes": 48127,
+   "sha256": "704d9e0b2fa1050f22f0b4e0286ac13074784cf0ef1b3f4fe3a99e5a99cffacd",
+   "trackCount": 2476,
+   "stationCount": 354,
+   "bbox": [
+    18.0113,
+    49.3854,
+    19.9082,
+    51.1115
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "slaskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-WN",
+   "name": "Poland – Warmian-Masurian Voivodeship",
+   "file": "pl-wn.json",
+   "bytes": 36537,
+   "gzipBytes": 21351,
+   "sha256": "98385402a02c7e9ee5c979082d8e51caf5bc66c5fe5a58e75a3d551c354016de",
+   "trackCount": 876,
+   "stationCount": 200,
+   "bbox": [
+    19.1778,
+    53.1303,
+    22.7502,
+    54.5053
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "warminsko-mazurskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-WP",
+   "name": "Poland – Greater Poland Voivodeship",
+   "file": "pl-wp.json",
+   "bytes": 69639,
+   "gzipBytes": 37841,
+   "sha256": "bae00ca06176c05b76a20c1752de0bb99e63d6fc900e1294d851efaadf5fa6e9",
+   "trackCount": 2007,
+   "stationCount": 465,
+   "bbox": [
+    15.834,
+    51.0632,
+    19.1288,
+    53.6903
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "wielkopolskie-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PL-ZP",
+   "name": "Poland – West Pomeranian Voivodeship",
+   "file": "pl-zp.json",
+   "bytes": 39243,
+   "gzipBytes": 22543,
+   "sha256": "df8deb45e46b0d6b25b5083ea01dc21ff51841f0ae71db0d945e3b1bde620fff",
+   "trackCount": 958,
+   "stationCount": 271,
+   "bbox": [
+    14.1905,
+    52.6115,
+    16.9899,
+    54.4286
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "zachodniopomorskie-latest.osm.pbf"
    ]
   }
  ]
