@@ -1940,6 +1940,27 @@
    ]
   },
   {
+   "id": "LK",
+   "name": "Sri Lanka",
+   "file": "lk.json",
+   "bytes": 58795,
+   "gzipBytes": 33683,
+   "sha256": "4b714f022fe9290e53eb979517fa767c8a205a2687c736bee1ad1bb6cfece081",
+   "trackCount": 1342,
+   "stationCount": 373,
+   "bbox": [
+    79.7286,
+    5.9434,
+    81.7003,
+    9.8145
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "sri-lanka-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LT",
    "name": "Lithuania",
    "file": "lt.json",
@@ -2087,6 +2108,48 @@
    ]
   },
   {
+   "id": "MM",
+   "name": "Myanmar (a.k.a. Burma)",
+   "file": "mm.json",
+   "bytes": 148186,
+   "gzipBytes": 86341,
+   "sha256": "d8154209e2a8871f41a510e668de77d1ef09c0793617367d741bfb2d0a78a773",
+   "trackCount": 3396,
+   "stationCount": 782,
+   "bbox": [
+    92.8142,
+    14.0899,
+    99.5718,
+    25.443
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "myanmar-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MN",
+   "name": "Mongolia",
+   "file": "mn.json",
+   "bytes": 40336,
+   "gzipBytes": 26609,
+   "sha256": "908f8c85ccdc738b49418565871d444828e9b83feb407f93abe5eb23ed9de7ea",
+   "trackCount": 577,
+   "stationCount": 117,
+   "bbox": [
+    95.3486,
+    42.077,
+    116.8432,
+    50.3826
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "mongolia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "MX",
    "name": "Mexico",
    "file": "mx.json",
@@ -2105,6 +2168,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "mexico-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MY",
+   "name": "Malaysia, Singapore, and Brunei",
+   "file": "my.json",
+   "bytes": 122443,
+   "gzipBytes": 70874,
+   "sha256": "7886a8a9415cce2d44a5277e7922235e4a5557b7180e29b981eae479cf59ce0f",
+   "trackCount": 2932,
+   "stationCount": 709,
+   "bbox": [
+    99.6613,
+    1.2509,
+    116.0686,
+    6.6683
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "malaysia-singapore-brunei-latest.osm.pbf"
    ]
   },
   {
@@ -2150,6 +2234,27 @@
    ]
   },
   {
+   "id": "NP",
+   "name": "Nepal",
+   "file": "np.json",
+   "bytes": 3047,
+   "gzipBytes": 1900,
+   "sha256": "05ab47236a6328da9ab18c71995ec05a2fbd02c93528265494869fd6d7cb9705",
+   "trackCount": 80,
+   "stationCount": 21,
+   "bbox": [
+    81.1702,
+    26.3923,
+    87.2655,
+    28.2947
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "nepal-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "PA",
    "name": "Panama",
    "file": "pa.json",
@@ -2168,6 +2273,48 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "panama-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PH",
+   "name": "Philippines",
+   "file": "ph.json",
+   "bytes": 19572,
+   "gzipBytes": 11364,
+   "sha256": "32ec9890afefdff679642ad1bbcbfa94db9d468ed8cd1c35fb995a4f000e0663",
+   "trackCount": 430,
+   "stationCount": 174,
+   "bbox": [
+    120.6868,
+    9.6113,
+    124.8687,
+    15.0267
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "philippines-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PK",
+   "name": "Pakistan",
+   "file": "pk.json",
+   "bytes": 120826,
+   "gzipBytes": 67540,
+   "sha256": "c8f3774bdefc69e08202a3efab4f603a9fe50c6f9b82db30862ffbcc16500f5b",
+   "trackCount": 3387,
+   "stationCount": 737,
+   "bbox": [
+    61.462,
+    24.6623,
+    75.1553,
+    34.5149
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "pakistan-latest.osm.pbf"
    ]
   },
   {
@@ -2819,6 +2966,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "el-salvador-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SY",
+   "name": "Syria",
+   "file": "sy.json",
+   "bytes": 40702,
+   "gzipBytes": 24198,
+   "sha256": "997e0567a6be7fac389bcc2bb52000826f91e01cfb88cc9ac6051b15f16d25ac",
+   "trackCount": 1039,
+   "stationCount": 104,
+   "bbox": [
+    35.7873,
+    32.4667,
+    42.0947,
+    37.1849
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "syria-latest.osm.pbf"
    ]
   },
   {
