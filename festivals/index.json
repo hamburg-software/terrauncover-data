@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-15",
  "festivals": [
   {
    "id": "hoernerfest",
@@ -28,16 +28,16 @@
    "city": "Wacken",
    "region": "Schleswig-Holstein",
    "center": [
-    54.0279,
-    9.3578
+    54.02861,
+    9.366418
    ],
    "typicalMonth": "August",
    "zoneCount": 7,
    "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_wacken.json",
-   "bytes": 1586,
-   "sha256": "c8aff503670c8d2f54575359e50bd568435b6d933cd53b04f7e76693bfb80108",
+   "bytes": 1583,
+   "sha256": "14b6550e8c3980071bd0962c4799744f041db2f5b02428eb777ebae938db27aa",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_wacken.json"
   },
   {
@@ -85,16 +85,16 @@
    "city": "Scheeßel",
    "region": "Niedersachsen",
    "center": [
-    53.1687,
-    9.4867
+    53.15772,
+    9.52101
    ],
    "typicalMonth": "Juni",
    "zoneCount": 7,
    "stageCount": 4,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_hurricane.json",
-   "bytes": 1484,
-   "sha256": "15e9df5d9120820b003e8cf1d94770f404a342ea9aebe5c9ea8c7cb276aece17",
+   "bytes": 1482,
+   "sha256": "0d7ac128fc66d4d10e2da7b223d0c65738d85966f252f8f891e4c04a9c2dc935",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_hurricane.json"
   },
   {
@@ -104,16 +104,16 @@
    "city": "Neuhausen ob Eck",
    "region": "Baden-Württemberg",
    "center": [
-    47.9815,
-    8.8981
+    47.978097,
+    8.905254
    ],
    "typicalMonth": "Juni",
    "zoneCount": 6,
    "stageCount": 4,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_southside.json",
-   "bytes": 1314,
-   "sha256": "c02525ee3b9eb760dc49d1c26bac98b7fb2a687a2c2ede2efb28697e57d77f4b",
+   "bytes": 1317,
+   "sha256": "cdf69a3f2aa639f75268e3b98885d54e602cc4165242bd1ac4ca49a3c8935b52",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_southside.json"
   },
   {
@@ -123,16 +123,16 @@
    "city": "Dinkelsbühl (Sinbronn)",
    "region": "Bayern",
    "center": [
-    49.0914,
-    10.3714
+    49.05747,
+    10.40628
    ],
    "typicalMonth": "August",
    "zoneCount": 6,
    "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_summer_breeze.json",
-   "bytes": 1368,
-   "sha256": "5c5bf0d084259d31ccb46c8cf5029f3916862dccaadc84b8fdf45570346c7de6",
+   "bytes": 1370,
+   "sha256": "24d19bd0f4587ef0c4003f5bd97ded776e9e7322460ef7c76e45fb49f6974950",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_summer_breeze.json"
   },
   {
@@ -142,16 +142,16 @@
    "city": "Cuxhaven / Nordholz",
    "region": "Niedersachsen",
    "center": [
-    53.7675,
-    8.6586
+    53.758425,
+    8.673025
    ],
    "typicalMonth": "Juli",
    "zoneCount": 5,
    "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_deichbrand.json",
-   "bytes": 1172,
-   "sha256": "ab9f0a4bbb82cef887c8e890b88408a1e6cad8ef9199ae7704708552500813ec",
+   "bytes": 1174,
+   "sha256": "e90718c37cb0baa06495c0cd0de8129c60d386703f571dad64bcdbb54f9a5483",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_deichbrand.json"
   },
   {
@@ -161,16 +161,16 @@
    "city": "Lärz (Müritz Airpark)",
    "region": "Mecklenburg-Vorpommern",
    "center": [
-    53.3079,
-    12.7429
+    53.309712,
+    12.738605
    ],
    "typicalMonth": "Juni",
-   "zoneCount": 6,
-   "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "zoneCount": 25,
+   "stageCount": 12,
+   "updatedAt": "2026-12-15",
    "file": "festival_fusion.json",
-   "bytes": 1407,
-   "sha256": "6069d631f5813f95bb98b5bedd635a33cd290c2e2632bc227baf692b82b13f84",
+   "bytes": 9220,
+   "sha256": "35c194bc731d55b649665c42fd0c7052522b47aac749f0521c6defe7cbb15c40",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_fusion.json"
   },
   {
@@ -186,10 +186,10 @@
    "typicalMonth": "August",
    "zoneCount": 4,
    "stageCount": 2,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_highfield.json",
-   "bytes": 1033,
-   "sha256": "a9c309d722783bea544b4eb31b44b7f8bc6ad3a550de488eed9c92c8a687a2bf",
+   "bytes": 1039,
+   "sha256": "cbdadb33f0737ccbb75aef4077744ad7f5569adc038f09311acbb8bf113ef423",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_highfield.json"
   },
   {
@@ -237,16 +237,16 @@
    "city": "Neustadt-Glewe",
    "region": "Mecklenburg-Vorpommern",
    "center": [
-    53.3635,
-    11.6132
+    53.358395,
+    11.617967
    ],
    "typicalMonth": "Juli",
    "zoneCount": 5,
    "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_airbeat_one.json",
-   "bytes": 1187,
-   "sha256": "62c7dc78f1d8b711be2c22c447f9378cfb75b6f3891008f5c733f73ef4066b4c",
+   "bytes": 1191,
+   "sha256": "fc3f216034b5dc491c9bcfe0e72dbd4fb8905b9830fd437d4873cfcbeab52e33",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_airbeat_one.json"
   },
   {
@@ -256,16 +256,16 @@
    "city": "Kastellaun (Pydna)",
    "region": "Rheinland-Pfalz",
    "center": [
-    50.0493,
-    7.4239
+    50.042977,
+    7.425457
    ],
    "typicalMonth": "August",
    "zoneCount": 5,
    "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_nature_one.json",
-   "bytes": 1174,
-   "sha256": "d6149a5a8f3bb5d41bf54a95a3b2284d9d13bd03f5a2ba55da59f3034c66d776",
+   "bytes": 1186,
+   "sha256": "def96c1e60d2655c21cfbe7c57f1f55e195c5bf92ae96db854790465237d9d49",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_nature_one.json"
   },
   {
@@ -275,16 +275,16 @@
    "city": "Gräfenhainichen (Ferropolis)",
    "region": "Sachsen-Anhalt",
    "center": [
-    51.7544,
-    12.4488
+    51.758945,
+    12.448625
    ],
    "typicalMonth": "Juni",
    "zoneCount": 5,
    "stageCount": 3,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_full_force.json",
    "bytes": 1236,
-   "sha256": "dd1a895aca23edcf1a894c2d79d56e307263b23b7bedc4c4669ea4df94301d5e",
+   "sha256": "e8629631070134e653d512e5b98fb734067bb3c6436a62940a87d35d1927acd1",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_full_force.json"
   },
   {
@@ -294,16 +294,16 @@
    "city": "Gräfenhainichen (Ferropolis)",
    "region": "Sachsen-Anhalt",
    "center": [
-    51.7544,
-    12.4488
+    51.758945,
+    12.448625
    ],
    "typicalMonth": "Juli",
    "zoneCount": 4,
    "stageCount": 2,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_splash.json",
-   "bytes": 1035,
-   "sha256": "7208b1eda4121528796456f6fcec91df73a597a898717220a0c8f0a993c33686",
+   "bytes": 1037,
+   "sha256": "afd4de97cd99eff84a768ce3e8c487579ff019827d08ab54a5f38db18b7fd43d",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_splash.json"
   },
   {
@@ -319,10 +319,10 @@
    "typicalMonth": "August",
    "zoneCount": 4,
    "stageCount": 2,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_reload.json",
-   "bytes": 997,
-   "sha256": "57c9cd245f9dfc55d7dae153af9386916d5b6c78f7ae4be75ad2c6b36a0401a0",
+   "bytes": 998,
+   "sha256": "f353df5746c62b1eda20653391de978d9d8d7e83d7328f0f69424a59a8faa84f",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_reload.json"
   },
   {
@@ -332,16 +332,16 @@
    "city": "Rothenburg ob der Tauber",
    "region": "Bayern",
    "center": [
-    49.3739,
-    10.1728
+    49.379273,
+    10.172038
    ],
    "typicalMonth": "August",
    "zoneCount": 4,
    "stageCount": 2,
-   "updatedAt": "2026-12-07",
+   "updatedAt": "2026-12-15",
    "file": "festival_taubertal.json",
-   "bytes": 1062,
-   "sha256": "ef4815e79b5d4769c49de833235206d6aa9cc71bb5a82510312ae9f4caf174e8",
+   "bytes": 1070,
+   "sha256": "195cf2b79cda24ba1d8fba246cc588921778e5e81f9aec7a1c1c3f9cf61caa45",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_taubertal.json"
   }
  ]
