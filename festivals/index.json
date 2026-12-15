@@ -24,13 +24,14 @@
     9.7393
    ],
    "typicalMonth": "Juni",
+   "timezone": "Europe/Berlin",
    "quality": "gold",
    "zoneCount": 8,
    "stageCount": 2,
    "updatedAt": "2026-12-07",
    "file": "festival_hoernerfest.json",
-   "bytes": 2296,
-   "sha256": "4deb551ae286aa04fcc47ecc59d760869cb513816e779136dbb34787a201bf2c",
+   "bytes": 2355,
+   "sha256": "d20f7ab98378df61dce6627409a74c83dc3173eff294467c6343844ad01c807a",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_hoernerfest.json"
   },
   {
@@ -45,13 +46,14 @@
     9.366418
    ],
    "typicalMonth": "August",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 7,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
    "file": "festival_wacken.json",
-   "bytes": 1583,
-   "sha256": "14b6550e8c3980071bd0962c4799744f041db2f5b02428eb777ebae938db27aa",
+   "bytes": 1644,
+   "sha256": "2f0c2386f5736dfff19473d61d90190dbb8a417465a1470ae8c294ef1223eadf",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_wacken.json"
   },
   {
@@ -66,13 +68,14 @@
     6.9475
    ],
    "typicalMonth": "Juni",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 6,
    "stageCount": 3,
    "updatedAt": "2026-12-07",
    "file": "festival_rock_am_ring.json",
-   "bytes": 1369,
-   "sha256": "f824ca7a8eca830d390e1460e13650259543366da5ee03f2517c46010280eb3b",
+   "bytes": 1430,
+   "sha256": "9c44d5bba36e33d1beaf2a17766e5530dcd1e5f1250563eb3c7e9ebbd8a5d6bb",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rock_am_ring.json"
   },
   {
@@ -87,13 +90,14 @@
     11.1235
    ],
    "typicalMonth": "Juni",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-07",
    "file": "festival_rock_im_park.json",
-   "bytes": 1203,
-   "sha256": "ddbc571cb248a35db2113338512bd851475062b6e9c3185864cc6325141487f0",
+   "bytes": 1264,
+   "sha256": "911f3867b301ccb596c40156c38a0d35d5b5469f64c896512ccb126517b8f196",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rock_im_park.json"
   },
   {
@@ -104,17 +108,26 @@
    "region": "Niedersachsen",
    "country": "DE",
    "center": [
-    53.15772,
-    9.52101
+    53.158654,
+    9.521312
    ],
    "typicalMonth": "Juni",
-   "quality": "bronze",
-   "zoneCount": 7,
-   "stageCount": 4,
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Layout abgeleitet aus amtlichen Luftbildern (DOP20): LGLN (2026) Creative Commons Namensnennung – 4.0 International (CC BY 4.0)",
+   "sources": [
+    {
+     "name": "Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN)",
+     "license": "CC BY 4.0",
+     "url": "https://opendata.lgln.niedersachsen.de/doorman/noauth/dop_wms"
+    }
+   ],
+   "zoneCount": 15,
+   "stageCount": 1,
    "updatedAt": "2026-12-15",
    "file": "festival_hurricane.json",
-   "bytes": 1482,
-   "sha256": "0d7ac128fc66d4d10e2da7b223d0c65738d85966f252f8f891e4c04a9c2dc935",
+   "bytes": 5708,
+   "sha256": "354140bd6ed7be56b5572ff554ef6fd8ef8acbf86c78f6981692b628496677c9",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_hurricane.json"
   },
   {
@@ -129,13 +142,14 @@
     8.905254
    ],
    "typicalMonth": "Juni",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 6,
    "stageCount": 4,
    "updatedAt": "2026-12-15",
    "file": "festival_southside.json",
-   "bytes": 1317,
-   "sha256": "cdf69a3f2aa639f75268e3b98885d54e602cc4165242bd1ac4ca49a3c8935b52",
+   "bytes": 1378,
+   "sha256": "ad0686bb59a9b9f0ca659bb429ab7b4079b5988ad63bb28844fc74e02513983e",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_southside.json"
   },
   {
@@ -150,13 +164,14 @@
     10.40628
    ],
    "typicalMonth": "August",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 6,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
    "file": "festival_summer_breeze.json",
-   "bytes": 1370,
-   "sha256": "24d19bd0f4587ef0c4003f5bd97ded776e9e7322460ef7c76e45fb49f6974950",
+   "bytes": 1431,
+   "sha256": "ee4177c61b1cf1f4e9807e95f9a88989bf1f20507e3a50b90c0a3aedaadf1eee",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_summer_breeze.json"
   },
   {
@@ -171,13 +186,14 @@
     8.673025
    ],
    "typicalMonth": "Juli",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
    "file": "festival_deichbrand.json",
-   "bytes": 1174,
-   "sha256": "e90718c37cb0baa06495c0cd0de8129c60d386703f571dad64bcdbb54f9a5483",
+   "bytes": 1235,
+   "sha256": "abc023755f26745640148da842e5cff594bf7e9b607d3aa99d350d2b313947ed",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_deichbrand.json"
   },
   {
@@ -188,18 +204,26 @@
    "region": "Mecklenburg-Vorpommern",
    "country": "DE",
    "center": [
-    53.309712,
-    12.738605
+    53.310259,
+    12.739165
    ],
    "typicalMonth": "Juni",
-   "quality": "bronze",
-   "attribution": "© OpenStreetMap contributors (ODbL)",
-   "zoneCount": 25,
-   "stageCount": 12,
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Layout abgeleitet aus amtlichen Luftbildern (DOP20): © GeoBasis-DE/M-V 2026",
+   "sources": [
+    {
+     "name": "Landesamt für innere Verwaltung Mecklenburg-Vorpommern (LAiV M-V)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/adv_dop"
+    }
+   ],
+   "zoneCount": 38,
+   "stageCount": 14,
    "updatedAt": "2026-12-15",
    "file": "festival_fusion.json",
-   "bytes": 9220,
-   "sha256": "35c194bc731d55b649665c42fd0c7052522b47aac749f0521c6defe7cbb15c40",
+   "bytes": 12355,
+   "sha256": "7e7fdc49e09d7fd8df011392af65df155719866596747ce668b1676ef4d3c320",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_fusion.json"
   },
   {
@@ -214,13 +238,14 @@
     12.441266
    ],
    "typicalMonth": "August",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",
    "file": "festival_highfield.json",
-   "bytes": 1039,
-   "sha256": "cbdadb33f0737ccbb75aef4077744ad7f5569adc038f09311acbb8bf113ef423",
+   "bytes": 1100,
+   "sha256": "a8710b5c17f4d95c236bd14fd9776b9d54b83281bca37edd70e1607451d60871",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_highfield.json"
   },
   {
@@ -235,13 +260,14 @@
     9.9462
    ],
    "typicalMonth": "August",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 2,
    "updatedAt": "2026-12-07",
    "file": "festival_mera_luna.json",
-   "bytes": 1196,
-   "sha256": "0b6bc677a9f045cd77d622ad0af6a7a04b89b8a47914bd3a670d38cc0f15e5f5",
+   "bytes": 1257,
+   "sha256": "00e9d2d86293eabff0ced6f5fbe2173609f1e2e0d8ae7d4d076782b0778e2ab5",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_mera_luna.json"
   },
   {
@@ -256,13 +282,14 @@
     6.1422
    ],
    "typicalMonth": "Juli",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-07",
    "file": "festival_parookaville.json",
-   "bytes": 1155,
-   "sha256": "bc8a9c0cb4223ad3f35daabce1f5042645cc64f66537302ca2b78d9417f4e5a4",
+   "bytes": 1216,
+   "sha256": "9b66c550616cf20f84c95ac00718e27b2e536640c84a46455945e8fd66cc1e48",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_parookaville.json"
   },
   {
@@ -277,13 +304,14 @@
     11.617967
    ],
    "typicalMonth": "Juli",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
    "file": "festival_airbeat_one.json",
-   "bytes": 1191,
-   "sha256": "fc3f216034b5dc491c9bcfe0e72dbd4fb8905b9830fd437d4873cfcbeab52e33",
+   "bytes": 1252,
+   "sha256": "3e5a024ef6d51bed58bc67d3f06dbac5e3c1cb91261e78c55cfc76f80ff60f9f",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_airbeat_one.json"
   },
   {
@@ -294,17 +322,26 @@
    "region": "Rheinland-Pfalz",
    "country": "DE",
    "center": [
-    50.042977,
-    7.425457
+    50.043579,
+    7.425978
    ],
    "typicalMonth": "August",
-   "quality": "bronze",
-   "zoneCount": 5,
-   "stageCount": 3,
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Layout abgeleitet aus amtlichen Luftbildern (DOP20): ©GeoBasis-DE / LVermGeoRP (2026), dl-de/by-2-0",
+   "sources": [
+    {
+     "name": "Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz (LVermGeoRP)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geo4.service24.rlp.de/wms/rp_dop20.fcgi"
+    }
+   ],
+   "zoneCount": 15,
+   "stageCount": 6,
    "updatedAt": "2026-12-15",
    "file": "festival_nature_one.json",
-   "bytes": 1186,
-   "sha256": "def96c1e60d2655c21cfbe7c57f1f55e195c5bf92ae96db854790465237d9d49",
+   "bytes": 5666,
+   "sha256": "7c99f349ecad402dca1961624cebd983a5bb7594169ec31a88f8c866f54b4393",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_nature_one.json"
   },
   {
@@ -319,13 +356,14 @@
     12.448625
    ],
    "typicalMonth": "Juni",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
    "file": "festival_full_force.json",
-   "bytes": 1236,
-   "sha256": "e8629631070134e653d512e5b98fb734067bb3c6436a62940a87d35d1927acd1",
+   "bytes": 1297,
+   "sha256": "775fad0ad1eec6f2d81c3899045971f1d966810173f5ef067e4c318c9ce5f665",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_full_force.json"
   },
   {
@@ -340,13 +378,14 @@
     12.448625
    ],
    "typicalMonth": "Juli",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",
    "file": "festival_splash.json",
-   "bytes": 1037,
-   "sha256": "afd4de97cd99eff84a768ce3e8c487579ff019827d08ab54a5f38db18b7fd43d",
+   "bytes": 1098,
+   "sha256": "dea4f6eca0f80cab281c89d94ecaa7fe07a470b1ac330676acbd1bfd3d2d7f89",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_splash.json"
   },
   {
@@ -361,13 +400,14 @@
     8.81829
    ],
    "typicalMonth": "August",
+   "timezone": "Europe/Berlin",
    "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",
    "file": "festival_reload.json",
-   "bytes": 998,
-   "sha256": "f353df5746c62b1eda20653391de978d9d8d7e83d7328f0f69424a59a8faa84f",
+   "bytes": 1059,
+   "sha256": "cd5266f9093eb05d303757fc766ab0720c538a29bb70570fa5c1cf08e0a3a978",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_reload.json"
   },
   {
@@ -378,17 +418,26 @@
    "region": "Bayern",
    "country": "DE",
    "center": [
-    49.379273,
-    10.172038
+    49.37931,
+    10.172104
    ],
    "typicalMonth": "August",
-   "quality": "bronze",
-   "zoneCount": 4,
-   "stageCount": 2,
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Layout abgeleitet aus amtlichen Luftbildern (DOP20): Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0)",
+   "sources": [
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20"
+    }
+   ],
+   "zoneCount": 12,
+   "stageCount": 3,
    "updatedAt": "2026-12-15",
    "file": "festival_taubertal.json",
-   "bytes": 1070,
-   "sha256": "195cf2b79cda24ba1d8fba246cc588921778e5e81f9aec7a1c1c3f9cf61caa45",
+   "bytes": 4593,
+   "sha256": "4a0638e33748eb1ba27692723ecf1b23cb9796a1c03b28a937761b72ba065074",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_taubertal.json"
   }
  ]
