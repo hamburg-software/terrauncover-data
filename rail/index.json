@@ -1667,6 +1667,69 @@
    ]
   },
   {
+   "id": "RS",
+   "name": "Serbia",
+   "file": "rs.json",
+   "bytes": 92414,
+   "gzipBytes": 53064,
+   "sha256": "15ef02650acd17cb15e0342f28d9df03d8f0822a34f314a1f7ed8dc255a035b6",
+   "trackCount": 2502,
+   "stationCount": 386,
+   "bbox": [
+    18.9622,
+    42.2271,
+    22.8398,
+    46.1922
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "serbia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-CFD",
+   "name": "Russia – Central Federal District",
+   "file": "ru-cfd.json",
+   "bytes": 507099,
+   "gzipBytes": 293590,
+   "sha256": "2b59502137d05247f0eee3fe0a8806e2401772fe8e0a97d8d2c899fb8cddd1d4",
+   "trackCount": 9991,
+   "stationCount": 3639,
+   "bbox": [
+    30.6697,
+    49.473,
+    46.7054,
+    59.3266
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "central-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-FED",
+   "name": "Russia – Far Eastern Federal District",
+   "file": "ru-fed.json",
+   "bytes": 298064,
+   "gzipBytes": 187933,
+   "sha256": "301dc9956677d8a2cda817372778c47950d35304f71b6a84e4e38fcd24a4f2aa",
+   "trackCount": 4889,
+   "stationCount": 781,
+   "bbox": [
+    119.484,
+    42.4118,
+    177.8996,
+    64.7754
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "far-eastern-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "SE",
    "name": "Sweden",
    "file": "se.json",
@@ -1685,6 +1748,111 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "sweden-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SI",
+   "name": "Slovenia",
+   "file": "si.json",
+   "bytes": 65001,
+   "gzipBytes": 37875,
+   "sha256": "de6bec8d7948965118360e8b5ec586eab6244975f28de3bc7e1dfd2822f7466f",
+   "trackCount": 1523,
+   "stationCount": 312,
+   "bbox": [
+    13.587,
+    45.4373,
+    16.4466,
+    46.8229
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "slovenia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SK",
+   "name": "Slovakia",
+   "file": "sk.json",
+   "bytes": 147057,
+   "gzipBytes": 83785,
+   "sha256": "f1c15c83559cee9b9215c6b8c22a51ca30f0a7ae9f829e1ec7c1df16a5a6b2bf",
+   "trackCount": 3237,
+   "stationCount": 1057,
+   "bbox": [
+    16.8415,
+    47.7295,
+    22.3027,
+    49.5118
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "slovakia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TR",
+   "name": "Turkey",
+   "file": "tr.json",
+   "bytes": 330488,
+   "gzipBytes": 194664,
+   "sha256": "33892eb254274dfd00cb81c4a8ba414eafd779a188c280e91acf4ffec8a080cf",
+   "trackCount": 7025,
+   "stationCount": 1447,
+   "bbox": [
+    26.2816,
+    35.7989,
+    44.352,
+    41.722
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "turkey-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "UA",
+   "name": "Ukraine",
+   "file": "ua.json",
+   "bytes": 584640,
+   "gzipBytes": 328536,
+   "sha256": "9e24fd642c8591d37a1c54278605e76a7ebbb8258fdf6eaa451bab09c5a0e396",
+   "trackCount": 12051,
+   "stationCount": 4798,
+   "bbox": [
+    22.095,
+    44.5129,
+    39.9003,
+    52.3719
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "ukraine-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "XK",
+   "name": "Kosovo",
+   "file": "xk.json",
+   "bytes": 10149,
+   "gzipBytes": 6266,
+   "sha256": "22e2c6f59c7d8eb99ab867c48ad7109dbd6f5cb224b8e00e0d2b8df812251b23",
+   "trackCount": 232,
+   "stationCount": 49,
+   "bbox": [
+    20.3029,
+    42.1054,
+    21.327,
+    43.2266
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "kosovo-latest.osm.pbf"
    ]
   }
  ]
