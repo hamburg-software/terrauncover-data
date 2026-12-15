@@ -8,6 +8,48 @@
  ],
  "regions": [
   {
+   "id": "AE",
+   "name": "GCC States (AE, BH, KW, OM, QA, SA)",
+   "file": "ae.json",
+   "bytes": 63324,
+   "gzipBytes": 39216,
+   "sha256": "663a632f214227aeabbca767967441867ee398197ba8eea6ff71cff36a5ac231",
+   "trackCount": 1208,
+   "stationCount": 307,
+   "bbox": [
+    37.1289,
+    16.943,
+    56.3456,
+    31.8374
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "gcc-states-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "AF",
+   "name": "Afghanistan",
+   "file": "af.json",
+   "bytes": 3828,
+   "gzipBytes": 2602,
+   "sha256": "89f77265294ca5ce75a6db7332ff774aaff243dd58aaea37e16a3092ba078fc2",
+   "trackCount": 69,
+   "stationCount": 16,
+   "bbox": [
+    60.5955,
+    33.1467,
+    71.1198,
+    37.39
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "afghanistan-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "AL",
    "name": "Albania",
    "file": "al.json",
@@ -26,6 +68,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "albania-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "AM",
+   "name": "Armenia",
+   "file": "am.json",
+   "bytes": 23120,
+   "gzipBytes": 14117,
+   "sha256": "1206797e05cd3e6910d6b773ce8dd42f3dc6a7ce99cc1f14dab1053ffaa001e9",
+   "trackCount": 485,
+   "stationCount": 113,
+   "bbox": [
+    43.6185,
+    39.7345,
+    45.9457,
+    41.2557
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "armenia-latest.osm.pbf"
    ]
   },
   {
@@ -50,6 +113,27 @@
    ]
   },
   {
+   "id": "AZ",
+   "name": "Azerbaijan",
+   "file": "az.json",
+   "bytes": 43151,
+   "gzipBytes": 26249,
+   "sha256": "2c8d064e03b0c165e16c7fbd33c6bab040a6b3405de8655edbd743d25e4ac632",
+   "trackCount": 927,
+   "stationCount": 216,
+   "bbox": [
+    44.8259,
+    38.4306,
+    50.3283,
+    41.8255
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "azerbaijan-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "BA",
    "name": "Bosnia-Herzegovina",
    "file": "ba.json",
@@ -68,6 +152,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "bosnia-herzegovina-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BD",
+   "name": "Bangladesh",
+   "file": "bd.json",
+   "bytes": 90130,
+   "gzipBytes": 48621,
+   "sha256": "812130abbd88a238c91c07c6ebada694aae3345efa678c6b4df7ea94486958b0",
+   "trackCount": 2825,
+   "stationCount": 486,
+   "bbox": [
+    88.1742,
+    21.4052,
+    92.4935,
+    26.4002
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "bangladesh-latest.osm.pbf"
    ]
   },
   {
@@ -362,6 +467,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "switzerland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CN",
+   "name": "China",
+   "file": "cn.json",
+   "bytes": 5570284,
+   "gzipBytes": 3155728,
+   "sha256": "2ebd2a2f649e692d12ff5e70d9b83a3a1f44a363bb985532fd7447ed22a374c0",
+   "trackCount": 143995,
+   "stationCount": 19503,
+   "bbox": [
+    75.9659,
+    18.2368,
+    134.5111,
+    53.0039
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "china-latest.osm.pbf"
    ]
   },
   {
@@ -1205,6 +1331,27 @@
    ]
   },
   {
+   "id": "ID",
+   "name": "Indonesia (with East Timor)",
+   "file": "id.json",
+   "bytes": 188333,
+   "gzipBytes": 104491,
+   "sha256": "e7006ce0be3bca4f4ba51b71422cb2e901a7300be8bf882b8ad62ec1af82e182",
+   "trackCount": 5121,
+   "stationCount": 1136,
+   "bbox": [
+    96.8227,
+    -8.4015,
+    134.0518,
+    5.2603
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "indonesia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "IE",
    "name": "Ireland and Northern Ireland",
    "file": "ie.json",
@@ -1223,6 +1370,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "ireland-and-northern-ireland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IL",
+   "name": "Israel and Palestine",
+   "file": "il.json",
+   "bytes": 36539,
+   "gzipBytes": 21617,
+   "sha256": "31d97cdd6c2eb33f4d45eb37a7a8c862101914957b9b5f3db265acfb4115b014",
+   "trackCount": 830,
+   "stationCount": 175,
+   "bbox": [
+    34.5564,
+    30.7976,
+    35.5659,
+    33.1945
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "israel-and-palestine-latest.osm.pbf"
    ]
   },
   {
