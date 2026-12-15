@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-15",
+ "relays": [
+  {
+   "url": "wss://nostr.mom",
+   "role": "primary",
+   "region": "EU"
+  },
+  {
+   "url": "wss://nos.lol",
+   "role": "primary",
+   "region": "EU"
+  },
+  {
+   "url": "wss://relay.primal.net",
+   "role": "primary",
+   "region": "US"
+  },
+  {
+   "url": "wss://relay.nostr.net",
+   "role": "primary",
+   "region": "US"
+  },
+  {
+   "url": "wss://relay.snort.social",
+   "role": "reserve",
+   "region": "EU"
+  }
+ ]
+}

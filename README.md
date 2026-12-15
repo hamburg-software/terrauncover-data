@@ -14,8 +14,9 @@ tunnels/index.json          catalog of downloadable tunnel regions
 tunnels/<cc>.json           one file per ISO-3166-1 alpha-2 country (lowercase)
 rail/index.json             catalog of downloadable worldwide rail regions
 rail/<id>.json              rail tracks + stations per country or ISO-3166-2 subregion (≤ 8 MiB)
-festivals/index.json        festival catalog (published festivals only, incl. geo.json checksum)
+festivals/index.json        festival catalog (published festivals only, incl. geo.json & relays.json checksums)
 festivals/geo.json          continent -> region -> country hierarchy (249 ISO-3166-1 entries, 6 languages)
+festivals/relays.json       public Nostr relays for Festival VS-Camps (2–8 wss:// relays, SHA-256 verified)
 festivals/festival_<id>.json one layout per published festival
 festivals/_drafts/          unreleased drafts (validated as layouts, never indexed or read by app)
 tools/validate.mjs          schema/size/checksum validator (run in CI)
@@ -100,6 +101,22 @@ Ungeprüfte Entwürfe oder Community-Vorschläge ohne Freigabe gehören ausschli
 - `tools/normalize.mjs` berechnet `bytes` und `sha256` automatisch neu, sobald `festivals/geo.json` aktualisiert wird.
 - `tools/validate.mjs` prüft u. a., dass jedes `country` im Katalog in `geo.json` existiert, jede Region auf einen Kontinent verweist, alle 6 Sprachnamen vorhanden sind, keine doppelten IDs vorkommen und die SHA-256-Prüfsumme stimmt.
 - Neue Länder-Zuordnungen oder angepasste Kontinent-/Regionsnamen werden allein durch Bearbeiten von `festivals/geo.json` ohne App-Update ausgerollt.
+
+#### Relay-Liste ändern ohne App-Update (`festivals/relays.json`)
+
+Die öffentlichen Nostr-Relays für **VS: Camp** im Festival-Modus werden zentral über `festivals/relays.json` gepflegt und per SHA-256 in `festivals/index.json` (`relays: { file: "relays.json", bytes, sha256 }`) abgesichert. Installierte Apps laden Änderungen (7-Tage-Cache) automatisch nach, ohne dass ein App-Update nötig ist.
+
+Regeln (geprüft durch `tools/normalize.mjs` und `tools/validate.mjs`):
+- Schema `v: 1`, `updatedAt: "YYYY-MM-DD"`, **2 bis 8** Einträge in `relays[]`, davon mindestens 1 mit `role: "primary"` (weitere als `"primary"` oder `"reserve"`).
+- Jede `url` muss eine gültige `wss://`-Domain-URL sein (kein `ws://`, keine Zugangsdaten, kein Query/Fragment, kein `localhost`, keine IPv4-/IPv6-Literale, keine Duplikate).
+- Optionale Hinweis-/Dokumentations-URLs (`infoUrl`, `docsUrl`, `noticeUrl`, `operatorUrl`, `policyUrl`, `homepage`) müssen `https://`-Domain-URLs ohne Zugangsdaten oder IP-Literale sein.
+- Bei Ausfall oder fehlender `relays.json` (z. B. komplett offline) fällt die App sicher auf die eingebaute Standardliste zurück.
+
+Ablauf zum Aktualisieren:
+1. `festivals/relays.json` bearbeiten und `updatedAt` auf das heutige Datum setzen.
+2. `node tools/normalize.mjs festivals festivals/index.json` ausführen (aktualisiert `relays.bytes` und `relays.sha256` in `festivals/index.json`).
+3. `node tools/validate.mjs` ausführen und prüfen, dass `✓ catalogs valid` ohne Fehler gemeldet wird.
+4. Per PR / Push auf `main` veröffentlichen — der automatische CDN-Purge (`.github/workflows/purge-cdn.yml`) leert `festivals/index.json` und `festivals/relays.json` innerhalb von 1–3 Minuten.
 
 #### Neues Festival nachreichen (ohne App-Update)
 

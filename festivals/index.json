@@ -6,6 +6,11 @@
   "bytes": 19979,
   "sha256": "6bfa55e23e1e81a8256ce6bd5e23440e21d722f0e9486b9e529f602667bc12dc"
  },
+ "relays": {
+  "file": "relays.json",
+  "bytes": 466,
+  "sha256": "c42cdd8f13b1b111e7d773a185293714ecfc82bb454cd8ca870d82e6adbc9778"
+ },
  "festivals": [
   {
    "id": "hoernerfest",

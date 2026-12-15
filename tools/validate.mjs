@@ -21,6 +21,10 @@ const MAX_PAYLOAD_BYTES = 35 * 1024 * 1024; // matches the client-side download 
 const MAX_RAIL_PAYLOAD_BYTES = 8 * 1024 * 1024; // hard 8 MiB raw cap for rail regions
 const MAX_CATALOG_BYTES = 2 * 1024 * 1024;
 const MAX_FESTIVAL_PAYLOAD_BYTES = 2 * 1024 * 1024;
+const MAX_RELAYS_BYTES = 64 * 1024;
+const RELAY_MIN_COUNT = 2;
+const RELAY_MAX_COUNT = 8;
+const RELAY_HINT_URL_KEYS = ['infoUrl', 'docsUrl', 'noticeUrl', 'operatorUrl', 'policyUrl', 'homepage'];
 const FESTIVAL_URL_PREFIX = 'https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/';
 const VALID_FESTIVAL_QUALITIES = new Set(['gold', 'silver', 'bronze']);
 const VALID_FESTIVAL_ZONE_KINDS = new Set([
@@ -59,14 +63,44 @@ function isValidIanaTimezone(tz) {
   }
 }
 
+function isIpLiteralHost(hostname) {
+  const host = String(hostname ?? '').toLowerCase();
+  if (host.startsWith('[') || host.includes(':')) return true; // IPv6 literal
+  if (/^\d{1,3}(?:\.\d{1,3}){3}$/.test(host)) return true; // IPv4 literal
+  if (/^(?:0x[0-9a-f]+|\d+)$/i.test(host)) return true; // integer/hex IP
+  return false;
+}
+
 function isSafeHttpsUrl(raw) {
   if (typeof raw !== 'string' || raw.length === 0 || raw.length > 500) return false;
   try {
     const u = new URL(raw);
-    return u.protocol === 'https:' && Boolean(u.hostname) && !u.username && !u.password;
+    return u.protocol === 'https:' && Boolean(u.hostname) && !u.username && !u.password && !isIpLiteralHost(u.hostname);
   } catch {
     return false;
   }
+}
+
+function normalizeWssRelayUrl(raw) {
+  if (typeof raw !== 'string') return null;
+  const trimmed = raw.trim();
+  if (!trimmed || trimmed.length > 128) return null;
+  let parsed;
+  try {
+    parsed = new URL(trimmed);
+  } catch {
+    return null;
+  }
+  if (parsed.protocol !== 'wss:') return null;
+  if (parsed.username || parsed.password || parsed.search || parsed.hash) return null;
+  const host = parsed.hostname.toLowerCase();
+  if (!host || !host.includes('.') || host === 'localhost' || host.endsWith('.local') || host.endsWith('.internal')) {
+    return null;
+  }
+  if (isIpLiteralHost(host)) return null;
+  const port = parsed.port ? `:${parsed.port}` : '';
+  const path = parsed.pathname === '/' ? '' : parsed.pathname.replace(/\/+$/, '');
+  return `wss://${host}${port}${path}`;
 }
 
 function validateFestivalV2Fields(obj, ctx) {
@@ -590,10 +624,129 @@ function validateFestivalGeo(fest) {
   return { continentIds, regionIds, countryCodes };
 }
 
+function validateFestivalRelays(fest) {
+  const relaysRel = 'festivals/relays.json';
+  const relaysAbs = abs(relaysRel);
+  const relaysExists = existsSync(relaysAbs);
+  if (!relaysExists && fest?.relays === undefined) return null;
+
+  if (relaysExists && (fest?.relays === undefined || fest?.relays === null)) {
+    fail(`festivals/index.json: ${relaysRel} exists but catalog is missing "relays" metadata`);
+  }
+  if (!relaysExists) {
+    fail(`festivals/index.json: catalog references relays file but ${relaysRel} is missing`);
+    return null;
+  }
+
+  const buf = readFileSync(relaysAbs);
+  if (buf.length > MAX_RELAYS_BYTES) {
+    fail(`${relaysRel}: ${buf.length} bytes exceeds relays guard ${MAX_RELAYS_BYTES}`);
+  }
+
+  if (fest?.relays !== undefined) {
+    if (!fest.relays || typeof fest.relays !== 'object' || Array.isArray(fest.relays)) {
+      fail('festivals/index.json: relays must be an object { file, bytes, sha256 }');
+    } else {
+      if (fest.relays.file !== 'relays.json') {
+        fail(`festivals/index.json: relays.file must be "relays.json", got "${fest.relays.file}"`);
+      }
+      if (typeof fest.relays.bytes !== 'number' || fest.relays.bytes !== buf.length) {
+        fail(`festivals/index.json: relays.bytes=${fest.relays.bytes} but ${relaysRel} is ${buf.length}`);
+      }
+      if (typeof fest.relays.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(fest.relays.sha256)) {
+        fail('festivals/index.json: relays.sha256 missing or invalid');
+      } else {
+        const actualSha = createHash('sha256').update(buf).digest('hex');
+        if (actualSha !== fest.relays.sha256) {
+          fail(`${relaysRel}: sha256 mismatch (catalog ${fest.relays.sha256.slice(0, 12)}…, file ${actualSha.slice(0, 12)}…)`);
+        }
+      }
+      if (fest.relays.url !== undefined && fest.relays.url !== `${FESTIVAL_URL_PREFIX}relays.json`) {
+        fail(`festivals/index.json: relays.url must be "${FESTIVAL_URL_PREFIX}relays.json" when present`);
+      }
+    }
+  }
+
+  let data;
+  try {
+    data = JSON.parse(buf.toString('utf8'));
+  } catch (e) {
+    fail(`${relaysRel}: invalid JSON (${e.message})`);
+    return null;
+  }
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    fail(`${relaysRel}: root must be an object`);
+    return null;
+  }
+  if (data.v !== 1) {
+    fail(`${relaysRel}: v must be 1, got ${data.v}`);
+  }
+  if (!isValidIsoCalendarDate(data.updatedAt)) {
+    fail(`${relaysRel}: invalid updatedAt "${data.updatedAt}" (expected YYYY-MM-DD)`);
+  }
+  for (const key of RELAY_HINT_URL_KEYS) {
+    if (data[key] !== undefined && !isSafeHttpsUrl(data[key])) {
+      fail(`${relaysRel}: ${key} must be a valid https:// URL without credentials or IP literal`);
+    }
+  }
+  if (data.notice !== undefined) {
+    if (typeof data.notice !== 'string' || !data.notice.trim() || data.notice.length > 300 || CONTROL_CHARS_RE.test(data.notice)) {
+      fail(`${relaysRel}: notice must be a non-empty string <= 300 chars without control chars`);
+    }
+  }
+
+  if (!Array.isArray(data.relays) || data.relays.length < RELAY_MIN_COUNT || data.relays.length > RELAY_MAX_COUNT) {
+    fail(`${relaysRel}: relays[] must contain between ${RELAY_MIN_COUNT} and ${RELAY_MAX_COUNT} entries`);
+    return null;
+  }
+
+  const seenUrls = new Set();
+  let primaryCount = 0;
+  for (let i = 0; i < data.relays.length; i++) {
+    const r = data.relays[i];
+    if (!r || typeof r !== 'object' || Array.isArray(r)) {
+      fail(`${relaysRel}: relays[${i}] must be an object`);
+      continue;
+    }
+    const normUrl = normalizeWssRelayUrl(r.url);
+    if (!normUrl) {
+      fail(`${relaysRel}: relays[${i}].url "${r.url}" must be a valid wss:// domain URL (no IP literals, no credentials, no query/fragment)`);
+    } else if (seenUrls.has(normUrl)) {
+      fail(`${relaysRel}: duplicate relay url "${normUrl}"`);
+    } else {
+      seenUrls.add(normUrl);
+    }
+    if (r.role !== 'primary' && r.role !== 'reserve') {
+      fail(`${relaysRel}: relays[${i}].role must be "primary" or "reserve"`);
+    } else if (r.role === 'primary') {
+      primaryCount++;
+    }
+    if (r.region !== undefined && (typeof r.region !== 'string' || !/^[A-Z]{2,8}$/.test(r.region))) {
+      fail(`${relaysRel}: relays[${i}].region "${r.region}" must be 2–8 uppercase ASCII letters`);
+    }
+    for (const key of RELAY_HINT_URL_KEYS) {
+      if (r[key] !== undefined && !isSafeHttpsUrl(r[key])) {
+        fail(`${relaysRel}: relays[${i}].${key} must be a valid https:// URL without credentials or IP literal`);
+      }
+    }
+    if (r.note !== undefined) {
+      if (typeof r.note !== 'string' || !r.note.trim() || r.note.length > 200 || CONTROL_CHARS_RE.test(r.note)) {
+        fail(`${relaysRel}: relays[${i}].note must be a non-empty string <= 200 chars without control chars`);
+      }
+    }
+  }
+  if (primaryCount === 0) {
+    fail(`${relaysRel}: relays[] must contain at least one primary relay`);
+  }
+
+  return { count: data.relays.length, primaryCount };
+}
+
 // ---- festivals ----
 const festRel = 'festivals/index.json';
 const fest = loadCatalog(festRel, MAX_CATALOG_BYTES);
 const geoSummary = validateFestivalGeo(fest);
+const relaysSummary = validateFestivalRelays(fest);
 const indexedFestivalIds = new Set();
 if (fest) {
   if (fest.version !== 1) fail(`${festRel}: version must be 1`);
@@ -726,4 +879,5 @@ if (errors.length) {
 const railSuffix = rail ? `, ${rail.regions?.length ?? 0} rail regions` : '';
 const draftSuffix = draftCount > 0 ? `, ${draftCount} festival draft(s)` : '';
 const geoSuffix = geoSummary ? `, ${geoSummary.countryCodes.size} geo countries` : '';
-console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${draftSuffix}${railSuffix}`);
+const relaysSuffix = relaysSummary ? `, ${relaysSummary.count} relays` : '';
+console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${relaysSuffix}${draftSuffix}${railSuffix}`);

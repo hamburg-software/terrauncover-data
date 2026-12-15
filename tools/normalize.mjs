@@ -45,6 +45,115 @@ const VALID_FESTIVAL_QUALITIES = new Set(['gold', 'silver', 'bronze']);
 const ISO_DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
 const IANA_TZ_RE = /^[A-Za-z_][A-Za-z0-9_+-]{0,30}(?:\/[A-Za-z0-9_+-]{1,40}){0,3}$/;
 const CONTROL_CHARS_RE = /[\u0000-\u001f\u007f]/;
+const RELAY_MIN_COUNT = 2;
+const RELAY_MAX_COUNT = 8;
+const RELAY_HINT_URL_KEYS = ['infoUrl', 'docsUrl', 'noticeUrl', 'operatorUrl', 'policyUrl', 'homepage'];
+
+function isIpLiteralHost(hostname) {
+  const host = hostname.toLowerCase();
+  if (host.startsWith('[') || host.includes(':')) return true; // IPv6 literal
+  if (/^\d{1,3}(?:\.\d{1,3}){3}$/.test(host)) return true; // IPv4 literal
+  if (/^(?:0x[0-9a-f]+|\d+)$/i.test(host)) return true; // integer/hex IP
+  return false;
+}
+
+function normalizeWssRelayUrl(raw) {
+  if (typeof raw !== 'string') return null;
+  const trimmed = raw.trim();
+  if (!trimmed || trimmed.length > 128) return null;
+  let parsed;
+  try {
+    parsed = new URL(trimmed);
+  } catch {
+    return null;
+  }
+  if (parsed.protocol !== 'wss:') return null;
+  if (parsed.username || parsed.password || parsed.search || parsed.hash) return null;
+  const host = parsed.hostname.toLowerCase();
+  if (!host || !host.includes('.') || host === 'localhost' || host.endsWith('.local') || host.endsWith('.internal')) {
+    return null;
+  }
+  if (isIpLiteralHost(host)) return null;
+  const port = parsed.port ? `:${parsed.port}` : '';
+  const path = parsed.pathname === '/' ? '' : parsed.pathname.replace(/\/+$/, '');
+  return `wss://${host}${port}${path}`;
+}
+
+function isSafeHttpsHintUrl(raw) {
+  if (typeof raw !== 'string' || raw.length === 0 || raw.length > 500) return false;
+  try {
+    const u = new URL(raw);
+    return u.protocol === 'https:' && Boolean(u.hostname) && !u.username && !u.password && !isIpLiteralHost(u.hostname);
+  } catch {
+    return false;
+  }
+}
+
+function validateRelaysPayloadForNormalize(buf, ctx) {
+  let data;
+  try {
+    data = JSON.parse(buf.toString('utf8'));
+  } catch (e) {
+    console.error(`${ctx}: invalid JSON (${e.message})`);
+    process.exit(1);
+  }
+  if (!data || typeof data !== 'object' || Array.isArray(data) || data.v !== 1) {
+    console.error(`${ctx}: root must be an object with v=1`);
+    process.exit(1);
+  }
+  if (!isValidIsoCalendarDate(data.updatedAt)) {
+    console.error(`${ctx}: invalid updatedAt "${data.updatedAt}"`);
+    process.exit(1);
+  }
+  for (const key of RELAY_HINT_URL_KEYS) {
+    if (data[key] !== undefined && !isSafeHttpsHintUrl(data[key])) {
+      console.error(`${ctx}: ${key} must be an https:// URL without credentials or IP literal`);
+      process.exit(1);
+    }
+  }
+  if (!Array.isArray(data.relays) || data.relays.length < RELAY_MIN_COUNT || data.relays.length > RELAY_MAX_COUNT) {
+    console.error(`${ctx}: relays must contain between ${RELAY_MIN_COUNT} and ${RELAY_MAX_COUNT} entries`);
+    process.exit(1);
+  }
+  const seen = new Set();
+  let primaryCount = 0;
+  for (let i = 0; i < data.relays.length; i++) {
+    const r = data.relays[i];
+    if (!r || typeof r !== 'object' || Array.isArray(r)) {
+      console.error(`${ctx}: relays[${i}] must be an object`);
+      process.exit(1);
+    }
+    const norm = normalizeWssRelayUrl(r.url);
+    if (!norm) {
+      console.error(`${ctx}: relays[${i}].url "${r.url}" must be a valid wss:// domain URL without IP literal`);
+      process.exit(1);
+    }
+    if (seen.has(norm)) {
+      console.error(`${ctx}: duplicate relay url "${norm}"`);
+      process.exit(1);
+    }
+    seen.add(norm);
+    if (r.role !== 'primary' && r.role !== 'reserve') {
+      console.error(`${ctx}: relays[${i}].role must be primary|reserve`);
+      process.exit(1);
+    }
+    if (r.role === 'primary') primaryCount++;
+    if (r.region !== undefined && (typeof r.region !== 'string' || !/^[A-Z]{2,8}$/.test(r.region))) {
+      console.error(`${ctx}: relays[${i}].region invalid`);
+      process.exit(1);
+    }
+    for (const key of RELAY_HINT_URL_KEYS) {
+      if (r[key] !== undefined && !isSafeHttpsHintUrl(r[key])) {
+        console.error(`${ctx}: relays[${i}].${key} must be an https:// URL without credentials or IP literal`);
+        process.exit(1);
+      }
+    }
+  }
+  if (primaryCount === 0) {
+    console.error(`${ctx}: relays must include at least one primary relay`);
+    process.exit(1);
+  }
+}
 
 function isValidIsoCalendarDate(raw) {
   if (typeof raw !== 'string') return false;
@@ -445,14 +554,34 @@ if (mode === 'tunnels' && paths[0]) {
     };
   }
 
-  // Keep the catalog timestamp stable when neither the entry list nor geo metadata changed.
+  // Compute additive `relays` metadata when `festivals/relays.json` sits next to the catalog.
+  const relaysPath = existsSync(resolve(outDir, 'relays.json'))
+    ? resolve(outDir, 'relays.json')
+    : existsSync(resolve(srcDir, 'relays.json'))
+      ? resolve(srcDir, 'relays.json')
+      : null;
+  let relaysMeta;
+  if (relaysPath) {
+    const relaysBuf = readFileSync(relaysPath);
+    validateRelaysPayloadForNormalize(relaysBuf, 'festivals/relays.json');
+    const outRelaysPath = resolve(outDir, 'relays.json');
+    if (outRelaysPath !== relaysPath) writeFileSync(outRelaysPath, relaysBuf);
+    relaysMeta = {
+      file: 'relays.json',
+      bytes: relaysBuf.length,
+      sha256: createHash('sha256').update(relaysBuf).digest('hex'),
+    };
+  }
+
+  // Keep the catalog timestamp stable when neither the entry list, geo, nor relays metadata changed.
   let generatedAt = src.generatedAt || new Date().toISOString().slice(0, 10);
   if (existsSync(outPath)) {
     try {
       const prev = JSON.parse(readFileSync(outPath, 'utf8'));
       const unchanged =
         canon(prev.festivals) === canon(festivals) &&
-        canon(prev.geo ?? null) === canon(geoMeta ?? null);
+        canon(prev.geo ?? null) === canon(geoMeta ?? null) &&
+        canon(prev.relays ?? null) === canon(relaysMeta ?? null);
       if (unchanged && prev.generatedAt) {
         generatedAt = prev.generatedAt;
       } else if (!unchanged) {
@@ -466,6 +595,7 @@ if (mode === 'tunnels' && paths[0]) {
     version: 1,
     generatedAt,
     ...(geoMeta ? { geo: geoMeta } : {}),
+    ...(relaysMeta ? { relays: relaysMeta } : {}),
     festivals,
   };
   writeFileSync(outPath, JSON.stringify(out, null, 1));
