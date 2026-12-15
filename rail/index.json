@@ -134,6 +134,90 @@
    ]
   },
   {
+   "id": "CA-AB",
+   "name": "Canada – Alberta",
+   "file": "ca-ab.json",
+   "bytes": 109948,
+   "gzipBytes": 68122,
+   "sha256": "4adf762b8368a524ff59bcaf4002cfffdd69ed30646af6bfe86c39c1967ab1f7",
+   "trackCount": 2417,
+   "stationCount": 117,
+   "bbox": [
+    -119.5897,
+    48.9929,
+    -109.9194,
+    60.0205
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "alberta-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-BC",
+   "name": "Canada – British Columbia",
+   "file": "ca-bc.json",
+   "bytes": 174890,
+   "gzipBytes": 110793,
+   "sha256": "dcd022a4c5427b5bc7a6fc95d08f08274c26ffbe006671bdd88cfcc71abbc61f",
+   "trackCount": 3096,
+   "stationCount": 167,
+   "bbox": [
+    -135.2299,
+    48.4306,
+    -114.5869,
+    59.9878
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "british-columbia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-MB",
+   "name": "Canada – Manitoba",
+   "file": "ca-mb.json",
+   "bytes": 51045,
+   "gzipBytes": 31216,
+   "sha256": "ce8903740b8d440368a5d86f8ee67992fb4e2fd1078e540f3f8f0eba17c62daa",
+   "trackCount": 1182,
+   "stationCount": 95,
+   "bbox": [
+    -101.985,
+    48.9168,
+    -94.0621,
+    58.7688
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "manitoba-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-NB",
+   "name": "Canada – New Brunswick",
+   "file": "ca-nb.json",
+   "bytes": 22406,
+   "gzipBytes": 14327,
+   "sha256": "1cf4a2f31e7638539ef41c49eb0eac61a161806cd75f3169d6e10cda518fae09",
+   "trackCount": 470,
+   "stationCount": 10,
+   "bbox": [
+    -68.7486,
+    45.1328,
+    -64.2583,
+    48.0457
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "new-brunswick-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "CH",
    "name": "Switzerland",
    "file": "ch.json",
@@ -2840,6 +2924,90 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "virginia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-VT",
+   "name": "US – Vermont",
+   "file": "us-vt.json",
+   "bytes": 30385,
+   "gzipBytes": 18590,
+   "sha256": "38aaecdcfe8018f3ec8fc565dff878588ecdac328b68159de40827000fa6a3ad",
+   "trackCount": 782,
+   "stationCount": 16,
+   "bbox": [
+    -73.4329,
+    42.7244,
+    -71.5159,
+    45.0579
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "vermont-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-WA",
+   "name": "US – Washington",
+   "file": "us-wa.json",
+   "bytes": 127375,
+   "gzipBytes": 77503,
+   "sha256": "f4d7817367a0b75fa0d3e06e4d8b6e165c2b753d077aaa3e771c7e19a0574207",
+   "trackCount": 3070,
+   "stationCount": 114,
+   "bbox": [
+    -123.89,
+    45.538,
+    -116.9748,
+    49.026
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "washington-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-WI",
+   "name": "US – Wisconsin",
+   "file": "us-wi.json",
+   "bytes": 102277,
+   "gzipBytes": 59260,
+   "sha256": "73b5ec71f932157edf95463647b1ffbc6388787561f3571df211fb537fc7fd34",
+   "trackCount": 3122,
+   "stationCount": 33,
+   "bbox": [
+    -92.873,
+    42.3929,
+    -87.5634,
+    46.7286
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "wisconsin-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-WV",
+   "name": "US – West Virginia",
+   "file": "us-wv.json",
+   "bytes": 167368,
+   "gzipBytes": 103970,
+   "sha256": "2bcf73b67e1418f58271bfa4fa93f2b2d4af7df28c0d4a5e3e09e61761b857fc",
+   "trackCount": 3321,
+   "stationCount": 18,
+   "bbox": [
+    -82.655,
+    37.1771,
+    -77.7111,
+    40.6444
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "west-virginia-latest.osm.pbf"
    ]
   },
   {
