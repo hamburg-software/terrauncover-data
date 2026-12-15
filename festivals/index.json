@@ -1,6 +1,11 @@
 {
  "version": 1,
  "generatedAt": "2026-12-15",
+ "geo": {
+  "file": "geo.json",
+  "bytes": 19979,
+  "sha256": "6bfa55e23e1e81a8256ce6bd5e23440e21d722f0e9486b9e529f602667bc12dc"
+ },
  "festivals": [
   {
    "id": "hoernerfest",
@@ -8,11 +13,13 @@
    "shortName": "Hörnerfest",
    "city": "Brande-Hörnerkirchen",
    "region": "Schleswig-Holstein",
+   "country": "DE",
    "center": [
     53.83505,
     9.7393
    ],
    "typicalMonth": "Juni",
+   "quality": "gold",
    "zoneCount": 8,
    "stageCount": 2,
    "updatedAt": "2026-12-07",
@@ -27,11 +34,13 @@
    "shortName": "Wacken",
    "city": "Wacken",
    "region": "Schleswig-Holstein",
+   "country": "DE",
    "center": [
     54.02861,
     9.366418
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 7,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
@@ -46,11 +55,13 @@
    "shortName": "Rock am Ring",
    "city": "Nürburg (Nürburgring)",
    "region": "Rheinland-Pfalz",
+   "country": "DE",
    "center": [
     50.3356,
     6.9475
    ],
    "typicalMonth": "Juni",
+   "quality": "bronze",
    "zoneCount": 6,
    "stageCount": 3,
    "updatedAt": "2026-12-07",
@@ -65,11 +76,13 @@
    "shortName": "Rock im Park",
    "city": "Nürnberg",
    "region": "Bayern",
+   "country": "DE",
    "center": [
     49.4317,
     11.1235
    ],
    "typicalMonth": "Juni",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-07",
@@ -84,11 +97,13 @@
    "shortName": "Hurricane",
    "city": "Scheeßel",
    "region": "Niedersachsen",
+   "country": "DE",
    "center": [
     53.15772,
     9.52101
    ],
    "typicalMonth": "Juni",
+   "quality": "bronze",
    "zoneCount": 7,
    "stageCount": 4,
    "updatedAt": "2026-12-15",
@@ -103,11 +118,13 @@
    "shortName": "Southside",
    "city": "Neuhausen ob Eck",
    "region": "Baden-Württemberg",
+   "country": "DE",
    "center": [
     47.978097,
     8.905254
    ],
    "typicalMonth": "Juni",
+   "quality": "bronze",
    "zoneCount": 6,
    "stageCount": 4,
    "updatedAt": "2026-12-15",
@@ -122,11 +139,13 @@
    "shortName": "Summer Breeze",
    "city": "Dinkelsbühl (Sinbronn)",
    "region": "Bayern",
+   "country": "DE",
    "center": [
     49.05747,
     10.40628
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 6,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
@@ -141,11 +160,13 @@
    "shortName": "Deichbrand",
    "city": "Cuxhaven / Nordholz",
    "region": "Niedersachsen",
+   "country": "DE",
    "center": [
     53.758425,
     8.673025
    ],
    "typicalMonth": "Juli",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
@@ -160,11 +181,14 @@
    "shortName": "Fusion",
    "city": "Lärz (Müritz Airpark)",
    "region": "Mecklenburg-Vorpommern",
+   "country": "DE",
    "center": [
     53.309712,
     12.738605
    ],
    "typicalMonth": "Juni",
+   "quality": "bronze",
+   "attribution": "© OpenStreetMap contributors (ODbL)",
    "zoneCount": 25,
    "stageCount": 12,
    "updatedAt": "2026-12-15",
@@ -179,11 +203,13 @@
    "shortName": "Highfield",
    "city": "Großpösna (Störmthaler See)",
    "region": "Sachsen",
+   "country": "DE",
    "center": [
-    51.2408,
-    12.4525
+    51.226144,
+    12.441266
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",
@@ -198,11 +224,13 @@
    "shortName": "M'era Luna",
    "city": "Hildesheim-Drispenstedt",
    "region": "Niedersachsen",
+   "country": "DE",
    "center": [
     52.1795,
     9.9462
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 2,
    "updatedAt": "2026-12-07",
@@ -217,11 +245,13 @@
    "shortName": "Parookaville",
    "city": "Weeze (Airport)",
    "region": "Nordrhein-Westfalen",
+   "country": "DE",
    "center": [
     51.6024,
     6.1422
    ],
    "typicalMonth": "Juli",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-07",
@@ -236,11 +266,13 @@
    "shortName": "Airbeat One",
    "city": "Neustadt-Glewe",
    "region": "Mecklenburg-Vorpommern",
+   "country": "DE",
    "center": [
     53.358395,
     11.617967
    ],
    "typicalMonth": "Juli",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
@@ -255,11 +287,13 @@
    "shortName": "Nature One",
    "city": "Kastellaun (Pydna)",
    "region": "Rheinland-Pfalz",
+   "country": "DE",
    "center": [
     50.042977,
     7.425457
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
@@ -274,11 +308,13 @@
    "shortName": "Full Force",
    "city": "Gräfenhainichen (Ferropolis)",
    "region": "Sachsen-Anhalt",
+   "country": "DE",
    "center": [
     51.758945,
     12.448625
    ],
    "typicalMonth": "Juni",
+   "quality": "bronze",
    "zoneCount": 5,
    "stageCount": 3,
    "updatedAt": "2026-12-15",
@@ -293,11 +329,13 @@
    "shortName": "splash!",
    "city": "Gräfenhainichen (Ferropolis)",
    "region": "Sachsen-Anhalt",
+   "country": "DE",
    "center": [
     51.758945,
     12.448625
    ],
    "typicalMonth": "Juli",
+   "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",
@@ -312,11 +350,13 @@
    "shortName": "Reload",
    "city": "Sulingen",
    "region": "Niedersachsen",
+   "country": "DE",
    "center": [
-    52.6889,
-    8.8035
+    52.6771,
+    8.81829
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",
@@ -331,11 +371,13 @@
    "shortName": "Taubertal",
    "city": "Rothenburg ob der Tauber",
    "region": "Bayern",
+   "country": "DE",
    "center": [
     49.379273,
     10.172038
    ],
    "typicalMonth": "August",
+   "quality": "bronze",
    "zoneCount": 4,
    "stageCount": 2,
    "updatedAt": "2026-12-15",

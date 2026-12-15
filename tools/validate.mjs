@@ -441,9 +441,159 @@ if (tun) {
   // Since app 4.9.2 nothing is bundled any more: every country (incl. DE, AT, CH, FR, BE, NL, LU, DK, PL, CZ) is a download.
 }
 
+const REQUIRED_GEO_LANGS = ['de', 'en', 'es', 'fr', 'pt', 'it'];
+const GEO_ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/;
+
+function validateGeoNames(names, ctx) {
+  if (!names || typeof names !== 'object' || Array.isArray(names)) {
+    fail(`${ctx}: names must be an object with ${REQUIRED_GEO_LANGS.join(', ')}`);
+    return;
+  }
+  for (const lang of REQUIRED_GEO_LANGS) {
+    const v = names[lang];
+    if (typeof v !== 'string' || v.trim().length === 0 || v.length > 120 || CONTROL_CHARS_RE.test(v)) {
+      fail(`${ctx}: missing or invalid names.${lang}`);
+    }
+  }
+}
+
+function validateFestivalGeo(fest) {
+  const geoRel = 'festivals/geo.json';
+  const geoAbs = abs(geoRel);
+  const geoExists = existsSync(geoAbs);
+  if (!geoExists && fest?.geo === undefined) return null;
+
+  if (geoExists && (fest?.geo === undefined || fest?.geo === null)) {
+    fail(`festivals/index.json: ${geoRel} exists but catalog is missing "geo" metadata`);
+  }
+  if (!geoExists) {
+    fail(`festivals/index.json: catalog references geo file but ${geoRel} is missing`);
+    return null;
+  }
+
+  const buf = readFileSync(geoAbs);
+  if (buf.length > MAX_CATALOG_BYTES) {
+    fail(`${geoRel}: ${buf.length} bytes exceeds catalog guard ${MAX_CATALOG_BYTES}`);
+  }
+
+  if (fest?.geo !== undefined) {
+    if (!fest.geo || typeof fest.geo !== 'object' || Array.isArray(fest.geo)) {
+      fail('festivals/index.json: geo must be an object { file, bytes, sha256 }');
+    } else {
+      if (fest.geo.file !== 'geo.json') {
+        fail(`festivals/index.json: geo.file must be "geo.json", got "${fest.geo.file}"`);
+      }
+      if (typeof fest.geo.bytes !== 'number' || fest.geo.bytes !== buf.length) {
+        fail(`festivals/index.json: geo.bytes=${fest.geo.bytes} but ${geoRel} is ${buf.length}`);
+      }
+      if (typeof fest.geo.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(fest.geo.sha256)) {
+        fail('festivals/index.json: geo.sha256 missing or invalid');
+      } else {
+        const actualSha = createHash('sha256').update(buf).digest('hex');
+        if (actualSha !== fest.geo.sha256) {
+          fail(`${geoRel}: sha256 mismatch (catalog ${fest.geo.sha256.slice(0, 12)}…, file ${actualSha.slice(0, 12)}…)`);
+        }
+      }
+    }
+  }
+
+  let data;
+  try {
+    data = JSON.parse(buf.toString('utf8'));
+  } catch (e) {
+    fail(`${geoRel}: invalid JSON (${e.message})`);
+    return null;
+  }
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    fail(`${geoRel}: root must be an object`);
+    return null;
+  }
+  if (data.version !== 1) {
+    fail(`${geoRel}: version must be 1, got ${data.version}`);
+  }
+
+  const continentIds = new Set();
+  if (!Array.isArray(data.continents) || data.continents.length === 0) {
+    fail(`${geoRel}: continents[] missing or empty`);
+  } else {
+    for (let i = 0; i < data.continents.length; i++) {
+      const c = data.continents[i];
+      if (!c || typeof c !== 'object' || Array.isArray(c)) {
+        fail(`${geoRel}: continents[${i}] must be an object`);
+        continue;
+      }
+      if (typeof c.id !== 'string' || !GEO_ID_RE.test(c.id)) {
+        fail(`${geoRel}: continents[${i}] invalid id "${c.id}"`);
+        continue;
+      }
+      if (continentIds.has(c.id)) {
+        fail(`${geoRel}: duplicate continent id "${c.id}"`);
+      }
+      continentIds.add(c.id);
+      validateGeoNames(c.names, `${geoRel}: continent "${c.id}"`);
+    }
+  }
+
+  const regionIds = new Set();
+  if (!Array.isArray(data.regions) || data.regions.length === 0) {
+    fail(`${geoRel}: regions[] missing or empty`);
+  } else {
+    for (let i = 0; i < data.regions.length; i++) {
+      const r = data.regions[i];
+      if (!r || typeof r !== 'object' || Array.isArray(r)) {
+        fail(`${geoRel}: regions[${i}] must be an object`);
+        continue;
+      }
+      if (typeof r.id !== 'string' || !GEO_ID_RE.test(r.id)) {
+        fail(`${geoRel}: regions[${i}] invalid id "${r.id}"`);
+        continue;
+      }
+      if (regionIds.has(r.id)) {
+        fail(`${geoRel}: duplicate region id "${r.id}"`);
+      }
+      regionIds.add(r.id);
+      if (typeof r.continent !== 'string' || !continentIds.has(r.continent)) {
+        fail(`${geoRel}: region "${r.id}" references unknown continent "${r.continent}"`);
+      }
+      validateGeoNames(r.names, `${geoRel}: region "${r.id}"`);
+    }
+  }
+
+  const countryCodes = new Set();
+  if (!data.countries || typeof data.countries !== 'object' || Array.isArray(data.countries)) {
+    fail(`${geoRel}: countries must be an object`);
+  } else {
+    const entries = Object.entries(data.countries);
+    if (entries.length === 0) fail(`${geoRel}: countries object is empty`);
+    for (const [iso, entry] of entries) {
+      if (!/^[A-Z]{2}$/.test(iso)) {
+        fail(`${geoRel}: invalid country ISO-2 key "${iso}"`);
+        continue;
+      }
+      if (countryCodes.has(iso)) {
+        fail(`${geoRel}: duplicate country "${iso}"`);
+      }
+      countryCodes.add(iso);
+      if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
+        fail(`${geoRel}: country "${iso}" must be an object`);
+        continue;
+      }
+      if (typeof entry.region !== 'string' || !regionIds.has(entry.region)) {
+        fail(`${geoRel}: country "${iso}" references unknown region "${entry.region}"`);
+      }
+      if (entry.names !== undefined) {
+        validateGeoNames(entry.names, `${geoRel}: country "${iso}"`);
+      }
+    }
+  }
+
+  return { continentIds, regionIds, countryCodes };
+}
+
 // ---- festivals ----
 const festRel = 'festivals/index.json';
 const fest = loadCatalog(festRel, MAX_CATALOG_BYTES);
+const geoSummary = validateFestivalGeo(fest);
 const indexedFestivalIds = new Set();
 if (fest) {
   if (fest.version !== 1) fail(`${festRel}: version must be 1`);
@@ -471,10 +621,16 @@ if (fest) {
       fail(`${festRel}: ${f.id} url does not match its file name`);
 
     validateFestivalV2Fields(f, `${festRel}[${f.id}]`);
+    if (geoSummary && typeof f.country === 'string' && /^[A-Z]{2}$/.test(f.country) && !geoSummary.countryCodes.has(f.country)) {
+      fail(`${festRel}[${f.id}]: country "${f.country}" is not defined in festivals/geo.json`);
+    }
     const payload = checkPayload(`festivals/${f.file}`, f, 'festival');
     if (payload) {
       validateFestivalLayoutStructure(payload, `festivals/${f.file}`);
       if (payload.id !== f.id) fail(`festivals/${f.file}: payload id "${payload.id}" != catalog id "${f.id}"`);
+      if (geoSummary && typeof payload.country === 'string' && /^[A-Z]{2}$/.test(payload.country) && !geoSummary.countryCodes.has(payload.country)) {
+        fail(`festivals/${f.file}: country "${payload.country}" is not defined in festivals/geo.json`);
+      }
       if (f.country !== undefined && payload.country !== undefined && f.country !== payload.country) {
         fail(`festivals/${f.file}: country "${payload.country}" != catalog country "${f.country}"`);
       }
@@ -508,6 +664,9 @@ if (existsSync(draftsDirAbs) && statSync(draftsDirAbs).isDirectory()) {
       continue;
     }
     validateFestivalLayoutStructure(data, df.rel);
+    if (geoSummary && typeof data?.country === 'string' && /^[A-Z]{2}$/.test(data.country) && !geoSummary.countryCodes.has(data.country)) {
+      fail(`${df.rel}: country "${data.country}" is not defined in festivals/geo.json`);
+    }
     if (typeof data?.id === 'string' && indexedFestivalIds.has(data.id)) {
       fail(`${df.rel}: draft festival "${data.id}" must not appear in festivals/index.json`);
     }
@@ -566,4 +725,5 @@ if (errors.length) {
 }
 const railSuffix = rail ? `, ${rail.regions?.length ?? 0} rail regions` : '';
 const draftSuffix = draftCount > 0 ? `, ${draftCount} festival draft(s)` : '';
-console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${draftSuffix}${railSuffix}`);
+const geoSuffix = geoSummary ? `, ${geoSummary.countryCodes.size} geo countries` : '';
+console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${draftSuffix}${railSuffix}`);

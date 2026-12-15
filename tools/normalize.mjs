@@ -427,21 +427,47 @@ if (mode === 'tunnels' && paths[0]) {
       url: `${PUBLIC_BASE}/festivals/${file}`,
     });
   });
-  // Keep the catalog timestamp stable when the entry list itself did not change.
+  // Compute additive `geo` metadata when `festivals/geo.json` sits next to the catalog.
+  const geoPath = existsSync(resolve(outDir, 'geo.json'))
+    ? resolve(outDir, 'geo.json')
+    : existsSync(resolve(srcDir, 'geo.json'))
+      ? resolve(srcDir, 'geo.json')
+      : null;
+  let geoMeta;
+  if (geoPath) {
+    const geoBuf = readFileSync(geoPath);
+    const outGeoPath = resolve(outDir, 'geo.json');
+    if (outGeoPath !== geoPath) writeFileSync(outGeoPath, geoBuf);
+    geoMeta = {
+      file: 'geo.json',
+      bytes: geoBuf.length,
+      sha256: createHash('sha256').update(geoBuf).digest('hex'),
+    };
+  }
+
+  // Keep the catalog timestamp stable when neither the entry list nor geo metadata changed.
   let generatedAt = src.generatedAt || new Date().toISOString().slice(0, 10);
   if (existsSync(outPath)) {
     try {
       const prev = JSON.parse(readFileSync(outPath, 'utf8'));
-      if (canon(prev.festivals) === canon(festivals) && prev.generatedAt) {
+      const unchanged =
+        canon(prev.festivals) === canon(festivals) &&
+        canon(prev.geo ?? null) === canon(geoMeta ?? null);
+      if (unchanged && prev.generatedAt) {
         generatedAt = prev.generatedAt;
-      } else if (canon(prev.festivals) !== canon(festivals)) {
+      } else if (!unchanged) {
         generatedAt = new Date().toISOString().slice(0, 10);
       }
     } catch {
       // ignore a broken previous catalog
     }
   }
-  const out = { version: 1, generatedAt, festivals };
+  const out = {
+    version: 1,
+    generatedAt,
+    ...(geoMeta ? { geo: geoMeta } : {}),
+    festivals,
+  };
   writeFileSync(outPath, JSON.stringify(out, null, 1));
   console.log(`festivals: ${festivals.length} entries written to ${basename(outPath)}`);
 } else {

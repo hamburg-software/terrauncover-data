@@ -14,10 +14,12 @@ tunnels/index.json          catalog of downloadable tunnel regions
 tunnels/<cc>.json           one file per ISO-3166-1 alpha-2 country (lowercase)
 rail/index.json             catalog of downloadable worldwide rail regions
 rail/<id>.json              rail tracks + stations per country or ISO-3166-2 subregion (≤ 8 MiB)
-festivals/index.json        festival catalog (published festivals only)
+festivals/index.json        festival catalog (published festivals only, incl. geo.json checksum)
+festivals/geo.json          continent -> region -> country hierarchy (249 ISO-3166-1 entries, 6 languages)
 festivals/festival_<id>.json one layout per published festival
 festivals/_drafts/          unreleased drafts (validated as layouts, never indexed or read by app)
 tools/validate.mjs          schema/size/checksum validator (run in CI)
+tools/purge-cdn.mjs         jsDelivr cache purge helper (run automatically on push to main)
 ```
 
 Countries bundled with the app (`DE AT CH FR BE NL LU DK PL CZ` for tunnels; `DE` for rail) are
@@ -91,20 +93,23 @@ Ungeprüfte Entwürfe oder Community-Vorschläge ohne Freigabe gehören ausschli
 - `tools/normalize.mjs` ignoriert `festivals/_drafts/` vollständig; die App liest `_drafts/` niemals.
 - Ein Entwurf, dessen `id` gleichzeitig in `festivals/index.json` auftaucht, führt in `tools/validate.mjs` zu einem Fehler.
 
+#### Geografie-Hierarchie (`festivals/geo.json`)
+
+`festivals/geo.json` (Schema v1) ordnet alle 249 ISO-3166-1-alpha-2-Länder/Gebiete den UN-M49-Unterregionen und 7 Kontinenten (`europe`, `north-america`, `south-america`, `asia`, `africa`, `oceania`, `antarctica`) zu — inkl. Anzeigenamen in 6 Sprachen (`de`, `en`, `es`, `fr`, `pt`, `it`).
+- `festivals/index.json` referenziert die Datei additiv über `geo: { file: "geo.json", bytes, sha256 }`.
+- `tools/normalize.mjs` berechnet `bytes` und `sha256` automatisch neu, sobald `festivals/geo.json` aktualisiert wird.
+- `tools/validate.mjs` prüft u. a., dass jedes `country` im Katalog in `geo.json` existiert, jede Region auf einen Kontinent verweist, alle 6 Sprachnamen vorhanden sind, keine doppelten IDs vorkommen und die SHA-256-Prüfsumme stimmt.
+- Neue Länder-Zuordnungen oder angepasste Kontinent-/Regionsnamen werden allein durch Bearbeiten von `festivals/geo.json` ohne App-Update ausgerollt.
+
 #### Neues Festival nachreichen (ohne App-Update)
 
 Neue Festivals weltweit werden **ausschließlich** über dieses Daten-Repo veröffentlicht — es ist kein App-Release erforderlich:
 
-1. **Layout-Datei anlegen:** Erstelle `festivals/festival_<id>.json` (kleingeschriebene ID `^[a-z0-9_-]{1,64}$`, inkl. `zones`, `center`, `bbox`, `defaultQuietHours`, `updatedAt` sowie optional `country`, `quality`, `attribution`, `sources`, `timezone`, `edition`). Noch nicht freigegebene Entwürfe zunächst unter `festivals/_drafts/festival_<id>.json` ablegen.
-2. **Katalog normalisieren:** `node tools/normalize.mjs festivals festivals/index.json` ausführen — das Skript erkennt neue `festival_*.json` (ignoriert `_drafts/`), übernimmt die optionalen v2-Felder und berechnet `zoneCount`, `stageCount`, `bytes`, `sha256` und `url` automatisch.
+1. **Layout-Datei anlegen:** Erstelle `festivals/festival_<id>.json` (kleingeschriebene ID `^[a-z0-9_-]{1,64}$`, inkl. `zones`, `center`, `bbox`, `defaultQuietHours`, `updatedAt`, `country` (ISO-3166-1 alpha-2, muss in `festivals/geo.json` existieren) sowie optional `quality`, `attribution`, `sources`, `timezone`, `edition`). Noch nicht freigegebene Entwürfe zunächst unter `festivals/_drafts/festival_<id>.json` ablegen.
+2. **Katalog normalisieren:** `node tools/normalize.mjs festivals festivals/index.json` ausführen — das Skript erkennt neue `festival_*.json` (ignoriert `_drafts/`), übernimmt die optionalen v2-Felder und berechnet `zoneCount`, `stageCount`, `bytes`, `sha256`, `url` sowie die `geo.json`-Metadaten (`geo.bytes`, `geo.sha256`) automatisch.
 3. **Validieren:** `node tools/validate.mjs` ausführen und sicherstellen, dass `✓ catalogs valid` ohne Fehler gemeldet wird.
-4. **PR / Push:** Änderungen per Pull Request prüfen und auf `main` mergen/pushen (die öffentliche CI führt `tools/validate.mjs` erneut aus).
-5. **CDN-Purge (optional für sofortige Sichtbarkeit):** Damit jsDelivr nicht bis zum TTL (~12 h) wartet, den Cache gezielt leeren:
-   ```bash
-   curl -s https://purge.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/index.json
-   curl -s https://purge.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_<id>.json
-   ```
-   Installierte Apps erhalten neue und aktualisierte Layouts automatisch beim nächsten Katalog-Abruf bzw. im WLAN im Hintergrund.
+4. **PR / Push auf `main`:** Änderungen per Pull Request prüfen und auf `main` mergen/pushen. Die öffentliche CI führt `tools/validate.mjs` erneut aus.
+5. **Automatischer CDN-Purge (1–3 Minuten):** Nach erfolgreicher Validierung auf `main` startet automatisch der Workflow `.github/workflows/purge-cdn.yml` (`node tools/purge-cdn.mjs`) und leert den jsDelivr-Cache für `festivals/index.json`, `festivals/geo.json` sowie alle geänderten Dateien unter `festivals/`, `tunnels/` und `rail/`. Ein manueller `curl`-Aufruf ist nicht mehr nötig — die Änderungen sind typischerweise nach **1–3 Minuten** über jsDelivr live, und installierte Apps laden sie beim nächsten Katalog-Abruf (bzw. aktualisierte Layouts im WLAN im Hintergrund) automatisch nach.
 
 ### `rail/`
 

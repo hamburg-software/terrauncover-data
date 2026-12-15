@@ -1,0 +1,51 @@
+name: purge-cdn
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Validate catalogs, geo.json and checksums
+        run: node tools/validate.mjs
+
+  purge:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Collect changed data files
+        id: changed
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          : > changed-paths.txt
+          if [ "$EVENT_NAME" = "push" ] && [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+            git diff --name-only --diff-filter=ACMR "$BEFORE_SHA" "$AFTER_SHA" -- festivals tunnels rail > changed-paths.txt || true
+          elif git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+            git diff --name-only --diff-filter=ACMR HEAD~1 HEAD -- festivals tunnels rail > changed-paths.txt || true
+          fi
+          echo "Changed data paths:"
+          cat changed-paths.txt
+      - name: Purge jsDelivr CDN cache
+        run: node tools/purge-cdn.mjs --paths-file changed-paths.txt

@@ -1,0 +1,1205 @@
+{
+ "version": 1,
+ "continents": [
+  {
+   "id": "europe",
+   "names": {
+    "de": "Europa",
+    "en": "Europe",
+    "es": "Europa",
+    "fr": "Europe",
+    "pt": "Europa",
+    "it": "Europa"
+   }
+  },
+  {
+   "id": "north-america",
+   "names": {
+    "de": "Nordamerika",
+    "en": "North America",
+    "es": "América del Norte",
+    "fr": "Amérique du Nord",
+    "pt": "América do Norte",
+    "it": "Nord America"
+   }
+  },
+  {
+   "id": "south-america",
+   "names": {
+    "de": "Südamerika",
+    "en": "South America",
+    "es": "América del Sur",
+    "fr": "Amérique du Sud",
+    "pt": "América do Sul",
+    "it": "Sud America"
+   }
+  },
+  {
+   "id": "asia",
+   "names": {
+    "de": "Asien",
+    "en": "Asia",
+    "es": "Asia",
+    "fr": "Asie",
+    "pt": "Ásia",
+    "it": "Asia"
+   }
+  },
+  {
+   "id": "africa",
+   "names": {
+    "de": "Afrika",
+    "en": "Africa",
+    "es": "África",
+    "fr": "Afrique",
+    "pt": "África",
+    "it": "Africa"
+   }
+  },
+  {
+   "id": "oceania",
+   "names": {
+    "de": "Ozeanien",
+    "en": "Oceania",
+    "es": "Oceanía",
+    "fr": "Océanie",
+    "pt": "Oceania",
+    "it": "Oceania"
+   }
+  },
+  {
+   "id": "antarctica",
+   "names": {
+    "de": "Antarktis",
+    "en": "Antarctica",
+    "es": "Antártida",
+    "fr": "Antarctique",
+    "pt": "Antártida",
+    "it": "Antartide"
+   }
+  }
+ ],
+ "regions": [
+  {
+   "id": "europe-west",
+   "continent": "europe",
+   "names": {
+    "de": "Westeuropa",
+    "en": "Western Europe",
+    "es": "Europa Occidental",
+    "fr": "Europe de l’Ouest",
+    "pt": "Europa Ocidental",
+    "it": "Europa occidentale"
+   }
+  },
+  {
+   "id": "europe-north",
+   "continent": "europe",
+   "names": {
+    "de": "Nordeuropa",
+    "en": "Northern Europe",
+    "es": "Europa del Norte",
+    "fr": "Europe du Nord",
+    "pt": "Europa do Norte",
+    "it": "Europa settentrionale"
+   }
+  },
+  {
+   "id": "europe-south",
+   "continent": "europe",
+   "names": {
+    "de": "Südeuropa",
+    "en": "Southern Europe",
+    "es": "Europa del Sur",
+    "fr": "Europe du Sud",
+    "pt": "Europa do Sul",
+    "it": "Europa meridionale"
+   }
+  },
+  {
+   "id": "europe-east",
+   "continent": "europe",
+   "names": {
+    "de": "Osteuropa",
+    "en": "Eastern Europe",
+    "es": "Europa del Este",
+    "fr": "Europe de l’Est",
+    "pt": "Europa Oriental",
+    "it": "Europa orientale"
+   }
+  },
+  {
+   "id": "north-america-north",
+   "continent": "north-america",
+   "names": {
+    "de": "Nordamerika",
+    "en": "Northern America",
+    "es": "Norteamérica",
+    "fr": "Amérique septentrionale",
+    "pt": "América Setentrional",
+    "it": "America settentrionale"
+   }
+  },
+  {
+   "id": "central-america",
+   "continent": "north-america",
+   "names": {
+    "de": "Zentralamerika",
+    "en": "Central America",
+    "es": "América Central",
+    "fr": "Amérique centrale",
+    "pt": "América Central",
+    "it": "America centrale"
+   }
+  },
+  {
+   "id": "caribbean",
+   "continent": "north-america",
+   "names": {
+    "de": "Karibik",
+    "en": "Caribbean",
+    "es": "Caribe",
+    "fr": "Caraïbes",
+    "pt": "Caribe",
+    "it": "Caraibi"
+   }
+  },
+  {
+   "id": "south-america-region",
+   "continent": "south-america",
+   "names": {
+    "de": "Südamerika",
+    "en": "South America",
+    "es": "América del Sur",
+    "fr": "Amérique du Sud",
+    "pt": "América do Sul",
+    "it": "Sud America"
+   }
+  },
+  {
+   "id": "asia-east",
+   "continent": "asia",
+   "names": {
+    "de": "Ostasien",
+    "en": "Eastern Asia",
+    "es": "Asia Oriental",
+    "fr": "Asie de l’Est",
+    "pt": "Ásia Oriental",
+    "it": "Asia orientale"
+   }
+  },
+  {
+   "id": "asia-southeast",
+   "continent": "asia",
+   "names": {
+    "de": "Südostasien",
+    "en": "South-Eastern Asia",
+    "es": "Sudeste Asiático",
+    "fr": "Asie du Sud-Est",
+    "pt": "Sudeste Asiático",
+    "it": "Sud-est asiatico"
+   }
+  },
+  {
+   "id": "asia-south",
+   "continent": "asia",
+   "names": {
+    "de": "Südasien",
+    "en": "Southern Asia",
+    "es": "Asia del Sur",
+    "fr": "Asie du Sud",
+    "pt": "Sul da Ásia",
+    "it": "Asia meridionale"
+   }
+  },
+  {
+   "id": "asia-west",
+   "continent": "asia",
+   "names": {
+    "de": "Westasien",
+    "en": "Western Asia",
+    "es": "Asia Occidental",
+    "fr": "Asie de l’Ouest",
+    "pt": "Ásia Ocidental",
+    "it": "Asia occidentale"
+   }
+  },
+  {
+   "id": "asia-central",
+   "continent": "asia",
+   "names": {
+    "de": "Zentralasien",
+    "en": "Central Asia",
+    "es": "Asia Central",
+    "fr": "Asie centrale",
+    "pt": "Ásia Central",
+    "it": "Asia centrale"
+   }
+  },
+  {
+   "id": "africa-north",
+   "continent": "africa",
+   "names": {
+    "de": "Nordafrika",
+    "en": "Northern Africa",
+    "es": "África del Norte",
+    "fr": "Afrique du Nord",
+    "pt": "Norte da África",
+    "it": "Africa settentrionale"
+   }
+  },
+  {
+   "id": "africa-west",
+   "continent": "africa",
+   "names": {
+    "de": "Westafrika",
+    "en": "Western Africa",
+    "es": "África Occidental",
+    "fr": "Afrique de l’Ouest",
+    "pt": "África Ocidental",
+    "it": "Africa occidentale"
+   }
+  },
+  {
+   "id": "africa-east",
+   "continent": "africa",
+   "names": {
+    "de": "Ostafrika",
+    "en": "Eastern Africa",
+    "es": "África Oriental",
+    "fr": "Afrique de l’Est",
+    "pt": "África Oriental",
+    "it": "Africa orientale"
+   }
+  },
+  {
+   "id": "africa-central",
+   "continent": "africa",
+   "names": {
+    "de": "Zentralafrika",
+    "en": "Middle Africa",
+    "es": "África Central",
+    "fr": "Afrique centrale",
+    "pt": "África Central",
+    "it": "Africa centrale"
+   }
+  },
+  {
+   "id": "africa-south",
+   "continent": "africa",
+   "names": {
+    "de": "Südliches Afrika",
+    "en": "Southern Africa",
+    "es": "África Austral",
+    "fr": "Afrique australe",
+    "pt": "África Austral",
+    "it": "Africa meridionale"
+   }
+  },
+  {
+   "id": "oceania-anz",
+   "continent": "oceania",
+   "names": {
+    "de": "Australien & Neuseeland",
+    "en": "Australia & New Zealand",
+    "es": "Australia y Nueva Zelanda",
+    "fr": "Australie et Nouvelle-Zélande",
+    "pt": "Austrália e Nova Zelândia",
+    "it": "Australia e Nuova Zelanda"
+   }
+  },
+  {
+   "id": "melanesia",
+   "continent": "oceania",
+   "names": {
+    "de": "Melanesien",
+    "en": "Melanesia",
+    "es": "Melanesia",
+    "fr": "Mélanésie",
+    "pt": "Melanésia",
+    "it": "Melanesia"
+   }
+  },
+  {
+   "id": "micronesia",
+   "continent": "oceania",
+   "names": {
+    "de": "Mikronesien",
+    "en": "Micronesia",
+    "es": "Micronesia",
+    "fr": "Micronésie",
+    "pt": "Micronésia",
+    "it": "Micronesia"
+   }
+  },
+  {
+   "id": "polynesia",
+   "continent": "oceania",
+   "names": {
+    "de": "Polynesien",
+    "en": "Polynesia",
+    "es": "Polinesia",
+    "fr": "Polynésie",
+    "pt": "Polinésia",
+    "it": "Polinesia"
+   }
+  },
+  {
+   "id": "antarctica-region",
+   "continent": "antarctica",
+   "names": {
+    "de": "Antarktis",
+    "en": "Antarctica",
+    "es": "Antártida",
+    "fr": "Antarctique",
+    "pt": "Antártida",
+    "it": "Antartide"
+   }
+  }
+ ],
+ "countries": {
+  "AD": {
+   "region": "europe-south"
+  },
+  "AE": {
+   "region": "asia-west"
+  },
+  "AF": {
+   "region": "asia-south"
+  },
+  "AG": {
+   "region": "caribbean"
+  },
+  "AI": {
+   "region": "caribbean"
+  },
+  "AL": {
+   "region": "europe-south"
+  },
+  "AM": {
+   "region": "asia-west"
+  },
+  "AO": {
+   "region": "africa-central"
+  },
+  "AQ": {
+   "region": "antarctica-region"
+  },
+  "AR": {
+   "region": "south-america-region"
+  },
+  "AS": {
+   "region": "polynesia"
+  },
+  "AT": {
+   "region": "europe-west"
+  },
+  "AU": {
+   "region": "oceania-anz"
+  },
+  "AW": {
+   "region": "caribbean"
+  },
+  "AX": {
+   "region": "europe-north"
+  },
+  "AZ": {
+   "region": "asia-west"
+  },
+  "BA": {
+   "region": "europe-south"
+  },
+  "BB": {
+   "region": "caribbean"
+  },
+  "BD": {
+   "region": "asia-south"
+  },
+  "BE": {
+   "region": "europe-west"
+  },
+  "BF": {
+   "region": "africa-west"
+  },
+  "BG": {
+   "region": "europe-east"
+  },
+  "BH": {
+   "region": "asia-west"
+  },
+  "BI": {
+   "region": "africa-east"
+  },
+  "BJ": {
+   "region": "africa-west"
+  },
+  "BL": {
+   "region": "caribbean"
+  },
+  "BM": {
+   "region": "north-america-north"
+  },
+  "BN": {
+   "region": "asia-southeast"
+  },
+  "BO": {
+   "region": "south-america-region"
+  },
+  "BQ": {
+   "region": "caribbean",
+   "names": {
+    "de": "Karibische Niederlande",
+    "en": "Caribbean Netherlands",
+    "es": "Caribe Neerlandés",
+    "fr": "Pays-Bas caribéens",
+    "pt": "Países Baixos Caribenhos",
+    "it": "Caraibi olandesi"
+   }
+  },
+  "BR": {
+   "region": "south-america-region"
+  },
+  "BS": {
+   "region": "caribbean"
+  },
+  "BT": {
+   "region": "asia-south"
+  },
+  "BV": {
+   "region": "antarctica-region",
+   "names": {
+    "de": "Bouvetinsel",
+    "en": "Bouvet Island",
+    "es": "Isla Bouvet",
+    "fr": "Île Bouvet",
+    "pt": "Ilha Bouvet",
+    "it": "Isola Bouvet"
+   }
+  },
+  "BW": {
+   "region": "africa-south"
+  },
+  "BY": {
+   "region": "europe-east"
+  },
+  "BZ": {
+   "region": "central-america"
+  },
+  "CA": {
+   "region": "north-america-north"
+  },
+  "CC": {
+   "region": "oceania-anz",
+   "names": {
+    "de": "Kokosinseln",
+    "en": "Cocos (Keeling) Islands",
+    "es": "Islas Cocos",
+    "fr": "Îles Cocos",
+    "pt": "Ilhas Cocos (Keeling)",
+    "it": "Isole Cocos (Keeling)"
+   }
+  },
+  "CD": {
+   "region": "africa-central"
+  },
+  "CF": {
+   "region": "africa-central"
+  },
+  "CG": {
+   "region": "africa-central"
+  },
+  "CH": {
+   "region": "europe-west"
+  },
+  "CI": {
+   "region": "africa-west"
+  },
+  "CK": {
+   "region": "polynesia"
+  },
+  "CL": {
+   "region": "south-america-region"
+  },
+  "CM": {
+   "region": "africa-central"
+  },
+  "CN": {
+   "region": "asia-east"
+  },
+  "CO": {
+   "region": "south-america-region"
+  },
+  "CR": {
+   "region": "central-america"
+  },
+  "CU": {
+   "region": "caribbean"
+  },
+  "CV": {
+   "region": "africa-west"
+  },
+  "CW": {
+   "region": "caribbean"
+  },
+  "CX": {
+   "region": "oceania-anz",
+   "names": {
+    "de": "Weihnachtsinsel",
+    "en": "Christmas Island",
+    "es": "Isla de Navidad",
+    "fr": "Île Christmas",
+    "pt": "Ilha Christmas",
+    "it": "Isola Christmas"
+   }
+  },
+  "CY": {
+   "region": "asia-west"
+  },
+  "CZ": {
+   "region": "europe-east"
+  },
+  "DE": {
+   "region": "europe-west"
+  },
+  "DJ": {
+   "region": "africa-east"
+  },
+  "DK": {
+   "region": "europe-north"
+  },
+  "DM": {
+   "region": "caribbean"
+  },
+  "DO": {
+   "region": "caribbean"
+  },
+  "DZ": {
+   "region": "africa-north"
+  },
+  "EC": {
+   "region": "south-america-region"
+  },
+  "EE": {
+   "region": "europe-north"
+  },
+  "EG": {
+   "region": "africa-north"
+  },
+  "EH": {
+   "region": "africa-north"
+  },
+  "ER": {
+   "region": "africa-east"
+  },
+  "ES": {
+   "region": "europe-south"
+  },
+  "ET": {
+   "region": "africa-east"
+  },
+  "FI": {
+   "region": "europe-north"
+  },
+  "FJ": {
+   "region": "melanesia"
+  },
+  "FK": {
+   "region": "south-america-region"
+  },
+  "FM": {
+   "region": "micronesia"
+  },
+  "FO": {
+   "region": "europe-north"
+  },
+  "FR": {
+   "region": "europe-west"
+  },
+  "GA": {
+   "region": "africa-central"
+  },
+  "GB": {
+   "region": "europe-north"
+  },
+  "GD": {
+   "region": "caribbean"
+  },
+  "GE": {
+   "region": "asia-west"
+  },
+  "GF": {
+   "region": "south-america-region",
+   "names": {
+    "de": "Französisch-Guayana",
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "fr": "Guyane française",
+    "pt": "Guiana Francesa",
+    "it": "Guyana francese"
+   }
+  },
+  "GG": {
+   "region": "europe-north"
+  },
+  "GH": {
+   "region": "africa-west"
+  },
+  "GI": {
+   "region": "europe-south"
+  },
+  "GL": {
+   "region": "north-america-north"
+  },
+  "GM": {
+   "region": "africa-west"
+  },
+  "GN": {
+   "region": "africa-west"
+  },
+  "GP": {
+   "region": "caribbean",
+   "names": {
+    "de": "Guadeloupe",
+    "en": "Guadeloupe",
+    "es": "Guadalupe",
+    "fr": "Guadeloupe",
+    "pt": "Guadalupe",
+    "it": "Guadalupa"
+   }
+  },
+  "GQ": {
+   "region": "africa-central"
+  },
+  "GR": {
+   "region": "europe-south"
+  },
+  "GS": {
+   "region": "south-america-region"
+  },
+  "GT": {
+   "region": "central-america"
+  },
+  "GU": {
+   "region": "micronesia"
+  },
+  "GW": {
+   "region": "africa-west"
+  },
+  "GY": {
+   "region": "south-america-region"
+  },
+  "HK": {
+   "region": "asia-east"
+  },
+  "HM": {
+   "region": "oceania-anz"
+  },
+  "HN": {
+   "region": "central-america"
+  },
+  "HR": {
+   "region": "europe-south"
+  },
+  "HT": {
+   "region": "caribbean"
+  },
+  "HU": {
+   "region": "europe-east"
+  },
+  "ID": {
+   "region": "asia-southeast"
+  },
+  "IE": {
+   "region": "europe-north"
+  },
+  "IL": {
+   "region": "asia-west"
+  },
+  "IM": {
+   "region": "europe-north"
+  },
+  "IN": {
+   "region": "asia-south"
+  },
+  "IO": {
+   "region": "africa-east"
+  },
+  "IQ": {
+   "region": "asia-west"
+  },
+  "IR": {
+   "region": "asia-south"
+  },
+  "IS": {
+   "region": "europe-north"
+  },
+  "IT": {
+   "region": "europe-south"
+  },
+  "JE": {
+   "region": "europe-north"
+  },
+  "JM": {
+   "region": "caribbean"
+  },
+  "JO": {
+   "region": "asia-west"
+  },
+  "JP": {
+   "region": "asia-east"
+  },
+  "KE": {
+   "region": "africa-east"
+  },
+  "KG": {
+   "region": "asia-central"
+  },
+  "KH": {
+   "region": "asia-southeast"
+  },
+  "KI": {
+   "region": "micronesia"
+  },
+  "KM": {
+   "region": "africa-east"
+  },
+  "KN": {
+   "region": "caribbean"
+  },
+  "KP": {
+   "region": "asia-east"
+  },
+  "KR": {
+   "region": "asia-east"
+  },
+  "KW": {
+   "region": "asia-west"
+  },
+  "KY": {
+   "region": "caribbean"
+  },
+  "KZ": {
+   "region": "asia-central"
+  },
+  "LA": {
+   "region": "asia-southeast"
+  },
+  "LB": {
+   "region": "asia-west"
+  },
+  "LC": {
+   "region": "caribbean"
+  },
+  "LI": {
+   "region": "europe-west"
+  },
+  "LK": {
+   "region": "asia-south"
+  },
+  "LR": {
+   "region": "africa-west"
+  },
+  "LS": {
+   "region": "africa-south"
+  },
+  "LT": {
+   "region": "europe-north"
+  },
+  "LU": {
+   "region": "europe-west"
+  },
+  "LV": {
+   "region": "europe-north"
+  },
+  "LY": {
+   "region": "africa-north"
+  },
+  "MA": {
+   "region": "africa-north"
+  },
+  "MC": {
+   "region": "europe-west"
+  },
+  "MD": {
+   "region": "europe-east"
+  },
+  "ME": {
+   "region": "europe-south"
+  },
+  "MF": {
+   "region": "caribbean"
+  },
+  "MG": {
+   "region": "africa-east"
+  },
+  "MH": {
+   "region": "micronesia"
+  },
+  "MK": {
+   "region": "europe-south"
+  },
+  "ML": {
+   "region": "africa-west"
+  },
+  "MM": {
+   "region": "asia-southeast"
+  },
+  "MN": {
+   "region": "asia-east"
+  },
+  "MO": {
+   "region": "asia-east"
+  },
+  "MP": {
+   "region": "micronesia"
+  },
+  "MQ": {
+   "region": "caribbean",
+   "names": {
+    "de": "Martinique",
+    "en": "Martinique",
+    "es": "Martinica",
+    "fr": "Martinique",
+    "pt": "Martinica",
+    "it": "Martinica"
+   }
+  },
+  "MR": {
+   "region": "africa-west"
+  },
+  "MS": {
+   "region": "caribbean"
+  },
+  "MT": {
+   "region": "europe-south"
+  },
+  "MU": {
+   "region": "africa-east"
+  },
+  "MV": {
+   "region": "asia-south"
+  },
+  "MW": {
+   "region": "africa-east"
+  },
+  "MX": {
+   "region": "central-america"
+  },
+  "MY": {
+   "region": "asia-southeast"
+  },
+  "MZ": {
+   "region": "africa-east"
+  },
+  "NA": {
+   "region": "africa-south"
+  },
+  "NC": {
+   "region": "melanesia"
+  },
+  "NE": {
+   "region": "africa-west"
+  },
+  "NF": {
+   "region": "oceania-anz"
+  },
+  "NG": {
+   "region": "africa-west"
+  },
+  "NI": {
+   "region": "central-america"
+  },
+  "NL": {
+   "region": "europe-west"
+  },
+  "NO": {
+   "region": "europe-north"
+  },
+  "NP": {
+   "region": "asia-south"
+  },
+  "NR": {
+   "region": "micronesia"
+  },
+  "NU": {
+   "region": "polynesia"
+  },
+  "NZ": {
+   "region": "oceania-anz"
+  },
+  "OM": {
+   "region": "asia-west"
+  },
+  "PA": {
+   "region": "central-america"
+  },
+  "PE": {
+   "region": "south-america-region"
+  },
+  "PF": {
+   "region": "polynesia"
+  },
+  "PG": {
+   "region": "melanesia"
+  },
+  "PH": {
+   "region": "asia-southeast"
+  },
+  "PK": {
+   "region": "asia-south"
+  },
+  "PL": {
+   "region": "europe-east"
+  },
+  "PM": {
+   "region": "north-america-north"
+  },
+  "PN": {
+   "region": "polynesia"
+  },
+  "PR": {
+   "region": "caribbean"
+  },
+  "PS": {
+   "region": "asia-west"
+  },
+  "PT": {
+   "region": "europe-south"
+  },
+  "PW": {
+   "region": "micronesia"
+  },
+  "PY": {
+   "region": "south-america-region"
+  },
+  "QA": {
+   "region": "asia-west"
+  },
+  "RE": {
+   "region": "africa-east",
+   "names": {
+    "de": "Réunion",
+    "en": "Réunion",
+    "es": "Reunión",
+    "fr": "La Réunion",
+    "pt": "Reunião",
+    "it": "Riunione"
+   }
+  },
+  "RO": {
+   "region": "europe-east"
+  },
+  "RS": {
+   "region": "europe-south"
+  },
+  "RU": {
+   "region": "europe-east"
+  },
+  "RW": {
+   "region": "africa-east"
+  },
+  "SA": {
+   "region": "asia-west"
+  },
+  "SB": {
+   "region": "melanesia"
+  },
+  "SC": {
+   "region": "africa-east"
+  },
+  "SD": {
+   "region": "africa-north"
+  },
+  "SE": {
+   "region": "europe-north"
+  },
+  "SG": {
+   "region": "asia-southeast"
+  },
+  "SH": {
+   "region": "africa-west"
+  },
+  "SI": {
+   "region": "europe-south"
+  },
+  "SJ": {
+   "region": "europe-north",
+   "names": {
+    "de": "Spitzbergen und Jan Mayen",
+    "en": "Svalbard & Jan Mayen",
+    "es": "Svalbard y Jan Mayen",
+    "fr": "Svalbard et Jan Mayen",
+    "pt": "Svalbard e Jan Mayen",
+    "it": "Svalbard e Jan Mayen"
+   }
+  },
+  "SK": {
+   "region": "europe-east"
+  },
+  "SL": {
+   "region": "africa-west"
+  },
+  "SM": {
+   "region": "europe-south"
+  },
+  "SN": {
+   "region": "africa-west"
+  },
+  "SO": {
+   "region": "africa-east"
+  },
+  "SR": {
+   "region": "south-america-region"
+  },
+  "SS": {
+   "region": "africa-east"
+  },
+  "ST": {
+   "region": "africa-central"
+  },
+  "SV": {
+   "region": "central-america"
+  },
+  "SX": {
+   "region": "caribbean"
+  },
+  "SY": {
+   "region": "asia-west"
+  },
+  "SZ": {
+   "region": "africa-south"
+  },
+  "TC": {
+   "region": "caribbean"
+  },
+  "TD": {
+   "region": "africa-central"
+  },
+  "TF": {
+   "region": "antarctica-region"
+  },
+  "TG": {
+   "region": "africa-west"
+  },
+  "TH": {
+   "region": "asia-southeast"
+  },
+  "TJ": {
+   "region": "asia-central"
+  },
+  "TK": {
+   "region": "polynesia",
+   "names": {
+    "de": "Tokelau",
+    "en": "Tokelau",
+    "es": "Tokelau",
+    "fr": "Tokelau",
+    "pt": "Tokelau",
+    "it": "Tokelau"
+   }
+  },
+  "TL": {
+   "region": "asia-southeast"
+  },
+  "TM": {
+   "region": "asia-central"
+  },
+  "TN": {
+   "region": "africa-north"
+  },
+  "TO": {
+   "region": "polynesia"
+  },
+  "TR": {
+   "region": "asia-west"
+  },
+  "TT": {
+   "region": "caribbean"
+  },
+  "TV": {
+   "region": "polynesia"
+  },
+  "TW": {
+   "region": "asia-east"
+  },
+  "TZ": {
+   "region": "africa-east"
+  },
+  "UA": {
+   "region": "europe-east"
+  },
+  "UG": {
+   "region": "africa-east"
+  },
+  "UM": {
+   "region": "micronesia",
+   "names": {
+    "de": "Amerikanische Überseeinseln",
+    "en": "U.S. Outlying Islands",
+    "es": "Islas menores alejadas de EE. UU.",
+    "fr": "Îles mineures éloignées des États-Unis",
+    "pt": "Ilhas Menores Distantes dos EUA",
+    "it": "Altre isole americane del Pacifico"
+   }
+  },
+  "US": {
+   "region": "north-america-north"
+  },
+  "UY": {
+   "region": "south-america-region"
+  },
+  "UZ": {
+   "region": "asia-central"
+  },
+  "VA": {
+   "region": "europe-south"
+  },
+  "VC": {
+   "region": "caribbean"
+  },
+  "VE": {
+   "region": "south-america-region"
+  },
+  "VG": {
+   "region": "caribbean"
+  },
+  "VI": {
+   "region": "caribbean"
+  },
+  "VN": {
+   "region": "asia-southeast"
+  },
+  "VU": {
+   "region": "melanesia"
+  },
+  "WF": {
+   "region": "polynesia"
+  },
+  "WS": {
+   "region": "polynesia"
+  },
+  "YE": {
+   "region": "asia-west"
+  },
+  "YT": {
+   "region": "africa-east",
+   "names": {
+    "de": "Mayotte",
+    "en": "Mayotte",
+    "es": "Mayotte",
+    "fr": "Mayotte",
+    "pt": "Mayotte",
+    "it": "Mayotte"
+   }
+  },
+  "ZA": {
+   "region": "africa-south"
+  },
+  "ZM": {
+   "region": "africa-east"
+  },
+  "ZW": {
+   "region": "africa-east"
+  }
+ }
+}
