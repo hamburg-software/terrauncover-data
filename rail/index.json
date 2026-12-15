@@ -1079,6 +1079,48 @@
    ]
   },
   {
+   "id": "LI",
+   "name": "Liechtenstein",
+   "file": "li.json",
+   "bytes": 704,
+   "gzipBytes": 521,
+   "sha256": "beb57f359d4063eb491a9cb5834d93727b55e7ed7dec6825e3f9064474941324",
+   "trackCount": 13,
+   "stationCount": 3,
+   "bbox": [
+    9.4885,
+    47.1644,
+    9.5751,
+    47.2245
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "liechtenstein-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "LT",
+   "name": "Lithuania",
+   "file": "lt.json",
+   "bytes": 49014,
+   "gzipBytes": 28909,
+   "sha256": "6b71340bda03d2209dfd9bfd8bf1f400b83091948ef8c20df9366875c19f0e08",
+   "trackCount": 1266,
+   "stationCount": 172,
+   "bbox": [
+    21.0952,
+    53.9416,
+    26.6407,
+    56.4229
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "lithuania-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LU",
    "name": "Luxembourg",
    "file": "lu.json",
@@ -1097,6 +1139,111 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "luxembourg-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "LV",
+   "name": "Latvia",
+   "file": "lv.json",
+   "bytes": 48753,
+   "gzipBytes": 28060,
+   "sha256": "2955d2f05c1f1dfc18dd166710af0f676ddf892b21e4d684b09df072813b2741",
+   "trackCount": 1297,
+   "stationCount": 282,
+   "bbox": [
+    20.9932,
+    55.6408,
+    28.2744,
+    57.8772
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "latvia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MC",
+   "name": "Monaco",
+   "file": "mc.json",
+   "bytes": 537,
+   "gzipBytes": 426,
+   "sha256": "d49fa55c2c25b216d9346a57ce00f7ba565ce225f9d5118981d3e0e074f54cd8",
+   "trackCount": 2,
+   "stationCount": 1,
+   "bbox": [
+    7.4017,
+    43.7215,
+    7.448,
+    43.7543
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "monaco-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MD",
+   "name": "Moldova",
+   "file": "md.json",
+   "bytes": 37649,
+   "gzipBytes": 23794,
+   "sha256": "96c13ec9d61d6576d9c4bc69b693a36108b38de93262384561bfc3b23fcaa44c",
+   "trackCount": 597,
+   "stationCount": 199,
+   "bbox": [
+    26.6113,
+    45.4548,
+    29.9943,
+    48.5015
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "moldova-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "ME",
+   "name": "Montenegro",
+   "file": "me.json",
+   "bytes": 12105,
+   "gzipBytes": 7125,
+   "sha256": "84b50c5613b8fa235ae1aea2872374564de9e4760eae6188696ec7ff053951ab",
+   "trackCount": 347,
+   "stationCount": 47,
+   "bbox": [
+    18.4766,
+    42.0816,
+    19.7824,
+    43.1694
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "montenegro-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MK",
+   "name": "Macedonia",
+   "file": "mk.json",
+   "bytes": 21956,
+   "gzipBytes": 13600,
+   "sha256": "b3e71792f9b6c65f3501a06c2f7f9c1c7caba86a06a00ce78b0dc2b58ac2213e",
+   "trackCount": 449,
+   "stationCount": 107,
+   "bbox": [
+    20.8705,
+    40.9429,
+    22.5205,
+    42.2498
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "macedonia-latest.osm.pbf"
    ]
   },
   {
@@ -1496,6 +1643,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "portugal-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RO",
+   "name": "Romania",
+   "file": "ro.json",
+   "bytes": 323796,
+   "gzipBytes": 181194,
+   "sha256": "727ecb24f9c7bb86d96f0ebeea1e07921262c9decd1438c4c06f2cc591bd1cbb",
+   "trackCount": 7706,
+   "stationCount": 2082,
+   "bbox": [
+    20.3973,
+    43.6577,
+    28.7912,
+    48.0524
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "romania-latest.osm.pbf"
    ]
   },
   {
