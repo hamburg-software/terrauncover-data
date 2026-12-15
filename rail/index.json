@@ -2507,6 +2507,174 @@
    ]
   },
   {
+   "id": "US-NJ",
+   "name": "US – New Jersey",
+   "file": "us-nj.json",
+   "bytes": 76728,
+   "gzipBytes": 41430,
+   "sha256": "7aa1d362cb606a9844012d3cce525f6e4c17781bfe6c48a7bd42ca7211d60fe7",
+   "trackCount": 2364,
+   "stationCount": 371,
+   "bbox": [
+    -75.4904,
+    38.9351,
+    -73.9493,
+    41.2485
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "new-jersey-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-NM",
+   "name": "US – New Mexico",
+   "file": "us-nm.json",
+   "bytes": 53953,
+   "gzipBytes": 32598,
+   "sha256": "457333ed876e00dd64da34640cd733e14ee8ebd8b3f0478c11522476600edc4b",
+   "trackCount": 1343,
+   "stationCount": 30,
+   "bbox": [
+    -109.083,
+    31.7731,
+    -102.9054,
+    37.0146
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "new-mexico-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-NV",
+   "name": "US – Nevada",
+   "file": "us-nv.json",
+   "bytes": 28884,
+   "gzipBytes": 18770,
+   "sha256": "367078ecd7ad1ce8fdda1ee0d196688b665500be0563d4ec2a03e073dbc29905",
+   "trackCount": 509,
+   "stationCount": 28,
+   "bbox": [
+    -120.1284,
+    35.5756,
+    -113.9267,
+    41.3772
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "nevada-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-NY",
+   "name": "US – New York",
+   "file": "us-ny.json",
+   "bytes": 243806,
+   "gzipBytes": 132013,
+   "sha256": "bd19d01b42d9d82781f6e1b9dfe5499f19eec3e3f8f750461869c5d05476df89",
+   "trackCount": 6209,
+   "stationCount": 1629,
+   "bbox": [
+    -79.8369,
+    40.5122,
+    -71.9543,
+    45.0195
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "new-york-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-OH",
+   "name": "US – Ohio",
+   "file": "us-oh.json",
+   "bytes": 209626,
+   "gzipBytes": 120121,
+   "sha256": "d8640008dd29763f01a6100cfd0d2df03418b498dae2adb1333ec83f611ea0e2",
+   "trackCount": 6408,
+   "stationCount": 95,
+   "bbox": [
+    -85.0261,
+    38.3976,
+    -80.3651,
+    42.0133
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "ohio-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-OK",
+   "name": "US – Oklahoma",
+   "file": "us-ok.json",
+   "bytes": 96213,
+   "gzipBytes": 56479,
+   "sha256": "805fc98f35f085da7910702016678a68db1c4c97fd2a75be012b14f40d17b988",
+   "trackCount": 2774,
+   "stationCount": 11,
+   "bbox": [
+    -102.5835,
+    33.6752,
+    -94.1319,
+    37.4031
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "oklahoma-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-OR",
+   "name": "US – Oregon",
+   "file": "us-or.json",
+   "bytes": 105215,
+   "gzipBytes": 63871,
+   "sha256": "d9a111045f20fdffd33ff1c683670cf9f4b8ce1173a6a93baf64011000aa9c15",
+   "trackCount": 2419,
+   "stationCount": 156,
+   "bbox": [
+    -124.2499,
+    41.9295,
+    -116.8909,
+    46.2007
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "oregon-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-PA",
+   "name": "US – Pennsylvania",
+   "file": "us-pa.json",
+   "bytes": 329463,
+   "gzipBytes": 194704,
+   "sha256": "49d2ea5c75c8905ba613547d2dc0a154da11b57fcbf47257ab1848489cd58ace",
+   "trackCount": 8257,
+   "stationCount": 411,
+   "bbox": [
+    -80.6055,
+    39.6655,
+    -74.6994,
+    42.3029
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "pennsylvania-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "XK",
    "name": "Kosovo",
    "file": "xk.json",
