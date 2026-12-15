@@ -5214,6 +5214,69 @@
    "sourceFiles": [
     "kosovo-latest.osm.pbf"
    ]
+  },
+  {
+   "id": "ZA",
+   "name": "South Africa",
+   "file": "za.json",
+   "bytes": 504328,
+   "gzipBytes": 292789,
+   "sha256": "13953d29990d8b05951dd04472feeabc9d92f713d26b3ddde7d931b012db7aaa",
+   "trackCount": 10467,
+   "stationCount": 1920,
+   "bbox": [
+    17.941,
+    -34.5275,
+    32.3436,
+    -22.1958
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "south-africa-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "ZM",
+   "name": "Zambia",
+   "file": "zm.json",
+   "bytes": 39269,
+   "gzipBytes": 24549,
+   "sha256": "9b55357df87797e0c072ee642fd9e3c7a31b5307b9c94e06802623e508e027df",
+   "trackCount": 712,
+   "stationCount": 115,
+   "bbox": [
+    25.1721,
+    -17.9297,
+    32.8904,
+    -9.2064
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "zambia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "ZW",
+   "name": "Zimbabwe",
+   "file": "zw.json",
+   "bytes": 55539,
+   "gzipBytes": 34994,
+   "sha256": "32301db1866527757466f0c6cd18ca285245ecbd87dd24932e4f8ccd453b3e04",
+   "trackCount": 949,
+   "stationCount": 100,
+   "bbox": [
+    25.262,
+    -22.3104,
+    32.7572,
+    -17.266
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "zimbabwe-latest.osm.pbf"
+   ]
   }
  ]
 }
