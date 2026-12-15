@@ -848,6 +848,27 @@
    ]
   },
   {
+   "id": "DZ",
+   "name": "Algeria",
+   "file": "dz.json",
+   "bytes": 128676,
+   "gzipBytes": 78286,
+   "sha256": "1cba458adafb04d2777b6a33343c174a15912be36d7a9b70f8e7b9c24d721b61",
+   "trackCount": 2830,
+   "stationCount": 358,
+   "bbox": [
+    -8.1091,
+    26.7457,
+    8.4207,
+    36.8956
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "algeria-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "EC",
    "name": "Ecuador",
    "file": "ec.json",
@@ -887,6 +908,48 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "estonia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "EG",
+   "name": "Egypt",
+   "file": "eg.json",
+   "bytes": 86773,
+   "gzipBytes": 49275,
+   "sha256": "cb37d66130ad5563e294f61b1715ae73f0853ed25a8bd8476ac16c4905a98a36",
+   "trackCount": 1909,
+   "stationCount": 685,
+   "bbox": [
+    25.0592,
+    23.9723,
+    34.316,
+    31.5734
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "egypt-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "ER",
+   "name": "Eritrea",
+   "file": "er.json",
+   "bytes": 5651,
+   "gzipBytes": 3613,
+   "sha256": "901e4e1061ea7d2a23b4700e34536d0ca9dcbe83a302aca0e827ff89543819e4",
+   "trackCount": 94,
+   "stationCount": 27,
+   "bbox": [
+    37.8812,
+    15.3313,
+    39.4726,
+    15.7769
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "eritrea-latest.osm.pbf"
    ]
   },
   {
@@ -3473,6 +3536,27 @@
    ]
   },
   {
+   "id": "US-AK",
+   "name": "US – Alaska",
+   "file": "us-ak.json",
+   "bytes": 17745,
+   "gzipBytes": 11696,
+   "sha256": "74d65b262a3cec4ee6eb1997754393d6fb310796367968405a430aa1d2d365b0",
+   "trackCount": 293,
+   "stationCount": 29,
+   "bbox": [
+    -166.7345,
+    54.0012,
+    -131.697,
+    65.058
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "alaska-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "US-AL",
    "name": "US – Alabama",
    "file": "us-al.json",
@@ -3533,6 +3617,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "arizona-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-CA",
+   "name": "US – California",
+   "file": "us-ca.json",
+   "bytes": 257714,
+   "gzipBytes": 145718,
+   "sha256": "b7fafdfaca6fa9e9096ff1520f4a46f9a74ce5450cdb344758f0aa87a81a997b",
+   "trackCount": 6487,
+   "stationCount": 1147,
+   "bbox": [
+    -124.1473,
+    32.5405,
+    -114.2557,
+    42.1897
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "california-latest.osm.pbf"
    ]
   },
   {
@@ -3683,6 +3788,27 @@
    ]
   },
   {
+   "id": "US-IA",
+   "name": "US – Iowa",
+   "file": "us-ia.json",
+   "bytes": 119134,
+   "gzipBytes": 70541,
+   "sha256": "a1ff8cd44a576f4048626bcb1c62a3434186ac7213f5fc963127d69539fe2fa7",
+   "trackCount": 3324,
+   "stationCount": 32,
+   "bbox": [
+    -96.6761,
+    40.2857,
+    -90.1552,
+    43.5579
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "iowa-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "US-ID",
    "name": "US – Idaho",
    "file": "us-id.json",
@@ -3701,6 +3827,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "idaho-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-IL",
+   "name": "US – Illinois",
+   "file": "us-il.json",
+   "bytes": 264296,
+   "gzipBytes": 144787,
+   "sha256": "e3d00594cb1c254d233292e80f45356b677ce523f561577508878214b6dd34fa",
+   "trackCount": 8278,
+   "stationCount": 774,
+   "bbox": [
+    -91.4337,
+    36.9966,
+    -87.41,
+    42.5708
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "illinois-latest.osm.pbf"
    ]
   },
   {
@@ -3827,6 +3974,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "maryland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-ME",
+   "name": "US – Maine",
+   "file": "us-me.json",
+   "bytes": 43822,
+   "gzipBytes": 27416,
+   "sha256": "a1f643f78c2c91a9351c2167ea55e543cbd2cb0515d2559a9ae873c3c76b050a",
+   "trackCount": 954,
+   "stationCount": 24,
+   "bbox": [
+    -71.0698,
+    43.0639,
+    -67.29,
+    47.4603
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "maine-latest.osm.pbf"
    ]
   },
   {
