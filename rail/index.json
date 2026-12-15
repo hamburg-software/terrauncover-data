@@ -113,6 +113,27 @@
    ]
   },
   {
+   "id": "AU",
+   "name": "Australia",
+   "file": "au.json",
+   "bytes": 680602,
+   "gzipBytes": 401191,
+   "sha256": "c3bd7e84c800841de13354da012b2239c03cbe5acd896509eabd9289c644520e",
+   "trackCount": 14410,
+   "stationCount": 2259,
+   "bbox": [
+    114.5849,
+    -43.1284,
+    153.6112,
+    -12.459
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "australia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "AZ",
    "name": "Azerbaijan",
    "file": "az.json",
@@ -656,6 +677,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "finland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "FJ",
+   "name": "Fiji",
+   "file": "fj.json",
+   "bytes": 5076,
+   "gzipBytes": 3351,
+   "sha256": "afff7dbee243479c42c1f2da82544ab7d1e43fd11ef124d066bf042d4be011be",
+   "trackCount": 89,
+   "stationCount": 1,
+   "bbox": [
+    177.2453,
+    -18.1703,
+    179.5557,
+    -16.2813
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "fiji-latest.osm.pbf"
    ]
   },
   {
@@ -2255,6 +2297,27 @@
    ]
   },
   {
+   "id": "NZ",
+   "name": "New Zealand",
+   "file": "nz.json",
+   "bytes": 106062,
+   "gzipBytes": 62687,
+   "sha256": "137841caacc5fe67fc190ae8d3867fc9017c4df228848b7a169ae6e672aba696",
+   "trackCount": 2395,
+   "stationCount": 251,
+   "bbox": [
+    168.3138,
+    -52.5504,
+    178.0294,
+    -35.2678
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "new-zealand-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "PA",
    "name": "Panama",
    "file": "pa.json",
@@ -2987,6 +3050,69 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "syria-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TH",
+   "name": "Thailand",
+   "file": "th.json",
+   "bytes": 125459,
+   "gzipBytes": 66912,
+   "sha256": "3370201bc7f17e630ac7b50b76383ef28412343b28657c4a66cbbc703b8753e8",
+   "trackCount": 3581,
+   "stationCount": 920,
+   "bbox": [
+    98.387,
+    6.0202,
+    104.8607,
+    20.0652
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "thailand-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TJ",
+   "name": "Tajikistan",
+   "file": "tj.json",
+   "bytes": 19256,
+   "gzipBytes": 11856,
+   "sha256": "7578aded55c5c33ecc45303eadbea1a175900116e0b6bfbde539e61b788f4d8a",
+   "trackCount": 462,
+   "stationCount": 68,
+   "bbox": [
+    67.0516,
+    36.9945,
+    70.6273,
+    40.3743
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "tajikistan-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TM",
+   "name": "Turkmenistan",
+   "file": "tm.json",
+   "bytes": 41191,
+   "gzipBytes": 25486,
+   "sha256": "1da6725dc0a403e13afed9267a60098bfd45719b84e80d040fd527e73ce5ae1b",
+   "trackCount": 821,
+   "stationCount": 262,
+   "bbox": [
+    52.5761,
+    35.2528,
+    66.6864,
+    43.3222
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "turkmenistan-latest.osm.pbf"
    ]
   },
   {
@@ -4016,6 +4142,48 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "west-virginia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "UZ",
+   "name": "Uzbekistan",
+   "file": "uz.json",
+   "bytes": 84949,
+   "gzipBytes": 50099,
+   "sha256": "8c58692f2a2de4666845e6c99dc899076fbe0f41da151f53b5f7eb0835f0f686",
+   "trackCount": 1976,
+   "stationCount": 468,
+   "bbox": [
+    55.7428,
+    37.0299,
+    72.9996,
+    45.0303
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "uzbekistan-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "VN",
+   "name": "Vietnam",
+   "file": "vn.json",
+   "bytes": 81924,
+   "gzipBytes": 46116,
+   "sha256": "32eeb02cbb39cd6d99341cdf6fa81c057464be5908f950d420256883fdf8a3b8",
+   "trackCount": 2012,
+   "stationCount": 506,
+   "bbox": [
+    103.825,
+    10.0457,
+    109.4026,
+    22.5477
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "vietnam-latest.osm.pbf"
    ]
   },
   {
