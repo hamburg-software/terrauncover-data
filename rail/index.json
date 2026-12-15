@@ -218,6 +218,132 @@
    ]
   },
   {
+   "id": "CA-NL",
+   "name": "Canada – Newfoundland and Labrador",
+   "file": "ca-nl.json",
+   "bytes": 6488,
+   "gzipBytes": 4498,
+   "sha256": "36f34eaeccbef8fe42a782d86b4df105bcfe1c30d07e5a223142ad06e2ca3d7c",
+   "trackCount": 35,
+   "stationCount": 46,
+   "bbox": [
+    -66.8893,
+    47.4068,
+    -53.2039,
+    54.8272
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "newfoundland-and-labrador-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-NS",
+   "name": "Canada – Nova Scotia",
+   "file": "ca-ns.json",
+   "bytes": 16267,
+   "gzipBytes": 10259,
+   "sha256": "31684d34e569782beabf7194245ddc3f1b914b24440ac9df04bc7f0bb8b62859",
+   "trackCount": 366,
+   "stationCount": 5,
+   "bbox": [
+    -66.1222,
+    43.8364,
+    -59.8688,
+    46.2466
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "nova-scotia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-ON",
+   "name": "Canada – Ontario",
+   "file": "ca-on.json",
+   "bytes": 220030,
+   "gzipBytes": 134731,
+   "sha256": "8d1565ffb1be509a2c12fb45abf6dd9a6b137802f260e83937f999cf17153610",
+   "trackCount": 4446,
+   "stationCount": 532,
+   "bbox": [
+    -95.2472,
+    42.1141,
+    -74.33,
+    51.278
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "ontario-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-QC",
+   "name": "Canada – Quebec",
+   "file": "ca-qc.json",
+   "bytes": 128162,
+   "gzipBytes": 78324,
+   "sha256": "11c986731b89a0c73187fd5e09934fb9ad143c7ac1ddd07ed485488042844dad",
+   "trackCount": 2580,
+   "stationCount": 390,
+   "bbox": [
+    -79.5498,
+    44.9867,
+    -63.4169,
+    54.8272
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "quebec-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-SK",
+   "name": "Canada – Saskatchewan",
+   "file": "ca-sk.json",
+   "bytes": 91260,
+   "gzipBytes": 54705,
+   "sha256": "475121d3e1a610d8d3e64a5d11a58b6e6b29c2f352c82aa33aff2d627470dd07",
+   "trackCount": 2430,
+   "stationCount": 20,
+   "bbox": [
+    -111.2929,
+    48.9414,
+    -101.2683,
+    54.7912
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "saskatchewan-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CA-YT",
+   "name": "Canada – Yukon",
+   "file": "ca-yt.json",
+   "bytes": 411,
+   "gzipBytes": 319,
+   "sha256": "ee41844ee9887e540c39fe4138958903cfc1b48690f1202f11dc2f0f654996a0",
+   "trackCount": 1,
+   "stationCount": 5,
+   "bbox": [
+    -135.1332,
+    59.9878,
+    -134.7062,
+    60.7434
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-09",
+   "sourceFiles": [
+    "yukon-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "CH",
    "name": "Switzerland",
    "file": "ch.json",
@@ -236,6 +362,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "switzerland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CR",
+   "name": "Costa Rica",
+   "file": "cr.json",
+   "bytes": 8934,
+   "gzipBytes": 5424,
+   "sha256": "b1fb8163bef7c015f7f0801a79b75d08e158dd2c9445bbdf43f460b3d1a7b15e",
+   "trackCount": 202,
+   "stationCount": 58,
+   "bbox": [
+    -84.8303,
+    9.6935,
+    -82.916,
+    10.4803
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "costa-rica-latest.osm.pbf"
    ]
   },
   {
@@ -1328,6 +1475,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "macedonia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MX",
+   "name": "Mexico",
+   "file": "mx.json",
+   "bytes": 315610,
+   "gzipBytes": 189561,
+   "sha256": "fdccc11a1c9a9c66584bb8e685867eeb5ceb8c25003c1ee0c69719b4680bf74d",
+   "trackCount": 7183,
+   "stationCount": 578,
+   "bbox": [
+    -117.0276,
+    14.6722,
+    -86.8718,
+    32.7129
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "mexico-latest.osm.pbf"
    ]
   },
   {
