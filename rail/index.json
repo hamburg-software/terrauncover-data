@@ -1730,6 +1730,132 @@
    ]
   },
   {
+   "id": "RU-NCF",
+   "name": "Russia – North Caucasus Federal District",
+   "file": "ru-ncf.json",
+   "bytes": 46669,
+   "gzipBytes": 27771,
+   "sha256": "55254672df9d4799d25836dad858eb67df049c2271ce7a9edce0993b24b0e6ab",
+   "trackCount": 1075,
+   "stationCount": 267,
+   "bbox": [
+    40.8504,
+    41.476,
+    48.8004,
+    46.0251
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "north-caucasus-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-NWD",
+   "name": "Russia – Northwestern Federal District",
+   "file": "ru-nwd.json",
+   "bytes": 356891,
+   "gzipBytes": 213381,
+   "sha256": "854ccf0203ee957bcc5c1e80ae299d5eb9546ee5e31abe41ef8c6542a5672dca",
+   "trackCount": 6401,
+   "stationCount": 2323,
+   "bbox": [
+    19.8402,
+    54.2803,
+    65.346,
+    69.5138
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "northwestern-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-SFD",
+   "name": "Russia – South Federal District",
+   "file": "ru-sfd.json",
+   "bytes": 173520,
+   "gzipBytes": 102107,
+   "sha256": "dbad1a1b70891c589e929f395a00e3ad74d85a908f6112682ff31b37278d2ce9",
+   "trackCount": 3515,
+   "stationCount": 957,
+   "bbox": [
+    36.5184,
+    43.3851,
+    48.9448,
+    51.2027
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "south-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-SIB",
+   "name": "Russia – Siberian Federal District",
+   "file": "ru-sib.json",
+   "bytes": 532897,
+   "gzipBytes": 326947,
+   "sha256": "a8bd369cdd34a6e787314327471aa5bdd5cd12ad19d7207bd8171e693b2ae02e",
+   "trackCount": 9323,
+   "stationCount": 2176,
+   "bbox": [
+    69.8031,
+    49.491,
+    122.0095,
+    69.5892
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "siberian-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-UFD",
+   "name": "Russia – Ural Federal District",
+   "file": "ru-ufd.json",
+   "bytes": 261584,
+   "gzipBytes": 158550,
+   "sha256": "13a28498205041ac8c8d19dd85ab0a660f48e83c7333701ba844270101706b2b",
+   "trackCount": 4534,
+   "stationCount": 1363,
+   "bbox": [
+    56.8358,
+    51.9784,
+    78.1833,
+    70.3264
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "ural-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "RU-VFD",
+   "name": "Russia – Volga Federal District",
+   "file": "ru-vfd.json",
+   "bytes": 461061,
+   "gzipBytes": 280170,
+   "sha256": "d53887de16d903d4e72142a184ff387dc72113b9c76d301d14c54d4827ea8219",
+   "trackCount": 7474,
+   "stationCount": 2548,
+   "bbox": [
+    41.8926,
+    50.1279,
+    61.4961,
+    60.9893
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "volga-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "SE",
    "name": "Sweden",
    "file": "se.json",
@@ -1832,6 +1958,48 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "ukraine-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-AL",
+   "name": "US – Alabama",
+   "file": "us-al.json",
+   "bytes": 115244,
+   "gzipBytes": 69059,
+   "sha256": "44ce51c3e1acbec6419c4ab8990132c2e658da0a2891585ac8ff9fc7f999747d",
+   "trackCount": 2947,
+   "stationCount": 7,
+   "bbox": [
+    -88.57,
+    30.4362,
+    -84.9795,
+    35.0282
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "alabama-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-AR",
+   "name": "US – Arkansas",
+   "file": "us-ar.json",
+   "bytes": 76427,
+   "gzipBytes": 45454,
+   "sha256": "29a931bfb1afd40a224b1d1101c6136c60f81982c2acba02b1a159ab32270fb2",
+   "trackCount": 2090,
+   "stationCount": 14,
+   "bbox": [
+    -94.6653,
+    32.5115,
+    -89.7652,
+    36.735
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "arkansas-latest.osm.pbf"
    ]
   },
   {
