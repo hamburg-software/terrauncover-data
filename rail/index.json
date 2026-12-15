@@ -92,6 +92,27 @@
    ]
   },
   {
+   "id": "AR",
+   "name": "Argentina",
+   "file": "ar.json",
+   "bytes": 232950,
+   "gzipBytes": 130584,
+   "sha256": "42105f17d0fb2c869efa9d6b1db9586cd796c80bc393721a0e5a06c6f5690737",
+   "trackCount": 5499,
+   "stationCount": 1596,
+   "bbox": [
+    -72.2773,
+    -54.8359,
+    -54.4449,
+    -22.0183
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "argentina-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "AT",
    "name": "Austria",
    "file": "at.json",
@@ -236,6 +257,132 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "bulgaria-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BO",
+   "name": "Bolivia",
+   "file": "bo.json",
+   "bytes": 55643,
+   "gzipBytes": 35332,
+   "sha256": "5049c0dce07215271d089fa195fd44877cd062a4513127f1df38f645dc2426ec",
+   "trackCount": 863,
+   "stationCount": 127,
+   "bbox": [
+    -69.4758,
+    -22.0846,
+    -57.6893,
+    -16.3041
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "bolivia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BR-CO",
+   "name": "Brazil – Centro-Oeste",
+   "file": "br-co.json",
+   "bytes": 81904,
+   "gzipBytes": 53585,
+   "sha256": "f3d4ec35fa92ef9a2b4598fadbf5f3f4ec6fbcc772b654e46fe7bfc17122e1e9",
+   "trackCount": 1039,
+   "stationCount": 55,
+   "bbox": [
+    -57.7874,
+    -21.6081,
+    -47.7764,
+    -12.5682
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "centro-oeste-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BR-NE",
+   "name": "Brazil – Nordeste",
+   "file": "br-ne.json",
+   "bytes": 140644,
+   "gzipBytes": 87405,
+   "sha256": "17b80ad7ca5ddb81076c1ba726495f42ccb1f9fca12dd1c6a639b208262740eb",
+   "trackCount": 2325,
+   "stationCount": 416,
+   "bbox": [
+    -48.8155,
+    -17.735,
+    -34.8323,
+    -2.5642
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "nordeste-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BR-NO",
+   "name": "Brazil – Norte",
+   "file": "br-no.json",
+   "bytes": 26860,
+   "gzipBytes": 17937,
+   "sha256": "077545075627cd332746a9ada501c9d1d33ff9ebee9d4f988bf2b557d2696482",
+   "trackCount": 348,
+   "stationCount": 14,
+   "bbox": [
+    -63.9093,
+    -13.014,
+    -47.3586,
+    0.8871
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "norte-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BR-SE",
+   "name": "Brazil – Sudeste",
+   "file": "br-se.json",
+   "bytes": 377363,
+   "gzipBytes": 228781,
+   "sha256": "7d6ccdc3950434e1fbf12dc61713bd19fb8c38cd2cde68f0e5f555365148229d",
+   "trackCount": 6834,
+   "stationCount": 906,
+   "bbox": [
+    -51.9872,
+    -24.5199,
+    -40.0583,
+    -14.7912
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "sudeste-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BR-SU",
+   "name": "Brazil – Sul",
+   "file": "br-su.json",
+   "bytes": 122337,
+   "gzipBytes": 75705,
+   "sha256": "14de1b352f47cf824817305f186b7f0ee8ff3bfd0193910cc463ac7d398fb806",
+   "trackCount": 2475,
+   "stationCount": 118,
+   "bbox": [
+    -56.6006,
+    -32.3588,
+    -48.5043,
+    -23.0481
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "sul-latest.osm.pbf"
    ]
   },
   {
@@ -488,6 +635,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "switzerland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "CL",
+   "name": "Chile",
+   "file": "cl.json",
+   "bytes": 92490,
+   "gzipBytes": 56000,
+   "sha256": "1709c16fac096c6310c2f17c1b61aaea4bc782841b36e19715b47416936f0d92",
+   "trackCount": 1621,
+   "stationCount": 508,
+   "bbox": [
+    -73.2238,
+    -54.8359,
+    -67.9406,
+    -17.574
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "chile-latest.osm.pbf"
    ]
   },
   {
