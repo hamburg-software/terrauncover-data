@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-15",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "license": "ODbL-1.0",
  "bundled": [
@@ -92,6 +92,48 @@
    ]
   },
   {
+   "id": "BG",
+   "name": "Bulgaria",
+   "file": "bg.json",
+   "bytes": 158955,
+   "gzipBytes": 92726,
+   "sha256": "caf52a2b155fd3a8099640744b10e87c21bf2a39846132cb803938c1a0c9202d",
+   "trackCount": 3332,
+   "stationCount": 804,
+   "bbox": [
+    22.4707,
+    41.3678,
+    28.2806,
+    44.121
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "bulgaria-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BY",
+   "name": "Belarus",
+   "file": "by.json",
+   "bytes": 138434,
+   "gzipBytes": 79579,
+   "sha256": "6220fe00c099c070bf0e9226c6d4a47d8fdc5d7b4e8b67b967bd270bb7fccea7",
+   "trackCount": 3056,
+   "stationCount": 998,
+   "bbox": [
+    23.3524,
+    51.4085,
+    32.4617,
+    55.9286
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "belarus-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "CH",
    "name": "Switzerland",
    "file": "ch.json",
@@ -152,6 +194,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "denmark-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "EE",
+   "name": "Estonia",
+   "file": "ee.json",
+   "bytes": 22040,
+   "gzipBytes": 12866,
+   "sha256": "3316cb9656aa725bf8fc3ae0a9380373643c702364d2ba0649e968b73f7fe989",
+   "trackCount": 610,
+   "stationCount": 143,
+   "bbox": [
+    23.531,
+    57.7578,
+    28.2128,
+    59.5684
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "estonia-latest.osm.pbf"
    ]
   },
   {
@@ -785,6 +848,90 @@
    ]
   },
   {
+   "id": "GE",
+   "name": "Georgia",
+   "file": "ge.json",
+   "bytes": 50823,
+   "gzipBytes": 29840,
+   "sha256": "f8b2489db6c6f3d93353e8e61f8833c3cad7d00f7ef8093461ddbb551ebdb2ef",
+   "trackCount": 1241,
+   "stationCount": 162,
+   "bbox": [
+    39.9969,
+    41.1442,
+    46.1169,
+    43.3988
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "georgia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "GR",
+   "name": "Greece",
+   "file": "gr.json",
+   "bytes": 73462,
+   "gzipBytes": 43017,
+   "sha256": "986b7c76523f183ef317bf994820780a840fc8ee68a079045b501cfdda454bb9",
+   "trackCount": 1695,
+   "stationCount": 442,
+   "bbox": [
+    19.8465,
+    37.0377,
+    26.6351,
+    41.7621
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "greece-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "HR",
+   "name": "Croatia",
+   "file": "hr.json",
+   "bytes": 81415,
+   "gzipBytes": 45844,
+   "sha256": "b4c498f7b0f28fbfb40c86bf492ccab1771918dba487609c269aa0dadf210f61",
+   "trackCount": 1872,
+   "stationCount": 532,
+   "bbox": [
+    13.5701,
+    43.0186,
+    19.2217,
+    46.5395
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "croatia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "HU",
+   "name": "Hungary",
+   "file": "hu.json",
+   "bytes": 211203,
+   "gzipBytes": 117520,
+   "sha256": "77da84c2cdbad48eb5316d8d42f94c26e5ff0ffd7a66056000111a3cd83a34c8",
+   "trackCount": 4694,
+   "stationCount": 1942,
+   "bbox": [
+    16.195,
+    45.7892,
+    22.8313,
+    48.5799
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "hungary-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "IE",
    "name": "Ireland and Northern Ireland",
    "file": "ie.json",
@@ -803,6 +950,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "ireland-and-northern-ireland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IM",
+   "name": "Isle of Man",
+   "file": "im.json",
+   "bytes": 6527,
+   "gzipBytes": 3986,
+   "sha256": "3850e82fd9912288aa0ba25f9f3d58b72a0fefb3d377f3a49ceda6f34d0b07a7",
+   "trackCount": 92,
+   "stationCount": 81,
+   "bbox": [
+    -4.7583,
+    54.0778,
+    -4.3351,
+    54.3206
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "isle-of-man-latest.osm.pbf"
    ]
   },
   {
