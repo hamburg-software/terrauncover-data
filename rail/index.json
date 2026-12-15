@@ -2675,6 +2675,69 @@
    ]
   },
   {
+   "id": "MR",
+   "name": "Mauritania",
+   "file": "mr.json",
+   "bytes": 5386,
+   "gzipBytes": 3601,
+   "sha256": "d2a98de32ca45f1c4d5534877db4afb533a5c8b53a40109dd0f81dad7633d954",
+   "trackCount": 87,
+   "stationCount": 12,
+   "bbox": [
+    -17.0631,
+    20.5254,
+    -12.0293,
+    22.9602
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "mauritania-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MU",
+   "name": "Mauritius",
+   "file": "mu.json",
+   "bytes": 2428,
+   "gzipBytes": 1610,
+   "sha256": "cf67cd61ef9a70a2214dc49cc4c1b1989f4d1f525c1a5375dc5af90300cbb248",
+   "trackCount": 25,
+   "stationCount": 22,
+   "bbox": [
+    57.4538,
+    -20.3166,
+    57.5259,
+    -20.1608
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "mauritius-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MW",
+   "name": "Malawi",
+   "file": "mw.json",
+   "bytes": 23088,
+   "gzipBytes": 14456,
+   "sha256": "5acdc841f850303fa946eb494d5c61ffcc1a1d6719614879400dd44d10076956",
+   "trackCount": 438,
+   "stationCount": 41,
+   "bbox": [
+    32.6372,
+    -17.1763,
+    35.9139,
+    -11.401
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "malawi-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "MX",
    "name": "Mexico",
    "file": "mx.json",
@@ -2714,6 +2777,90 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "malaysia-singapore-brunei-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MZ",
+   "name": "Mozambique",
+   "file": "mz.json",
+   "bytes": 43155,
+   "gzipBytes": 26362,
+   "sha256": "572f6dd3d5a8d9f8a41273b34493daaa91925935c177f860a21484d4e783ea22",
+   "trackCount": 950,
+   "stationCount": 130,
+   "bbox": [
+    31.6099,
+    -26.4404,
+    40.6732,
+    -13.3038
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "mozambique-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "NA",
+   "name": "Namibia",
+   "file": "na.json",
+   "bytes": 30959,
+   "gzipBytes": 20010,
+   "sha256": "4b65e0261e3e271e0a3266253afd1eed08847733c9876035532290ab37a73318",
+   "trackCount": 419,
+   "stationCount": 110,
+   "bbox": [
+    14.499,
+    -28.1475,
+    25.2699,
+    -17.3921
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "namibia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "NE",
+   "name": "Niger",
+   "file": "ne.json",
+   "bytes": 2190,
+   "gzipBytes": 1519,
+   "sha256": "8a452d4e556ce857c25a896e0665befac5d61ccac08754363d3ddc363b07abaf",
+   "trackCount": 41,
+   "stationCount": 2,
+   "bbox": [
+    2.1352,
+    12.9767,
+    3.2011,
+    13.5014
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "niger-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "NG",
+   "name": "Nigeria",
+   "file": "ng.json",
+   "bytes": 72774,
+   "gzipBytes": 44823,
+   "sha256": "6b75f6a4601152827cd60ad9cfb8fc93a4be3e4b8b3249e07a0b4cb58c984a2e",
+   "trackCount": 1403,
+   "stationCount": 169,
+   "bbox": [
+    3.2088,
+    4.7651,
+    14.0739,
+    12.8607
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "nigeria-latest.osm.pbf"
    ]
   },
   {
@@ -3470,6 +3617,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "volga-fed-district-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SD",
+   "name": "Sudan",
+   "file": "sd.json",
+   "bytes": 28197,
+   "gzipBytes": 17477,
+   "sha256": "7d6bd51ba05272b14b74cb01d4b7de5477bf9f3e7ac34329197a9b5a3f6d9875",
+   "trackCount": 620,
+   "stationCount": 96,
+   "bbox": [
+    24.8988,
+    9.8862,
+    37.2378,
+    21.8047
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "sudan-latest.osm.pbf"
    ]
   },
   {
