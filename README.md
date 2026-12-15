@@ -14,8 +14,9 @@ tunnels/index.json          catalog of downloadable tunnel regions
 tunnels/<cc>.json           one file per ISO-3166-1 alpha-2 country (lowercase)
 rail/index.json             catalog of downloadable worldwide rail regions
 rail/<id>.json              rail tracks + stations per country or ISO-3166-2 subregion (≤ 8 MiB)
-festivals/index.json        festival catalog
-festivals/festival_<id>.json one layout per festival
+festivals/index.json        festival catalog (published festivals only)
+festivals/festival_<id>.json one layout per published festival
+festivals/_drafts/          unreleased drafts (validated as layouts, never indexed or read by app)
 tools/validate.mjs          schema/size/checksum validator (run in CI)
 ```
 
@@ -61,6 +62,49 @@ tag or branch swap needs exactly one changed URL.
 `festivals/index.json` carries `file`, `bytes`, `sha256` and a compatibility `url` per festival.
 The `url` is kept because shipped clients (≤ 4.7.x) download that absolute address directly; it
 always points at `@main`, so the payload channel stays open even if the catalog host changes.
+
+### `festivals/` — Internationales Katalog-Schema (v2, additiv & rückwärtskompatibel)
+
+Neue optionale Felder (sowohl in `festivals/festival_<id>.json` als auch gespiegelt in `festivals/index.json`, damit Apps 4.9.x–4.11.2 denselben Katalog weiterlesen können):
+
+| Feld | Typ / Regel | Bedeutung |
+|---|---|---|
+| `country` | ISO 3166-1 alpha-2, Großbuchstaben (z. B. `DE`, `US`, `JP`, `AU`) | Land für Länder-Gruppierung & Suche |
+| `quality` | `'gold' \| 'silver' \| 'bronze'` (Default in der App: `'bronze'`) | Qualitätsstufe des Layouts (siehe unten) |
+| `attribution` | String ≤ 300 Zeichen, ohne Steuerzeichen | Quellen-/Lizenzhinweis (wird im Detail in der App angezeigt, z. B. `Layout abgeleitet aus Luftbildern: © GeoBasis-DE/LVermGeo SH/CC BY 4.0`) |
+| `sources` | Liste von max. 6 Einträgen `{ name, license, url }` (`https://`, ohne Zugangsdaten) | Strukturierte Datenquellen für Nachvollziehbarkeit & Lizenzpflichten |
+| `timezone` | IANA-Zeitzone (z. B. `Europe/Berlin`, `America/Los_Angeles`, `Asia/Tokyo`) | Lokale Zeitzone für Ruhezeiten, Night-Owl-Bonus & Tagesgrenzen |
+| `edition` | `{ start: "YYYY-MM-DD", end: "YYYY-MM-DD" }` (`start <= end`) | Optionaler Termin der aktuellen Ausgabe (reine Anzeige) |
+
+#### Qualitätsstufen (`quality`) & `attribution`
+
+- **`gold`** – Von Ortskundigen vor Ort geprüft (exakte Bühnen-, Markt- und Camping-Grenzen, z. B. Hörnerfest).
+- **`silver`** – Aus offenen Luftbildern / OpenStreetMap abgeleitet und manuell geprüft.
+- **`bronze`** – Grobe Schätzung auf Basis bekannter Gelände-Koordinaten (Zonen können in der App live verschoben werden).
+
+Bitte bei abgeleiteten Luftbild- oder OSM-Layouts immer eine kurze `attribution` (≤ 300 Zeichen) und bei Bedarf `sources` mit Lizenz angeben, damit Lizenzen (CC BY, ODbL, dl-de/by-2-0 usw.) sauber in der App ausgewiesen werden.
+
+#### Entwürfe in `festivals/_drafts/`
+
+Ungeprüfte Entwürfe oder Community-Vorschläge ohne Freigabe gehören ausschließlich nach `festivals/_drafts/`.
+- `tools/validate.mjs` prüft jede `.json`-Datei unter `festivals/_drafts/` gegen dasselbe Layout-Schema, zählt sie aber **nicht** gegen das Katalog-Größenlimit.
+- `tools/normalize.mjs` ignoriert `festivals/_drafts/` vollständig; die App liest `_drafts/` niemals.
+- Ein Entwurf, dessen `id` gleichzeitig in `festivals/index.json` auftaucht, führt in `tools/validate.mjs` zu einem Fehler.
+
+#### Neues Festival nachreichen (ohne App-Update)
+
+Neue Festivals weltweit werden **ausschließlich** über dieses Daten-Repo veröffentlicht — es ist kein App-Release erforderlich:
+
+1. **Layout-Datei anlegen:** Erstelle `festivals/festival_<id>.json` (kleingeschriebene ID `^[a-z0-9_-]{1,64}$`, inkl. `zones`, `center`, `bbox`, `defaultQuietHours`, `updatedAt` sowie optional `country`, `quality`, `attribution`, `sources`, `timezone`, `edition`). Noch nicht freigegebene Entwürfe zunächst unter `festivals/_drafts/festival_<id>.json` ablegen.
+2. **Katalog normalisieren:** `node tools/normalize.mjs festivals festivals/index.json` ausführen — das Skript erkennt neue `festival_*.json` (ignoriert `_drafts/`), übernimmt die optionalen v2-Felder und berechnet `zoneCount`, `stageCount`, `bytes`, `sha256` und `url` automatisch.
+3. **Validieren:** `node tools/validate.mjs` ausführen und sicherstellen, dass `✓ catalogs valid` ohne Fehler gemeldet wird.
+4. **PR / Push:** Änderungen per Pull Request prüfen und auf `main` mergen/pushen (die öffentliche CI führt `tools/validate.mjs` erneut aus).
+5. **CDN-Purge (optional für sofortige Sichtbarkeit):** Damit jsDelivr nicht bis zum TTL (~12 h) wartet, den Cache gezielt leeren:
+   ```bash
+   curl -s https://purge.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/index.json
+   curl -s https://purge.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_<id>.json
+   ```
+   Installierte Apps erhalten neue und aktualisierte Layouts automatisch beim nächsten Katalog-Abruf bzw. im WLAN im Hintergrund.
 
 ### `rail/`
 

@@ -1,8 +1,8 @@
 // Validates the catalogs and every payload they reference. Zero dependencies.
 // Usage: node tools/validate.mjs [--root <dir>]    (exit code 1 on any problem)
-import { readFileSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, existsSync, statSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { dirname, resolve } from 'node:path';
+import { dirname, resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 
@@ -20,7 +20,213 @@ const abs = (p) => resolve(root, p);
 const MAX_PAYLOAD_BYTES = 35 * 1024 * 1024; // matches the client-side download guard
 const MAX_RAIL_PAYLOAD_BYTES = 8 * 1024 * 1024; // hard 8 MiB raw cap for rail regions
 const MAX_CATALOG_BYTES = 2 * 1024 * 1024;
+const MAX_FESTIVAL_PAYLOAD_BYTES = 2 * 1024 * 1024;
 const FESTIVAL_URL_PREFIX = 'https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/';
+const VALID_FESTIVAL_QUALITIES = new Set(['gold', 'silver', 'bronze']);
+const VALID_FESTIVAL_ZONE_KINDS = new Set([
+  'stage',
+  'infield',
+  'campground',
+  'market',
+  'food',
+  'sanitary',
+  'entrance',
+]);
+const ISO_DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
+const IANA_TZ_RE = /^[A-Za-z_][A-Za-z0-9_+-]{0,30}(?:\/[A-Za-z0-9_+-]{1,40}){0,3}$/;
+const HEX_COLOR_RE = /^#[0-9a-fA-F]{6}$/;
+const CONTROL_CHARS_RE = /[\u0000-\u001f\u007f]/;
+
+function isValidIsoCalendarDate(raw) {
+  if (typeof raw !== 'string') return false;
+  const m = ISO_DATE_RE.exec(raw);
+  if (!m) return false;
+  const year = Number(m[1]);
+  const month = Number(m[2]);
+  const day = Number(m[3]);
+  if (month < 1 || month > 12 || day < 1 || day > 31) return false;
+  const d = new Date(Date.UTC(year, month - 1, day));
+  return d.getUTCFullYear() === year && d.getUTCMonth() === month - 1 && d.getUTCDate() === day;
+}
+
+function isValidIanaTimezone(tz) {
+  if (typeof tz !== 'string' || !IANA_TZ_RE.test(tz)) return false;
+  try {
+    new Intl.DateTimeFormat('en-US', { timeZone: tz });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function isSafeHttpsUrl(raw) {
+  if (typeof raw !== 'string' || raw.length === 0 || raw.length > 500) return false;
+  try {
+    const u = new URL(raw);
+    return u.protocol === 'https:' && Boolean(u.hostname) && !u.username && !u.password;
+  } catch {
+    return false;
+  }
+}
+
+function validateFestivalV2Fields(obj, ctx) {
+  if (obj.country !== undefined) {
+    if (typeof obj.country !== 'string' || !/^[A-Z]{2}$/.test(obj.country)) {
+      fail(`${ctx}: invalid country "${obj.country}" (expected ISO 3166-1 alpha-2 uppercase)`);
+    }
+  }
+  if (obj.quality !== undefined) {
+    if (typeof obj.quality !== 'string' || !VALID_FESTIVAL_QUALITIES.has(obj.quality)) {
+      fail(`${ctx}: invalid quality "${obj.quality}" (expected gold|silver|bronze)`);
+    }
+  }
+  if (obj.attribution !== undefined) {
+    if (
+      typeof obj.attribution !== 'string' ||
+      obj.attribution.trim().length === 0 ||
+      obj.attribution.length > 300 ||
+      CONTROL_CHARS_RE.test(obj.attribution)
+    ) {
+      fail(`${ctx}: invalid attribution (non-empty string <= 300 chars without control chars)`);
+    }
+  }
+  if (obj.sources !== undefined) {
+    if (!Array.isArray(obj.sources) || obj.sources.length > 6) {
+      fail(`${ctx}: sources must be an array with at most 6 entries`);
+    } else {
+      for (let i = 0; i < obj.sources.length; i++) {
+        const s = obj.sources[i];
+        if (!s || typeof s !== 'object' || Array.isArray(s)) {
+          fail(`${ctx}: sources[${i}] must be an object`);
+          continue;
+        }
+        if (typeof s.name !== 'string' || s.name.trim().length === 0 || s.name.length > 120) {
+          fail(`${ctx}: sources[${i}].name invalid`);
+        }
+        if (typeof s.license !== 'string' || s.license.trim().length === 0 || s.license.length > 80) {
+          fail(`${ctx}: sources[${i}].license invalid`);
+        }
+        if (!isSafeHttpsUrl(s.url)) {
+          fail(`${ctx}: sources[${i}].url must be a valid https:// URL without credentials`);
+        }
+      }
+    }
+  }
+  if (obj.timezone !== undefined) {
+    if (!isValidIanaTimezone(obj.timezone)) {
+      fail(`${ctx}: invalid IANA timezone "${obj.timezone}"`);
+    }
+  }
+  if (obj.edition !== undefined) {
+    if (!obj.edition || typeof obj.edition !== 'object' || Array.isArray(obj.edition)) {
+      fail(`${ctx}: edition must be an object { start, end }`);
+    } else if (
+      !isValidIsoCalendarDate(obj.edition.start) ||
+      !isValidIsoCalendarDate(obj.edition.end) ||
+      obj.edition.start > obj.edition.end
+    ) {
+      fail(`${ctx}: edition must have valid ISO dates start <= end`);
+    }
+  }
+}
+
+function validateFestivalLayoutStructure(data, ctx) {
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    fail(`${ctx}: layout payload must be an object`);
+    return;
+  }
+  if (typeof data.id !== 'string' || !/^[a-z0-9_-]{1,64}$/i.test(data.id)) {
+    fail(`${ctx}: invalid layout id "${data.id}"`);
+  }
+  if (typeof data.name !== 'string' || data.name.trim().length === 0 || data.name.length > 160) {
+    fail(`${ctx}: invalid layout name`);
+  }
+  if (
+    !Array.isArray(data.center) ||
+    data.center.length !== 2 ||
+    typeof data.center[0] !== 'number' ||
+    typeof data.center[1] !== 'number' ||
+    !Number.isFinite(data.center[0]) ||
+    !Number.isFinite(data.center[1]) ||
+    Math.abs(data.center[0]) > 90 ||
+    Math.abs(data.center[1]) > 180
+  ) {
+    fail(`${ctx}: invalid center`);
+  }
+  if (
+    !Array.isArray(data.bbox) ||
+    data.bbox.length !== 4 ||
+    data.bbox.some((n) => typeof n !== 'number' || !Number.isFinite(n)) ||
+    Math.abs(data.bbox[0]) > 90 ||
+    Math.abs(data.bbox[1]) > 90 ||
+    Math.abs(data.bbox[2]) > 180 ||
+    Math.abs(data.bbox[3]) > 180 ||
+    data.bbox[0] > data.bbox[1]
+  ) {
+    fail(`${ctx}: invalid bbox`);
+  }
+  if (
+    !data.defaultQuietHours ||
+    typeof data.defaultQuietHours !== 'object' ||
+    !Number.isInteger(data.defaultQuietHours.startHour) ||
+    !Number.isInteger(data.defaultQuietHours.endHour) ||
+    data.defaultQuietHours.startHour < 0 ||
+    data.defaultQuietHours.startHour > 23 ||
+    data.defaultQuietHours.endHour < 0 ||
+    data.defaultQuietHours.endHour > 23
+  ) {
+    fail(`${ctx}: invalid defaultQuietHours`);
+  }
+  if (!Array.isArray(data.zones) || data.zones.length === 0 || data.zones.length > 64) {
+    fail(`${ctx}: zones must be a non-empty array (<= 64)`);
+  } else {
+    for (let i = 0; i < data.zones.length; i++) {
+      const z = data.zones[i];
+      if (
+        !z ||
+        typeof z !== 'object' ||
+        typeof z.id !== 'string' ||
+        !z.id.trim() ||
+        typeof z.name !== 'string' ||
+        !z.name.trim() ||
+        !VALID_FESTIVAL_ZONE_KINDS.has(z.kind) ||
+        (z.color !== undefined && (typeof z.color !== 'string' || !HEX_COLOR_RE.test(z.color))) ||
+        !Array.isArray(z.polygon) ||
+        z.polygon.length < 3 ||
+        z.polygon.length > 256 ||
+        z.polygon.some(
+          (pt) =>
+            !Array.isArray(pt) ||
+            pt.length !== 2 ||
+            typeof pt[0] !== 'number' ||
+            typeof pt[1] !== 'number' ||
+            !Number.isFinite(pt[0]) ||
+            !Number.isFinite(pt[1]) ||
+            Math.abs(pt[0]) > 90 ||
+            Math.abs(pt[1]) > 180
+        )
+      ) {
+        fail(`${ctx}: invalid zone at index ${i}`);
+        break;
+      }
+    }
+  }
+  validateFestivalV2Fields(data, ctx);
+}
+
+function collectJsonFiles(dirAbs, relPrefix) {
+  const out = [];
+  for (const entry of readdirSync(dirAbs, { withFileTypes: true })) {
+    const childAbs = join(dirAbs, entry.name);
+    const childRel = `${relPrefix}/${entry.name}`;
+    if (entry.isDirectory()) {
+      out.push(...collectJsonFiles(childAbs, childRel));
+    } else if (entry.isFile() && entry.name.endsWith('.json')) {
+      out.push({ abs: childAbs, rel: childRel, name: entry.name });
+    }
+  }
+  return out;
+}
 
 function isValidBbox(bbox) {
   if (!Array.isArray(bbox) || bbox.length !== 4) return false;
@@ -238,26 +444,77 @@ if (tun) {
 // ---- festivals ----
 const festRel = 'festivals/index.json';
 const fest = loadCatalog(festRel, MAX_CATALOG_BYTES);
+const indexedFestivalIds = new Set();
 if (fest) {
   if (fest.version !== 1) fail(`${festRel}: version must be 1`);
   if (!Array.isArray(fest.festivals) || fest.festivals.length === 0) fail(`${festRel}: festivals[] empty`);
-  const ids = new Set();
   for (const f of fest.festivals ?? []) {
     if (!/^[a-z0-9_-]{1,64}$/i.test(f.id ?? '')) {
       fail(`${festRel}: unsafe festival id "${f.id}"`);
       continue;
     }
-    if (ids.has(f.id)) fail(`${festRel}: duplicate festival ${f.id}`);
-    ids.add(f.id);
+    if (indexedFestivalIds.has(f.id)) fail(`${festRel}: duplicate festival ${f.id}`);
+    indexedFestivalIds.add(f.id);
     const expected = `festival_${f.id}.json`;
+    if (typeof f.file === 'string' && f.file.includes('_drafts')) {
+      fail(`${festRel}: ${f.id} references _drafts in file`);
+    }
     if (f.file !== expected) fail(`${festRel}: ${f.id} file must be ${expected}`);
     // Clients (up to the 4.7.x line) consume an absolute url; it must point at this repo's
     // @main branch so a tag bump or host move never strands installed apps.
+    if (typeof f.url === 'string' && f.url.includes('_drafts')) {
+      fail(`${festRel}: ${f.id} references _drafts in url`);
+    }
     if (typeof f.url !== 'string' || !f.url.startsWith(FESTIVAL_URL_PREFIX))
       fail(`${festRel}: ${f.id} url must start with ${FESTIVAL_URL_PREFIX}`);
     else if (!f.url.endsWith(`/festivals/${expected}`))
       fail(`${festRel}: ${f.id} url does not match its file name`);
-    checkPayload(`festivals/${f.file}`, f, 'festival');
+
+    validateFestivalV2Fields(f, `${festRel}[${f.id}]`);
+    const payload = checkPayload(`festivals/${f.file}`, f, 'festival');
+    if (payload) {
+      validateFestivalLayoutStructure(payload, `festivals/${f.file}`);
+      if (payload.id !== f.id) fail(`festivals/${f.file}: payload id "${payload.id}" != catalog id "${f.id}"`);
+      if (f.country !== undefined && payload.country !== undefined && f.country !== payload.country) {
+        fail(`festivals/${f.file}: country "${payload.country}" != catalog country "${f.country}"`);
+      }
+      if (f.quality !== undefined && payload.quality !== undefined && f.quality !== payload.quality) {
+        fail(`festivals/${f.file}: quality "${payload.quality}" != catalog quality "${f.quality}"`);
+      }
+      if (f.timezone !== undefined && payload.timezone !== undefined && f.timezone !== payload.timezone) {
+        fail(`festivals/${f.file}: timezone "${payload.timezone}" != catalog timezone "${f.timezone}"`);
+      }
+    }
+  }
+}
+
+// ---- festival drafts (validated as layouts, never indexed, excluded from catalog size) ----
+const draftsDirAbs = abs('festivals/_drafts');
+let draftCount = 0;
+if (existsSync(draftsDirAbs) && statSync(draftsDirAbs).isDirectory()) {
+  const draftFiles = collectJsonFiles(draftsDirAbs, 'festivals/_drafts');
+  for (const df of draftFiles) {
+    draftCount++;
+    const buf = readFileSync(df.abs);
+    if (buf.length > MAX_FESTIVAL_PAYLOAD_BYTES) {
+      fail(`${df.rel}: ${buf.length} bytes exceeds festival payload guard ${MAX_FESTIVAL_PAYLOAD_BYTES}`);
+      continue;
+    }
+    let data;
+    try {
+      data = JSON.parse(buf.toString('utf8'));
+    } catch (e) {
+      fail(`${df.rel}: invalid JSON (${e.message})`);
+      continue;
+    }
+    validateFestivalLayoutStructure(data, df.rel);
+    if (typeof data?.id === 'string' && indexedFestivalIds.has(data.id)) {
+      fail(`${df.rel}: draft festival "${data.id}" must not appear in festivals/index.json`);
+    }
+    const fnameMatch = /^festival_([a-z0-9_-]{1,64})\.json$/i.exec(df.name);
+    if (fnameMatch && indexedFestivalIds.has(fnameMatch[1])) {
+      fail(`${df.rel}: draft filename matches indexed festival "${fnameMatch[1]}"`);
+    }
   }
 }
 
@@ -308,4 +565,5 @@ if (errors.length) {
   process.exit(1);
 }
 const railSuffix = rail ? `, ${rail.regions?.length ?? 0} rail regions` : '';
-console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${railSuffix}`);
+const draftSuffix = draftCount > 0 ? `, ${draftCount} festival draft(s)` : '';
+console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${draftSuffix}${railSuffix}`);

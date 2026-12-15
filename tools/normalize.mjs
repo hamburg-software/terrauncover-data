@@ -2,20 +2,163 @@
 //
 //   node tools/normalize.mjs tunnels   <catalog.json>          (payloads sit next to the catalog)
 //   node tools/normalize.mjs rail      <catalog.json>          (payloads sit next to the catalog)
-//   node tools/normalize.mjs festivals <in-index.json> <out.json>
+//   node tools/normalize.mjs festivals <in-index.json> [out.json] [--scan]
 //
-// Rewrites bytes + sha256 from the real files (and, for festivals, the canonical file name and
-// public url), so a build pipeline never has to compute checksums itself.
-import { readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
+// Rewrites bytes + sha256 from the real files (and, for festivals, the canonical file name,
+// public url, and optional v2 metadata: country, quality, attribution, sources, timezone, edition),
+// so a build pipeline or manual festival PR never has to compute checksums itself.
+// Files under festivals/_drafts/ are always ignored and never added to index.json.
+import { readFileSync, writeFileSync, existsSync, statSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, resolve, basename } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
-const [mode, ...paths] = process.argv.slice(2);
+const rawArgs = process.argv.slice(2);
+const scanFlag = rawArgs.includes('--scan');
+const positional = rawArgs.filter((a) => a !== '--scan');
+const [mode, ...paths] = positional;
 
 // Stable key order + canonical comparison, so a rebuild of unchanged data is byte-identical.
-const FIELD_ORDER = ['id', 'name', 'shortName', 'city', 'region', 'center', 'typicalMonth',
-  'zoneCount', 'stageCount', 'updatedAt', 'file', 'bytes', 'sha256', 'url'];
+const FIELD_ORDER = [
+  'id',
+  'name',
+  'shortName',
+  'city',
+  'region',
+  'country',
+  'center',
+  'typicalMonth',
+  'edition',
+  'timezone',
+  'quality',
+  'attribution',
+  'sources',
+  'zoneCount',
+  'stageCount',
+  'updatedAt',
+  'file',
+  'bytes',
+  'sha256',
+  'url',
+];
+const VALID_FESTIVAL_QUALITIES = new Set(['gold', 'silver', 'bronze']);
+const ISO_DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
+const IANA_TZ_RE = /^[A-Za-z_][A-Za-z0-9_+-]{0,30}(?:\/[A-Za-z0-9_+-]{1,40}){0,3}$/;
+const CONTROL_CHARS_RE = /[\u0000-\u001f\u007f]/;
+
+function isValidIsoCalendarDate(raw) {
+  if (typeof raw !== 'string') return false;
+  const m = ISO_DATE_RE.exec(raw);
+  if (!m) return false;
+  const y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+  if (mo < 1 || mo > 12 || d < 1 || d > 31) return false;
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;
+}
+
+function validateAndPickFestivalV2Fields(payload, fallbackEntry, ctx) {
+  const out = {};
+  const pick = (key) => (payload[key] !== undefined ? payload[key] : fallbackEntry?.[key]);
+
+  const country = pick('country');
+  if (country !== undefined) {
+    if (typeof country !== 'string' || !/^[A-Z]{2}$/.test(country)) {
+      console.error(`${ctx}: invalid country "${country}" (expected ISO 3166-1 alpha-2 uppercase)`);
+      process.exit(1);
+    }
+    out.country = country;
+  }
+
+  const quality = pick('quality');
+  if (quality !== undefined) {
+    if (typeof quality !== 'string' || !VALID_FESTIVAL_QUALITIES.has(quality)) {
+      console.error(`${ctx}: invalid quality "${quality}" (expected gold|silver|bronze)`);
+      process.exit(1);
+    }
+    out.quality = quality;
+  }
+
+  const attribution = pick('attribution');
+  if (attribution !== undefined) {
+    if (
+      typeof attribution !== 'string' ||
+      attribution.trim().length === 0 ||
+      attribution.length > 300 ||
+      CONTROL_CHARS_RE.test(attribution)
+    ) {
+      console.error(`${ctx}: invalid attribution (non-empty string <= 300 chars without control chars)`);
+      process.exit(1);
+    }
+    out.attribution = attribution;
+  }
+
+  const sources = pick('sources');
+  if (sources !== undefined) {
+    if (!Array.isArray(sources) || sources.length > 6) {
+      console.error(`${ctx}: sources must be an array with at most 6 entries`);
+      process.exit(1);
+    }
+    out.sources = sources.map((s, i) => {
+      if (!s || typeof s !== 'object' || Array.isArray(s)) {
+        console.error(`${ctx}: sources[${i}] must be an object`);
+        process.exit(1);
+      }
+      if (typeof s.name !== 'string' || !s.name.trim() || s.name.length > 120) {
+        console.error(`${ctx}: sources[${i}].name invalid`);
+        process.exit(1);
+      }
+      if (typeof s.license !== 'string' || !s.license.trim() || s.license.length > 80) {
+        console.error(`${ctx}: sources[${i}].license invalid`);
+        process.exit(1);
+      }
+      let parsedUrl;
+      try {
+        parsedUrl = new URL(String(s.url ?? ''));
+      } catch {
+        console.error(`${ctx}: sources[${i}].url invalid`);
+        process.exit(1);
+      }
+      if (parsedUrl.protocol !== 'https:' || !parsedUrl.hostname || parsedUrl.username || parsedUrl.password) {
+        console.error(`${ctx}: sources[${i}].url must be https:// without credentials`);
+        process.exit(1);
+      }
+      return { name: s.name, license: s.license, url: s.url };
+    });
+  }
+
+  const timezone = pick('timezone');
+  if (timezone !== undefined) {
+    if (typeof timezone !== 'string' || !IANA_TZ_RE.test(timezone)) {
+      console.error(`${ctx}: invalid timezone "${timezone}"`);
+      process.exit(1);
+    }
+    try {
+      new Intl.DateTimeFormat('en-US', { timeZone: timezone });
+    } catch {
+      console.error(`${ctx}: unknown IANA timezone "${timezone}"`);
+      process.exit(1);
+    }
+    out.timezone = timezone;
+  }
+
+  const edition = pick('edition');
+  if (edition !== undefined) {
+    if (
+      !edition ||
+      typeof edition !== 'object' ||
+      Array.isArray(edition) ||
+      !isValidIsoCalendarDate(edition.start) ||
+      !isValidIsoCalendarDate(edition.end) ||
+      edition.start > edition.end
+    ) {
+      console.error(`${ctx}: invalid edition { start, end }`);
+      process.exit(1);
+    }
+    out.edition = { start: edition.start, end: edition.end };
+  }
+
+  return out;
+}
 function orderedEntry(entry) {
   const out = {};
   for (const k of FIELD_ORDER) if (k in entry) out[k] = entry[k];
@@ -189,12 +332,51 @@ if (mode === 'tunnels' && paths[0]) {
   });
   writeFileSync(catalogPath, JSON.stringify(outCat, null, 1) + '\n');
   console.log(`rail: ${regions.length} regions, ${updated} entries refreshed`);
-} else if (mode === 'festivals' && paths[0] && paths[1]) {
-  const src = JSON.parse(readFileSync(resolve(paths[0]), 'utf8'));
-  const srcDir = dirname(resolve(paths[0]));
-  const outPath = resolve(paths[1]);
+} else if (mode === 'festivals' && paths[0]) {
+  const firstPath = resolve(paths[0]);
+  const isDirInput = existsSync(firstPath) && statSync(firstPath).isDirectory();
+  const inIndexPath = isDirInput ? resolve(firstPath, 'index.json') : firstPath;
+  const srcDir = isDirInput ? firstPath : dirname(firstPath);
+  const outPath = paths[1] ? resolve(paths[1]) : inIndexPath;
   const outDir = dirname(outPath);
-  const festivals = (src.festivals ?? []).map((f) => {
+  const shouldScanDir = scanFlag || isDirInput || !paths[1];
+
+  const src = existsSync(inIndexPath)
+    ? JSON.parse(readFileSync(inIndexPath, 'utf8'))
+    : { version: 1, generatedAt: new Date().toISOString().slice(0, 10), festivals: [] };
+
+  const existingEntries = Array.isArray(src.festivals) ? src.festivals : [];
+  const entriesToProcess = [];
+  const seenIds = new Set();
+
+  for (const f of existingEntries) {
+    if (!f || typeof f !== 'object') continue;
+    const id = String(f.id ?? '');
+    if (!id || seenIds.has(id)) continue;
+    if (String(f.file ?? '').includes('_drafts') || String(f.url ?? '').includes('_drafts')) {
+      console.error(`festivals: entry "${id}" references _drafts (drafts must not be in index.json)`);
+      process.exit(1);
+    }
+    seenIds.add(id);
+    entriesToProcess.push(f);
+  }
+
+  // When scanning a directory directly (e.g. `node tools/normalize.mjs festivals festivals/index.json`),
+  // pick up newly added `festival_<id>.json` files in srcDir (strictly excluding `_drafts/`).
+  if (shouldScanDir && existsSync(srcDir)) {
+    const discovered = readdirSync(srcDir, { withFileTypes: true })
+      .filter((d) => d.isFile() && /^festival_[a-z0-9_-]{1,64}\.json$/i.test(d.name))
+      .map((d) => d.name)
+      .sort();
+    for (const fileName of discovered) {
+      const id = fileName.slice('festival_'.length, -'.json'.length);
+      if (seenIds.has(id)) continue;
+      seenIds.add(id);
+      entriesToProcess.push({ id });
+    }
+  }
+
+  const festivals = entriesToProcess.map((f) => {
     const id = String(f.id);
     const file = `festival_${id}.json`;
     const abs = resolve(srcDir, id.startsWith('festival_') ? `${id}.json` : file);
@@ -216,11 +398,28 @@ if (mode === 'tunnels' && paths[0]) {
         // unreadable old payload: fall through and publish the new one
       }
     }
-    const outBuf = Buffer.from(JSON.stringify(payload));
+    const v2 = validateAndPickFestivalV2Fields(payload, f, `festival_${id}.json`);
+    const outBuf = copyTarget !== abs ? Buffer.from(JSON.stringify(payload)) : buf;
     if (copyTarget !== abs) writeFileSync(copyTarget, outBuf);
+    const zones = Array.isArray(payload.zones) ? payload.zones : [];
+    const zoneCount = zones.length > 0 ? zones.length : (f.zoneCount ?? 0);
+    const stageCount =
+      zones.length > 0
+        ? zones.filter((z) => z && z.kind === 'stage').length
+        : (f.stageCount ?? 0);
+
     return orderedEntry({
       ...f,
       id,
+      name: payload.name ?? f.name,
+      shortName: payload.shortName ?? f.shortName ?? payload.name ?? f.name,
+      city: payload.city ?? f.city ?? '',
+      region: payload.region ?? f.region ?? '',
+      center: payload.center ?? f.center,
+      typicalMonth: payload.typicalMonth ?? f.typicalMonth ?? '',
+      zoneCount,
+      stageCount,
+      ...v2,
       file,
       updatedAt: payload.updatedAt ?? f.updatedAt,
       bytes: outBuf.length,
@@ -229,11 +428,15 @@ if (mode === 'tunnels' && paths[0]) {
     });
   });
   // Keep the catalog timestamp stable when the entry list itself did not change.
-  let generatedAt = src.generatedAt;
+  let generatedAt = src.generatedAt || new Date().toISOString().slice(0, 10);
   if (existsSync(outPath)) {
     try {
       const prev = JSON.parse(readFileSync(outPath, 'utf8'));
-      if (canon(prev.festivals) === canon(festivals) && prev.generatedAt) generatedAt = prev.generatedAt;
+      if (canon(prev.festivals) === canon(festivals) && prev.generatedAt) {
+        generatedAt = prev.generatedAt;
+      } else if (canon(prev.festivals) !== canon(festivals)) {
+        generatedAt = new Date().toISOString().slice(0, 10);
+      }
     } catch {
       // ignore a broken previous catalog
     }
@@ -242,6 +445,6 @@ if (mode === 'tunnels' && paths[0]) {
   writeFileSync(outPath, JSON.stringify(out, null, 1));
   console.log(`festivals: ${festivals.length} entries written to ${basename(outPath)}`);
 } else {
-  console.error('usage: node tools/normalize.mjs tunnels <catalog.json> | rail <catalog.json> | festivals <in.json> <out.json>');
+  console.error('usage: node tools/normalize.mjs tunnels <catalog.json> | rail <catalog.json> | festivals <in.json|dir> [out.json] [--scan]');
   process.exit(2);
 }
