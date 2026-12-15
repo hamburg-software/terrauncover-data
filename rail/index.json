@@ -2339,6 +2339,174 @@
    ]
   },
   {
+   "id": "US-MN",
+   "name": "US – Minnesota",
+   "file": "us-mn.json",
+   "bytes": 114029,
+   "gzipBytes": 66695,
+   "sha256": "657e4eb129ff6d9fab89e007a74ac79672dd852cf8faea949b41f76b8ed1c062",
+   "trackCount": 3342,
+   "stationCount": 100,
+   "bbox": [
+    -97.2996,
+    43.4233,
+    -91.2699,
+    49.1283
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "minnesota-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-MO",
+   "name": "US – Missouri",
+   "file": "us-mo.json",
+   "bytes": 146620,
+   "gzipBytes": 87843,
+   "sha256": "845282a79de1520d77789f342e1511cc5d4bfe38246ecf73c08f993fdcb11a8a",
+   "trackCount": 3796,
+   "stationCount": 65,
+   "bbox": [
+    -95.673,
+    35.9822,
+    -89.0777,
+    40.709
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "missouri-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-MS",
+   "name": "US – Mississippi",
+   "file": "us-ms.json",
+   "bytes": 68568,
+   "gzipBytes": 41070,
+   "sha256": "e0eb84d747d316afb89c8cbaa28b9c8807056f1fe21bffe194aaa3432a8b764e",
+   "trackCount": 1873,
+   "stationCount": 18,
+   "bbox": [
+    -91.4072,
+    30.1586,
+    -88.0348,
+    35.0711
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "mississippi-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-MT",
+   "name": "US – Montana",
+   "file": "us-mt.json",
+   "bytes": 84043,
+   "gzipBytes": 52400,
+   "sha256": "e83edb3f8e900bbb9411cda6cbac6bcbcccb3905c247a6b649d73cab0558dd23",
+   "trackCount": 1891,
+   "stationCount": 29,
+   "bbox": [
+    -116.0612,
+    44.5462,
+    -103.8159,
+    49.0157
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "montana-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-NC",
+   "name": "US – North Carolina",
+   "file": "us-nc.json",
+   "bytes": 131764,
+   "gzipBytes": 77940,
+   "sha256": "93d81a12197f7461583a3a6bfcd08860c8ebbe63cd607a6686cf0b15b687f683",
+   "trackCount": 3570,
+   "stationCount": 65,
+   "bbox": [
+    -83.8433,
+    33.9641,
+    -76.0954,
+    36.6557
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "north-carolina-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-ND",
+   "name": "US – North Dakota",
+   "file": "us-nd.json",
+   "bytes": 62429,
+   "gzipBytes": 37480,
+   "sha256": "763a4fa21e128420674e695fd25fc80898b353928c2b8f2234144895c3174dd3",
+   "trackCount": 1726,
+   "stationCount": 18,
+   "bbox": [
+    -104.5511,
+    45.8674,
+    -96.3858,
+    49.1283
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "north-dakota-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-NE",
+   "name": "US – Nebraska",
+   "file": "us-ne.json",
+   "bytes": 87164,
+   "gzipBytes": 52053,
+   "sha256": "d1bc9a33e8a0fe01538018f4e425e35caa56bd0d7a293fec29d925d89a0dd45e",
+   "trackCount": 2368,
+   "stationCount": 7,
+   "bbox": [
+    -104.1241,
+    39.9221,
+    -95.3935,
+    43.0326
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "nebraska-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-NH",
+   "name": "US – New Hampshire",
+   "file": "us-nh.json",
+   "bytes": 25976,
+   "gzipBytes": 15836,
+   "sha256": "13d536d86b8c9f59abf379357ca46ab0a77c55420fdc82089f04779295ada1cb",
+   "trackCount": 673,
+   "stationCount": 26,
+   "bbox": [
+    -72.5576,
+    42.6769,
+    -70.6976,
+    44.8298
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "new-hampshire-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "XK",
    "name": "Kosovo",
    "file": "xk.json",
