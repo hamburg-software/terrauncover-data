@@ -1247,6 +1247,27 @@
    ]
   },
   {
+   "id": "IN",
+   "name": "India",
+   "file": "in.json",
+   "bytes": 2409289,
+   "gzipBytes": 1293714,
+   "sha256": "f4babdd7b9bccce29d2fdc3ef9b9e22f0c03b90a749ff682d80b7ec5a3baa2d3",
+   "trackCount": 70759,
+   "stationCount": 10827,
+   "bbox": [
+    68.8207,
+    8.0877,
+    95.7451,
+    34.2584
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "india-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "IT-CE",
    "name": "Italy – Centro",
    "file": "it-ce.json",
@@ -1433,6 +1454,132 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "hokkaido-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-KAN",
+   "name": "Japan – Kantō region",
+   "file": "jp-kan.json",
+   "bytes": 312245,
+   "gzipBytes": 167804,
+   "sha256": "72a0ee772b3a8d9ce2037b4e1faf67ad02637763c3bf26d0c6789f882cddcecc",
+   "trackCount": 7884,
+   "stationCount": 2137,
+   "bbox": [
+    138.5276,
+    34.9767,
+    140.8644,
+    37.1117
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "kanto-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-KNS",
+   "name": "Japan – Kansai region (a.k.a. Kinki region)",
+   "file": "jp-kns.json",
+   "bytes": 239800,
+   "gzipBytes": 128606,
+   "sha256": "92a42cf1d270d887e993ac1921c93d4d75ebd699e01ef0a9c722f0bd2412c3a2",
+   "trackCount": 5903,
+   "stationCount": 1784,
+   "bbox": [
+    134.256,
+    33.4735,
+    136.8472,
+    35.6686
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "kansai-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-KYU",
+   "name": "Japan – Kyūshū",
+   "file": "jp-kyu.json",
+   "bytes": 164164,
+   "gzipBytes": 89942,
+   "sha256": "81ac66c2d405d086275e8ec03633c8c5d77ef6cba9d2cff49f90b65ab677bfe5",
+   "trackCount": 4425,
+   "stationCount": 991,
+   "bbox": [
+    127.6522,
+    26.1931,
+    131.932,
+    34.0033
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "kyushu-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-SHK",
+   "name": "Japan – Shikoku",
+   "file": "jp-shk.json",
+   "bytes": 58990,
+   "gzipBytes": 31575,
+   "sha256": "ca1290f55d9d950023222ffafab03348e8876ab18395e5b737701707d9a3c39d",
+   "trackCount": 1581,
+   "stationCount": 404,
+   "bbox": [
+    132.4328,
+    32.9325,
+    134.6685,
+    34.4374
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "shikoku-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-TOH",
+   "name": "Japan – Tōhoku region",
+   "file": "jp-toh.json",
+   "bytes": 215570,
+   "gzipBytes": 117632,
+   "sha256": "94cb3d4f080d13563e638215a5ff56a78c1948f4d45f48667e9e1853430710d6",
+   "trackCount": 6494,
+   "stationCount": 1004,
+   "bbox": [
+    139.1813,
+    36.8282,
+    141.9752,
+    41.5833
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "tohoku-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "KR",
+   "name": "South Korea",
+   "file": "kr.json",
+   "bytes": 314176,
+   "gzipBytes": 170710,
+   "sha256": "64fe89096e27f1a1db290e1bc1494b9a6f044ee916d77fb0b1d615813d4f4715",
+   "trackCount": 8594,
+   "stationCount": 1849,
+   "bbox": [
+    126.3864,
+    33.3594,
+    130.8339,
+    38.6138
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "south-korea-latest.osm.pbf"
    ]
   },
   {
@@ -2357,6 +2504,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "turkey-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TW",
+   "name": "Taiwan",
+   "file": "tw.json",
+   "bytes": 97411,
+   "gzipBytes": 53823,
+   "sha256": "9bd998f7bf447603bc4f5198b630ecaa93ff259a6fa43cf0b3fdf3739bec88f5",
+   "trackCount": 2616,
+   "stationCount": 616,
+   "bbox": [
+    120.2121,
+    22.2653,
+    121.958,
+    25.203
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "taiwan-latest.osm.pbf"
    ]
   },
   {
