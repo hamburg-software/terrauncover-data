@@ -3,9 +3,7 @@
  "generatedAt": "2026-12-15",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "license": "ODbL-1.0",
- "bundled": [
-  "DE"
- ],
+ "bundled": [],
  "regions": [
   {
    "id": "AE",
@@ -803,6 +801,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "czech-republic-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "file": "de.json",
+   "bytes": 2055258,
+   "gzipBytes": 1110362,
+   "sha256": "dd1ae4a1f3c4fc525d9393e9432ececea13f1d8ee2b219c1d6ba1966abdddf43",
+   "trackCount": 56476,
+   "stationCount": 9983,
+   "bbox": [
+    6.0061,
+    47.3968,
+    15.0624,
+    54.9215
+   ],
+   "generatedAt": "2026-12-14",
+   "sourceDate": "2026-12-13",
+   "sourceFiles": [
+    "germany-latest.osm.pbf"
    ]
   },
   {

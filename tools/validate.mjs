@@ -232,9 +232,7 @@ if (tun) {
       fail(`${tunRel}: ${r.id} has invalid bbox`);
     checkPayload(`tunnels/${r.file}`, r, 'tunnel');
   }
-  // bundled-in-app countries must not be published as downloadable
-  for (const code of ['DE', 'AT', 'CH', 'FR', 'BE', 'NL', 'LU', 'DK', 'PL', 'CZ'])
-    if (ids.has(code)) fail(`${tunRel}: ${code} is bundled with the app and must not be downloadable`);
+  // Since app 4.9.2 nothing is bundled any more: every country (incl. DE, AT, CH, FR, BE, NL, LU, DK, PL, CZ) is a download.
 }
 
 // ---- festivals ----
@@ -274,8 +272,9 @@ if (existsSync(abs(railRel))) {
       fail(`${railRel}: missing ODbL OpenStreetMap attribution`);
     }
     if (rail.license !== 'ODbL-1.0') fail(`${railRel}: license must be "ODbL-1.0", got ${rail.license}`);
-    if (!Array.isArray(rail.bundled) || !rail.bundled.includes('DE')) {
-      fail(`${railRel}: bundled[] must include "DE"`);
+    // bundled[] is kept for old app versions (4.9.x); since 4.9.2 it is empty and DE is a normal download.
+    if (rail.bundled !== undefined && !Array.isArray(rail.bundled)) {
+      fail(`${railRel}: bundled must be an array when present`);
     }
     if (!Array.isArray(rail.regions) || rail.regions.length === 0) fail(`${railRel}: regions[] empty`);
     const ids = new Set();
@@ -284,9 +283,6 @@ if (existsSync(abs(railRel))) {
       if (!/^[A-Z]{2}(-[A-Z0-9]{1,3})?$/.test(r.id ?? '')) {
         fail(`${railRel}: bad region id ${r.id}`);
         continue;
-      }
-      if (r.id === 'DE' || r.id.startsWith('DE-')) {
-        fail(`${railRel}: ${r.id} is bundled with the app and must not be downloadable`);
       }
       if (ids.has(r.id)) fail(`${railRel}: duplicate region ${r.id}`);
       ids.add(r.id);

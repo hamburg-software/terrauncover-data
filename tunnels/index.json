@@ -270,6 +270,22 @@
    "sha256": "f8375ead70ab6e16b25dbedf8e68675f1a502a5292959ea45a9302c924076f37"
   },
   {
+   "id": "BE",
+   "name": "Belgien",
+   "continent": "EU",
+   "file": "be.json",
+   "bytes": 84851,
+   "tunnelCount": 1080,
+   "bbox": [
+    2.8457,
+    49.5678,
+    6.1561,
+    51.4782
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "1bc391ecb29f6496a93cda3a8abde11f65385f4c9a7fc7fe5df40c9004051421"
+  },
+  {
    "id": "BZ",
    "name": "Belize",
    "continent": "NA",
@@ -478,6 +494,38 @@
    "sha256": "78f9426834adf91dc8bbbec3c0a0b85eed1eed07a869a891f6149ad97917e299"
   },
   {
+   "id": "DK",
+   "name": "Dänemark",
+   "continent": "EU",
+   "file": "dk.json",
+   "bytes": 22686,
+   "tunnelCount": 236,
+   "bbox": [
+    8.4578,
+    54.7651,
+    12.7333,
+    57.2361
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "f3f9f3450f4a4fcdbd132c1d6742ef258fab8be5df6b3cc334112e7358b2a9e6"
+  },
+  {
+   "id": "DE",
+   "name": "Deutschland",
+   "continent": "EU",
+   "file": "de.json",
+   "bytes": 502544,
+   "tunnelCount": 5915,
+   "bbox": [
+    6.0182,
+    47.4135,
+    14.9798,
+    54.7808
+   ],
+   "generatedAt": "2026-12-14",
+   "sha256": "24c99b6c927a9915c62a5a272303858c15f2434cd4857809b9159316b190bb2d"
+  },
+  {
    "id": "DO",
    "name": "Dominikanische Republik",
    "continent": "NA",
@@ -636,6 +684,22 @@
    ],
    "generatedAt": "2026-12-05",
    "sha256": "bfd32b62dd36119ee48c57a0bb45040f94dcb2d120e99bf9d5c53870e549472b"
+  },
+  {
+   "id": "FR",
+   "name": "Frankreich",
+   "continent": "EU",
+   "file": "fr.json",
+   "bytes": 411194,
+   "tunnelCount": 5246,
+   "bbox": [
+    -149.4224,
+    -22.3099,
+    166.4819,
+    51.015
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "136a317090391a3203d2e0c2bdce701d77ecfd6b15c17e1fc4a8860870ec9955"
   },
   {
    "id": "GA",
@@ -1369,6 +1433,22 @@
    "sha256": "00175ee103ad68cb4a55ac192f7b3a82aac69cb3eb7eb1117d7a3479cc5c278a"
   },
   {
+   "id": "LU",
+   "name": "Luxemburg",
+   "continent": "EU",
+   "file": "lu.json",
+   "bytes": 7695,
+   "tunnelCount": 146,
+   "bbox": [
+    5.8385,
+    49.453,
+    6.4361,
+    50.1635
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "ca41f63198feb2b73d70b06ed7385f76d059715a4ac9adae74d92b2ce46c273e"
+  },
+  {
    "id": "MO",
    "name": "Macau",
    "continent": "AS",
@@ -1657,6 +1737,22 @@
    "sha256": "36907b28f33d297bc90600c61954f228a52a82bc87a748f050d796130d4d1ede"
   },
   {
+   "id": "NL",
+   "name": "Niederlande",
+   "continent": "EU",
+   "file": "nl.json",
+   "bytes": 96318,
+   "tunnelCount": 826,
+   "bbox": [
+    3.6329,
+    50.8324,
+    6.9033,
+    53.2579
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "7205121c548624ce6e3cad4bb79a329412900956cc8468f84967be45196d6964"
+  },
+  {
    "id": "NE",
    "name": "Niger",
    "continent": "AF",
@@ -1751,6 +1847,22 @@
    ],
    "generatedAt": "2026-12-09",
    "sha256": "6cdcf74ba8d85503469609521b2107f0281667ac19e38f52a7477b46ecbdc96d"
+  },
+  {
+   "id": "AT",
+   "name": "Österreich",
+   "continent": "EU",
+   "file": "at.json",
+   "bytes": 241358,
+   "tunnelCount": 1918,
+   "bbox": [
+    9.5794,
+    46.4372,
+    16.9904,
+    48.6051
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "0c67d89d3e351a8527001608d1db274ae9ad2b19b7c76c61342277c09e7ef6ae"
   },
   {
    "id": "TL",
@@ -1874,6 +1986,22 @@
    ],
    "generatedAt": "2026-12-09",
    "sha256": "8de1a54227f42f45505707e7104dbd3ed86972abe24576726862e081607bbd28"
+  },
+  {
+   "id": "PL",
+   "name": "Polen",
+   "continent": "EU",
+   "file": "pl.json",
+   "bytes": 94311,
+   "tunnelCount": 1044,
+   "bbox": [
+    14.2448,
+    49.2396,
+    23.602,
+    54.607
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "ac8be2d56adb261d144c10a059369187c47269a3c95fb1ee442e95d8ad488dbb"
   },
   {
    "id": "PT",
@@ -2034,6 +2162,22 @@
    ],
    "generatedAt": "2026-12-09",
    "sha256": "488578274df3862fbfb343096bdf2b0d8e5ec3bdab911fe1128fc8f232372bc3"
+  },
+  {
+   "id": "CH",
+   "name": "Schweiz",
+   "continent": "EU",
+   "file": "ch.json",
+   "bytes": 227370,
+   "tunnelCount": 2730,
+   "bbox": [
+    6.0674,
+    45.8316,
+    10.4832,
+    47.7487
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "f45a6a05baad877de043a0d547bfa82b432d94535932370136fe9313f97f0b9c"
   },
   {
    "id": "SN",
@@ -2402,6 +2546,22 @@
    ],
    "generatedAt": "2026-12-09",
    "sha256": "76ecb8a7484048812060bcadedace2f98c18eee76657146d9ffdd6246d2afc94"
+  },
+  {
+   "id": "CZ",
+   "name": "Tschechien",
+   "continent": "EU",
+   "file": "cz.json",
+   "bytes": 67322,
+   "tunnelCount": 823,
+   "bbox": [
+    12.3519,
+    48.814,
+    18.7527,
+    50.9312
+   ],
+   "generatedAt": "2026-12-04",
+   "sha256": "5d10dea069a2ae008bd3cf4f6a3eeb1c2540df0dca4164e6556b71b98fb073f9"
   },
   {
    "id": "TN",

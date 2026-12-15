@@ -184,7 +184,7 @@ if (mode === 'tunnels' && paths[0]) {
     generatedAt,
     attribution: prevCat.attribution ?? '© OpenStreetMap contributors (ODbL)',
     license: prevCat.license ?? 'ODbL-1.0',
-    bundled: Array.isArray(prevCat.bundled) ? prevCat.bundled : ['DE'],
+    bundled: Array.isArray(prevCat.bundled) ? prevCat.bundled : [],
     regions,
   });
   writeFileSync(catalogPath, JSON.stringify(outCat, null, 1) + '\n');
