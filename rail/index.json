@@ -2675,6 +2675,174 @@
    ]
   },
   {
+   "id": "US-PR",
+   "name": "US – Puerto Rico",
+   "file": "us-pr.json",
+   "bytes": 2165,
+   "gzipBytes": 1266,
+   "sha256": "c071b810f4cb8e40220782e8722f4592c2633f19c60afb67d101fb4181f44afe",
+   "trackCount": 49,
+   "stationCount": 17,
+   "bbox": [
+    -66.1541,
+    18.3902,
+    -66.0516,
+    18.438
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "puerto-rico-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-RI",
+   "name": "US – Rhode Island",
+   "file": "us-ri.json",
+   "bytes": 6912,
+   "gzipBytes": 4066,
+   "sha256": "b4808ffcd4586a7cc21e5119a545b1bb4090e6ef8ce41e2d3cfc73a29ffa26cd",
+   "trackCount": 205,
+   "stationCount": 17,
+   "bbox": [
+    -71.8334,
+    41.3775,
+    -71.2142,
+    42.016
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "rhode-island-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-SC",
+   "name": "US – South Carolina",
+   "file": "us-sc.json",
+   "bytes": 75815,
+   "gzipBytes": 43948,
+   "sha256": "204e361e5d72e961b2c08663c9f47405120e6413d67df33e3e600950917904e9",
+   "trackCount": 2247,
+   "stationCount": 16,
+   "bbox": [
+    -83.2438,
+    32.2248,
+    -78.8744,
+    35.1943
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "south-carolina-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-SD",
+   "name": "US – South Dakota",
+   "file": "us-sd.json",
+   "bytes": 32901,
+   "gzipBytes": 19830,
+   "sha256": "bd0d88cee0a68d6d567773561a7998b28993a61c1dac92b4caa57c507e236bd2",
+   "trackCount": 914,
+   "stationCount": 2,
+   "bbox": [
+    -104.0662,
+    42.5262,
+    -96.4209,
+    46.0562
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "south-dakota-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-TN",
+   "name": "US – Tennessee",
+   "file": "us-tn.json",
+   "bytes": 125984,
+   "gzipBytes": 74789,
+   "sha256": "cb6fcbbbec9436169a86745e4dd81b67374ad687f3eed398a94de30da4a8eaf4",
+   "trackCount": 3401,
+   "stationCount": 23,
+   "bbox": [
+    -90.1413,
+    34.9384,
+    -82.1656,
+    36.6939
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "tennessee-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-TX",
+   "name": "US – Texas",
+   "file": "us-tx.json",
+   "bytes": 250614,
+   "gzipBytes": 147011,
+   "sha256": "f2d693d738a14407302bc6ca3e6f9502209d8b0f9db1ca966ae6b5b0e450db6c",
+   "trackCount": 6882,
+   "stationCount": 260,
+   "bbox": [
+    -106.6249,
+    25.916,
+    -93.5817,
+    36.6042
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "texas-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-UT",
+   "name": "US – Utah",
+   "file": "us-ut.json",
+   "bytes": 50371,
+   "gzipBytes": 30141,
+   "sha256": "cd5c5b27fed2c6d30aebb7829bf77969085202ec9d20a6a4cb2cc31235cfc112",
+   "trackCount": 1205,
+   "stationCount": 92,
+   "bbox": [
+    -114.2546,
+    37.078,
+    -109.0224,
+    42.0523
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "utah-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-VA",
+   "name": "US – Virginia",
+   "file": "us-va.json",
+   "bytes": 182784,
+   "gzipBytes": 110283,
+   "sha256": "eb06efa550159dd3874e084b3c684a73567d560472e5ac374589d5554ae22a3b",
+   "trackCount": 4398,
+   "stationCount": 108,
+   "bbox": [
+    -83.6802,
+    36.5147,
+    -75.5358,
+    39.3342
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "virginia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "XK",
    "name": "Kosovo",
    "file": "xk.json",
