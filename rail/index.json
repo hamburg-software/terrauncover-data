@@ -2003,6 +2003,174 @@
    ]
   },
   {
+   "id": "US-AZ",
+   "name": "US – Arizona",
+   "file": "us-az.json",
+   "bytes": 58016,
+   "gzipBytes": 36074,
+   "sha256": "9e8e9a47feb567c939069963d7785fb17a09a9e99e32f94a87debec223561b23",
+   "trackCount": 1205,
+   "stationCount": 102,
+   "bbox": [
+    -114.7718,
+    31.2546,
+    -109.0318,
+    36.0567
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "arizona-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-CO",
+   "name": "US – Colorado",
+   "file": "us-co.json",
+   "bytes": 89536,
+   "gzipBytes": 54329,
+   "sha256": "ead6ce84dc5cf17c1dbec9fb6e7b0317a780aadc4fab168b2f7084de7dfed787",
+   "trackCount": 2124,
+   "stationCount": 114,
+   "bbox": [
+    -109.0901,
+    36.9117,
+    -101.4894,
+    41.1519
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "colorado-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-CT",
+   "name": "US – Connecticut",
+   "file": "us-ct.json",
+   "bytes": 43633,
+   "gzipBytes": 24800,
+   "sha256": "70f525936dee585362503f5f945a6e183d0dc1f9b9cd928b95b9552c0ae8166d",
+   "trackCount": 1264,
+   "stationCount": 89,
+   "bbox": [
+    -73.6601,
+    41.0047,
+    -71.8209,
+    42.0792
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "connecticut-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-DC",
+   "name": "US – District of Columbia",
+   "file": "us-dc.json",
+   "bytes": 8714,
+   "gzipBytes": 4956,
+   "sha256": "3f6cf4feda7de82b42ef217c19fffcad350b46a2f80f068591866a87098f2d8b",
+   "trackCount": 214,
+   "stationCount": 62,
+   "bbox": [
+    -77.0892,
+    38.8383,
+    -76.9122,
+    38.9893
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "district-of-columbia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-DE",
+   "name": "US – Delaware",
+   "file": "us-de.json",
+   "bytes": 10414,
+   "gzipBytes": 6005,
+   "sha256": "820f238e51798d93cc30a14308b5c58316a87709d1d5acd8766364c223727ea8",
+   "trackCount": 336,
+   "stationCount": 13,
+   "bbox": [
+    -75.8239,
+    38.3676,
+    -75.2248,
+    39.8569
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "delaware-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-FL",
+   "name": "US – Florida",
+   "file": "us-fl.json",
+   "bytes": 84992,
+   "gzipBytes": 47677,
+   "sha256": "8ee27111c59152d0e093f35e163ec43c0662e78d4e80e63d6220603a4431ca9c",
+   "trackCount": 2637,
+   "stationCount": 167,
+   "bbox": [
+    -87.5064,
+    25.618,
+    -80.0522,
+    31.0486
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "florida-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-GA",
+   "name": "US – Georgia",
+   "file": "us-ga.json",
+   "bytes": 159762,
+   "gzipBytes": 95623,
+   "sha256": "124b6247f7773597a1154c4cc721daeca3c9fbfc7049317cd444ae77adfda7cf",
+   "trackCount": 4116,
+   "stationCount": 68,
+   "bbox": [
+    -85.5504,
+    30.5101,
+    -81.0298,
+    35.1458
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "georgia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "US-HI",
+   "name": "US – Hawaii",
+   "file": "us-hi.json",
+   "bytes": 3024,
+   "gzipBytes": 1949,
+   "sha256": "f9373f594802a6d56f8172c8f259e522cd9dff6c4c5c3618f48a8ab64718d1ed",
+   "trackCount": 57,
+   "stationCount": 19,
+   "bbox": [
+    -159.3923,
+    19.924,
+    -155.8859,
+    21.9712
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "hawaii-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "XK",
    "name": "Kosovo",
    "file": "xk.json",
