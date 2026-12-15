@@ -92,6 +92,27 @@
    ]
   },
   {
+   "id": "AO",
+   "name": "Angola",
+   "file": "ao.json",
+   "bytes": 53214,
+   "gzipBytes": 33009,
+   "sha256": "1a2ad42885669d6ee0e676272c167aaadd06915c2dc0bf78be7b46df212bac93",
+   "trackCount": 853,
+   "stationCount": 184,
+   "bbox": [
+    12.1392,
+    -17.6799,
+    22.3359,
+    -5.8287
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "angola-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "AR",
    "name": "Argentina",
    "file": "ar.json",
@@ -236,6 +257,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "belgium-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "BF",
+   "name": "Burkina Faso",
+   "file": "bf.json",
+   "bytes": 7628,
+   "gzipBytes": 4797,
+   "sha256": "88309c578066f4d6ad0d45fad0034aac18ee60bd440ce33b9bfd7e9574e78d9d",
+   "trackCount": 170,
+   "stationCount": 26,
+   "bbox": [
+    -5.1026,
+    10.0139,
+    -1.075,
+    13.0916
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "burkina-faso-latest.osm.pbf"
    ]
   },
   {
@@ -680,6 +722,27 @@
    ]
   },
   {
+   "id": "CO",
+   "name": "Colombia",
+   "file": "co.json",
+   "bytes": 41169,
+   "gzipBytes": 26054,
+   "sha256": "b3606b2131df9d7b67868be4f96993f72ef6c81731970b1360250feb9bf727dd",
+   "trackCount": 734,
+   "stationCount": 130,
+   "bbox": [
+    -78.7049,
+    1.5816,
+    -71.1573,
+    12.2521
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "colombia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "CR",
    "name": "Costa Rica",
    "file": "cr.json",
@@ -782,6 +845,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "haiti-and-domrep-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "EC",
+   "name": "Ecuador",
+   "file": "ec.json",
+   "bytes": 19578,
+   "gzipBytes": 12225,
+   "sha256": "c918ad9c71493e1089d5a04ffac5209b62d76050ddc5e1bbec40699673c38ee3",
+   "trackCount": 325,
+   "stationCount": 90,
+   "bbox": [
+    -80.0855,
+    -2.5288,
+    -78.1215,
+    0.9193
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "ecuador-latest.osm.pbf"
    ]
   },
   {
@@ -2507,6 +2591,27 @@
    ]
   },
   {
+   "id": "PE",
+   "name": "Peru",
+   "file": "pe.json",
+   "bytes": 51757,
+   "gzipBytes": 32085,
+   "sha256": "911dc3ef86bf4989c10b579fea415c635aec9f24b3e4972cf9b9fa329e0d07f6",
+   "trackCount": 886,
+   "stationCount": 158,
+   "bbox": [
+    -79.8657,
+    -18.4036,
+    -69.6874,
+    -6.9244
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "peru-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "PH",
    "name": "Philippines",
    "file": "ph.json",
@@ -2903,6 +3008,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "portugal-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PY",
+   "name": "Paraguay",
+   "file": "py.json",
+   "bytes": 745,
+   "gzipBytes": 553,
+   "sha256": "bb09ada973924f902b2da74f94e7a8c0998c71ed7c07d34b94ec36f75ae0b90d",
+   "trackCount": 7,
+   "stationCount": 7,
+   "bbox": [
+    -57.6166,
+    -27.4619,
+    -54.8693,
+    -25.2543
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "paraguay-latest.osm.pbf"
    ]
   },
   {
@@ -4313,6 +4439,27 @@
    ]
   },
   {
+   "id": "UY",
+   "name": "Uruguay",
+   "file": "uy.json",
+   "bytes": 28745,
+   "gzipBytes": 18041,
+   "sha256": "0762a0ae94c5a9bc8574484fd19185c695f1ce7535de3bfef78f6bb951604547",
+   "trackCount": 563,
+   "stationCount": 52,
+   "bbox": [
+    -58.0801,
+    -34.8939,
+    -54.3811,
+    -30.8808
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "uruguay-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "UZ",
    "name": "Uzbekistan",
    "file": "uz.json",
@@ -4331,6 +4478,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "uzbekistan-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "VE",
+   "name": "Venezuela",
+   "file": "ve.json",
+   "bytes": 14421,
+   "gzipBytes": 8895,
+   "sha256": "7ddbf397f34b33147c91d6a59b5f94092066d989e57c9093b106aef506638eae",
+   "trackCount": 278,
+   "stationCount": 93,
+   "bbox": [
+    -71.6683,
+    7.3786,
+    -62.6997,
+    10.6394
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "venezuela-latest.osm.pbf"
    ]
   },
   {
