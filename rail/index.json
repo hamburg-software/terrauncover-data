@@ -974,6 +974,27 @@
    ]
   },
   {
+   "id": "ET",
+   "name": "Ethiopia",
+   "file": "et.json",
+   "bytes": 16958,
+   "gzipBytes": 10956,
+   "sha256": "016ca272ef662f393fe894509249b4e03d1a0c94ac56f0cf98342064d1c3328e",
+   "trackCount": 252,
+   "stationCount": 74,
+   "bbox": [
+    38.5592,
+    7.5917,
+    42.6754,
+    11.8427
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "ethiopia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "FI",
    "name": "Finland",
    "file": "fi.json",
@@ -1520,6 +1541,27 @@
    ]
   },
   {
+   "id": "GA",
+   "name": "Gabon",
+   "file": "ga.json",
+   "bytes": 12301,
+   "gzipBytes": 8425,
+   "sha256": "e9fe6d335515e41bcadcb7bff906f4c822377cdcb960cbff022391c96121d473",
+   "trackCount": 137,
+   "stationCount": 23,
+   "bbox": [
+    9.4898,
+    -2.2243,
+    13.5742,
+    0.4007
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "gabon-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "GB-CI",
    "name": "United Kingdom – Channel Islands",
    "file": "gb-ci.json",
@@ -1622,6 +1664,48 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "georgia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "GH",
+   "name": "Ghana",
+   "file": "gh.json",
+   "bytes": 15209,
+   "gzipBytes": 9663,
+   "sha256": "fe451bc3f9d74e05d6b4b271fbd82d5eacacc97afcec53b3d8e2d429cfbd9609",
+   "trackCount": 301,
+   "stationCount": 48,
+   "bbox": [
+    -2.2826,
+    4.8825,
+    0.1541,
+    6.7176
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "ghana-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "GN",
+   "name": "Guinea",
+   "file": "gn.json",
+   "bytes": 23085,
+   "gzipBytes": 14491,
+   "sha256": "70dbda534d7a7289e567880757981c7eef61e2bc7022154d55299fa776a09b16",
+   "trackCount": 456,
+   "stationCount": 30,
+   "bbox": [
+    -14.6135,
+    7.2088,
+    -8.8288,
+    11.1056
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "guinea-latest.osm.pbf"
    ]
   },
   {
@@ -2150,6 +2234,27 @@
    ]
   },
   {
+   "id": "KE",
+   "name": "Kenya",
+   "file": "ke.json",
+   "bytes": 68329,
+   "gzipBytes": 42440,
+   "sha256": "88198eeacf01a5b182cf3051e2eb4e71168645b30801feafe93e7e0558ba06fc",
+   "trackCount": 1307,
+   "stationCount": 187,
+   "bbox": [
+    34.2407,
+    -4.0579,
+    39.662,
+    1.0228
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "kenya-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "KG",
    "name": "Kyrgyzstan",
    "file": "kg.json",
@@ -2318,6 +2423,27 @@
    ]
   },
   {
+   "id": "LS",
+   "name": "Lesotho",
+   "file": "ls.json",
+   "bytes": 670,
+   "gzipBytes": 520,
+   "sha256": "b74690bb305456da73f3618794ca7e88ea40eaf291d2b094385ab37124ab4da2",
+   "trackCount": 8,
+   "stationCount": 1,
+   "bbox": [
+    27.4229,
+    -29.3073,
+    28.0171,
+    -28.8599
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "lesotho-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LT",
    "name": "Lithuania",
    "file": "lt.json",
@@ -2378,6 +2504,48 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "latvia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "LY",
+   "name": "Libya",
+   "file": "ly.json",
+   "bytes": 2020,
+   "gzipBytes": 1410,
+   "sha256": "fc41e067a64e7731454f900728b48e2f7d2fcb1621e5f35627d6b74cfd3c4cb9",
+   "trackCount": 34,
+   "stationCount": 5,
+   "bbox": [
+    13.1037,
+    27.9673,
+    27.1961,
+    32.8317
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "libya-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "MA",
+   "name": "Morocco",
+   "file": "ma.json",
+   "bytes": 74920,
+   "gzipBytes": 45478,
+   "sha256": "a8546faa0741ba3eda9ef32ea3804587a26c93f5093d283826f5705ee55760ad",
+   "trackCount": 1671,
+   "stationCount": 148,
+   "bbox": [
+    -17.0631,
+    20.8011,
+    -1.8017,
+    35.8851
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "morocco-latest.osm.pbf"
    ]
   },
   {
