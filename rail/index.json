@@ -386,6 +386,27 @@
    ]
   },
   {
+   "id": "CU",
+   "name": "Cuba",
+   "file": "cu.json",
+   "bytes": 116430,
+   "gzipBytes": 63436,
+   "sha256": "1a10c753d3dc6c0a81ce422001f7a0f183c7dd5556d6f4d4dc42200bd1154ddb",
+   "trackCount": 2667,
+   "stationCount": 1015,
+   "bbox": [
+    -84.0937,
+    19.9795,
+    -75.0567,
+    23.1679
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "cuba-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "CZ",
    "name": "Czech Republic",
    "file": "cz.json",
@@ -425,6 +446,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "denmark-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "DO",
+   "name": "Dominican Republic and Haiti",
+   "file": "do.json",
+   "bytes": 11694,
+   "gzipBytes": 7057,
+   "sha256": "c022b4a71e43a0b0395b8ae9f3af1b12e7e0a44ddb077ea9ddd896822abeabe0",
+   "trackCount": 230,
+   "stationCount": 70,
+   "bbox": [
+    -72.698,
+    18.2148,
+    -68.6053,
+    19.5456
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "haiti-and-domrep-latest.osm.pbf"
    ]
   },
   {
@@ -1310,6 +1352,90 @@
    ]
   },
   {
+   "id": "JM",
+   "name": "Jamaica",
+   "file": "jm.json",
+   "bytes": 2498,
+   "gzipBytes": 1692,
+   "sha256": "bde7760f97226fc266903249ec722461da4bbd2d345368d88812cf27a2bfd107",
+   "trackCount": 44,
+   "stationCount": 9,
+   "bbox": [
+    -77.9023,
+    17.8187,
+    -76.9519,
+    18.3156
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "jamaica-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-CHB",
+   "name": "Japan – Chūbu region",
+   "file": "jp-chb.json",
+   "bytes": 292362,
+   "gzipBytes": 156801,
+   "sha256": "10b411a0472f596037f477287cabafe0fe42c5677f4989a5175fa36c224121f1",
+   "trackCount": 7971,
+   "stationCount": 1856,
+   "bbox": [
+    135.4511,
+    34.6668,
+    139.6991,
+    38.5732
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "chubu-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-CHG",
+   "name": "Japan – Chūgoku region",
+   "file": "jp-chg.json",
+   "bytes": 146739,
+   "gzipBytes": 81288,
+   "sha256": "ce679041491ae8d07e39bb2a00eb911c062a05a59124c5275ba4b22cdeecc16e",
+   "trackCount": 4043,
+   "stationCount": 671,
+   "bbox": [
+    130.8949,
+    33.8827,
+    134.4007,
+    35.611
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "chugoku-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JP-HOK",
+   "name": "Japan – Hokkaidō",
+   "file": "jp-hok.json",
+   "bytes": 88342,
+   "gzipBytes": 50728,
+   "sha256": "22698be447bb9018037ab100dc37c04d50e211fb07bd612d643599b6b2dcce09",
+   "trackCount": 2360,
+   "stationCount": 387,
+   "bbox": [
+    140.2316,
+    41.1777,
+    145.598,
+    45.417
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "hokkaido-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "LI",
    "name": "Liechtenstein",
    "file": "li.json",
@@ -1538,6 +1664,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "norway-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "PA",
+   "name": "Panama",
+   "file": "pa.json",
+   "bytes": 4082,
+   "gzipBytes": 2609,
+   "sha256": "55b0faae2960ac5cac82d7b891dc864a7cae1da16a7a70f4492280f930d027b7",
+   "trackCount": 42,
+   "stationCount": 50,
+   "bbox": [
+    -79.9145,
+    8.9245,
+    -79.348,
+    9.3652
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "panama-latest.osm.pbf"
    ]
   },
   {
@@ -2168,6 +2315,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "slovakia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SV",
+   "name": "El Salvador",
+   "file": "sv.json",
+   "bytes": 425,
+   "gzipBytes": 308,
+   "sha256": "cd610da34b120c101c90cad7aca4873c68d3a5fbed988c0d1d8beecfa50a2580",
+   "trackCount": 1,
+   "stationCount": 6,
+   "bbox": [
+    -89.8509,
+    13.4871,
+    -88.8638,
+    13.9709
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "el-salvador-latest.osm.pbf"
    ]
   },
   {
