@@ -3704,6 +3704,48 @@
    ]
   },
   {
+   "id": "SN",
+   "name": "Senegal and Gambia",
+   "file": "sn.json",
+   "bytes": 12913,
+   "gzipBytes": 7347,
+   "sha256": "012af6d3e5eec7b7ca72501c092282e5d7731400cd8713a1a0314d9935afd8ed",
+   "trackCount": 376,
+   "stationCount": 61,
+   "bbox": [
+    -17.442,
+    13.7729,
+    -12.1974,
+    16.0247
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "senegal-and-gambia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SS",
+   "name": "South Sudan",
+   "file": "ss.json",
+   "bytes": 335,
+   "gzipBytes": 276,
+   "sha256": "0477486d134b280d87dba590c96348dcab45fd16d818e42101111a88ddaf1c82",
+   "trackCount": 1,
+   "stationCount": 2,
+   "bbox": [
+    27.3948,
+    4.0975,
+    30.6898,
+    8.7613
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "south-sudan-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "SV",
    "name": "El Salvador",
    "file": "sv.json",
@@ -3743,6 +3785,69 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "syria-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "SZ",
+   "name": "Swaziland",
+   "file": "sz.json",
+   "bytes": 7859,
+   "gzipBytes": 5236,
+   "sha256": "aeecbb84a7cf169a470122c4d4615c0f7190fa4c76cba6e3efefdd4f1e1cc7d9",
+   "trackCount": 105,
+   "stationCount": 12,
+   "bbox": [
+    31.0748,
+    -27.3325,
+    32.1603,
+    -25.9005
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "swaziland-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TD",
+   "name": "Chad",
+   "file": "td.json",
+   "bytes": 310,
+   "gzipBytes": 259,
+   "sha256": "1314abad749f09a33820fe1704721d57ba3b03a3f3f001e4fb4262681b181dcb",
+   "trackCount": 1,
+   "stationCount": 1,
+   "bbox": [
+    17.8482,
+    8.5291,
+    17.8948,
+    8.7225
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "chad-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "TG",
+   "name": "Togo",
+   "file": "tg.json",
+   "bytes": 1384,
+   "gzipBytes": 950,
+   "sha256": "5d045f01aa8b9590e78e16d35e2f906fc0246ee4814bd2343a25e3270a29b8ad",
+   "trackCount": 31,
+   "stationCount": 4,
+   "bbox": [
+    1.2004,
+    6.1298,
+    1.5946,
+    9.6586
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "togo-latest.osm.pbf"
    ]
   },
   {
@@ -3809,6 +3914,27 @@
    ]
   },
   {
+   "id": "TN",
+   "name": "Tunisia",
+   "file": "tn.json",
+   "bytes": 55423,
+   "gzipBytes": 32098,
+   "sha256": "5d11ac073d69fb15bf4c1cc37c2dcd127c67bc14706138c466ce41c400f3cb1e",
+   "trackCount": 1261,
+   "stationCount": 313,
+   "bbox": [
+    8.1339,
+    33.8825,
+    11.0644,
+    37.2672
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "tunisia-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "TR",
    "name": "Turkey",
    "file": "tr.json",
@@ -3851,6 +3977,27 @@
    ]
   },
   {
+   "id": "TZ",
+   "name": "Tanzania",
+   "file": "tz.json",
+   "bytes": 72664,
+   "gzipBytes": 44637,
+   "sha256": "3777fa5beb83ad988c9afd539c3ebfb70a4cdb91043200f2d51dd4a7180038ee",
+   "trackCount": 1446,
+   "stationCount": 199,
+   "bbox": [
+    29.6294,
+    -9.3241,
+    39.2951,
+    -2.522
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "tanzania-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "UA",
    "name": "Ukraine",
    "file": "ua.json",
@@ -3869,6 +4016,27 @@
    "sourceDate": "2026-12-13",
    "sourceFiles": [
     "ukraine-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "UG",
+   "name": "Uganda",
+   "file": "ug.json",
+   "bytes": 25185,
+   "gzipBytes": 15973,
+   "sha256": "3240dbdb90281f981ce81d3d3a197ef427a9ffae987c3c246e378ebb15c3ae81",
+   "trackCount": 479,
+   "stationCount": 27,
+   "bbox": [
+    30.0924,
+    0.1706,
+    34.2768,
+    3.4053
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "uganda-latest.osm.pbf"
    ]
   },
   {
