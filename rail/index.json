@@ -1436,6 +1436,48 @@
    ]
   },
   {
+   "id": "IQ",
+   "name": "Iraq",
+   "file": "iq.json",
+   "bytes": 33335,
+   "gzipBytes": 19913,
+   "sha256": "0de3cd79e186ccb0ffa47371610be14b1e445dc4257a31ddd5db5c7ecb13689d",
+   "trackCount": 854,
+   "stationCount": 132,
+   "bbox": [
+    39.9311,
+    30.0169,
+    48.0321,
+    36.807
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "iraq-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "IR",
+   "name": "Iran",
+   "file": "ir.json",
+   "bytes": 204162,
+   "gzipBytes": 123738,
+   "sha256": "c82634f1bd28ede7083b2e3b84af7326bf5aaf6e5278229767dcc344e2cec356",
+   "trackCount": 4177,
+   "stationCount": 897,
+   "bbox": [
+    44.2617,
+    25.2795,
+    64.318,
+    39.5063
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "iran-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "IT-CE",
    "name": "Italy – Centro",
    "file": "it-ce.json",
@@ -1559,6 +1601,27 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "jamaica-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "JO",
+   "name": "Jordan",
+   "file": "jo.json",
+   "bytes": 12174,
+   "gzipBytes": 7999,
+   "sha256": "0420ead7df5206884d11b681297532e4821813a61cb0f9f56d0b545b8cdaa4c3",
+   "trackCount": 170,
+   "stationCount": 25,
+   "bbox": [
+    34.9933,
+    29.5003,
+    37.1627,
+    32.5587
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "jordan-latest.osm.pbf"
    ]
   },
   {
@@ -1730,6 +1793,69 @@
    ]
   },
   {
+   "id": "KG",
+   "name": "Kyrgyzstan",
+   "file": "kg.json",
+   "bytes": 11915,
+   "gzipBytes": 7360,
+   "sha256": "3686e7d15a695a71ba56e94e33d8fa4e3912355c728a13f0f4352df183c62580",
+   "trackCount": 277,
+   "stationCount": 70,
+   "bbox": [
+    69.5549,
+    39.9253,
+    76.2267,
+    42.8907
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "kyrgyzstan-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "KH",
+   "name": "Cambodia",
+   "file": "kh.json",
+   "bytes": 10249,
+   "gzipBytes": 5994,
+   "sha256": "24768fc661226c33baf8366ba5e8de1386bca39b8e02a155431eb2f82f852db5",
+   "trackCount": 331,
+   "stationCount": 20,
+   "bbox": [
+    102.5087,
+    10.5398,
+    104.9166,
+    13.69
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "cambodia-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "KP",
+   "name": "North Korea",
+   "file": "kp.json",
+   "bytes": 235685,
+   "gzipBytes": 136617,
+   "sha256": "0f970211414f58a25e19d0258e145c3cb119f545aa47ec15023c4b7bdf5bb1d5",
+   "trackCount": 5882,
+   "stationCount": 832,
+   "bbox": [
+    124.1192,
+    37.8231,
+    130.6465,
+    43.0213
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "north-korea-latest.osm.pbf"
+   ]
+  },
+  {
    "id": "KR",
    "name": "South Korea",
    "file": "kr.json",
@@ -1748,6 +1874,48 @@
    "sourceDate": "2026-12-14",
    "sourceFiles": [
     "south-korea-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "KZ",
+   "name": "Kazakhstan",
+   "file": "kz.json",
+   "bytes": 244850,
+   "gzipBytes": 150374,
+   "sha256": "46361ca23c9dc0d688be354b6dc007ad8b6f626552ed367918696c0bc0ab550f",
+   "trackCount": 4234,
+   "stationCount": 1331,
+   "bbox": [
+    46.7257,
+    40.7562,
+    84.308,
+    55.0716
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "kazakhstan-latest.osm.pbf"
+   ]
+  },
+  {
+   "id": "LA",
+   "name": "Laos",
+   "file": "la.json",
+   "bytes": 9050,
+   "gzipBytes": 5422,
+   "sha256": "e4bb02c1f3018380ed2ee2ed676cbfbdac66d59065a9a18ff8b95122c823289c",
+   "trackCount": 289,
+   "stationCount": 21,
+   "bbox": [
+    101.6364,
+    17.8748,
+    102.7212,
+    21.2334
+   ],
+   "generatedAt": "2026-12-15",
+   "sourceDate": "2026-12-14",
+   "sourceFiles": [
+    "laos-latest.osm.pbf"
    ]
   },
   {
