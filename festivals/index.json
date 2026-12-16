@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15",
+ "generatedAt": "2026-12-16",
  "geo": {
   "file": "geo.json",
   "bytes": 19979,
@@ -439,6 +439,2410 @@
    "bytes": 4593,
    "sha256": "4a0638e33748eb1ba27692723ecf1b23cb9796a1c03b28a937761b72ba065074",
    "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_taubertal.json"
+  },
+  {
+   "id": "amphi_festival",
+   "name": "Amphi Festival",
+   "shortName": "Amphi",
+   "city": "Köln",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    50.946262,
+    6.971511
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-24",
+    "end": "2027-07-25"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW DOP 10 cm, 11.05.2025)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW HIST DOP 10 cm, 01.03.2023)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap / Nominatim (Dauerstrukturen Tanzbrunnen Köln)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 7,
+   "stageCount": 2,
+   "updatedAt": "2026-12-15",
+   "file": "festival_amphi_festival.json",
+   "bytes": 3412,
+   "sha256": "f443ca582ce5a493cdd85e83c677b03d3761a9faead4d04b261181cdc930391f",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_amphi_festival.json"
+  },
+  {
+   "id": "arenal_sound",
+   "name": "Arenal Sound",
+   "shortName": "Arenal Sound",
+   "city": "Burriana",
+   "region": "Valencianische Gemeinschaft",
+   "country": "ES",
+   "center": [
+    39.864923,
+    -0.069003
+   ],
+   "typicalMonth": "Juli/August",
+   "edition": {
+    "start": "2027-07-29",
+    "end": "2027-08-01"
+   },
+   "timezone": "Europe/Madrid",
+   "quality": "bronze",
+   "attribution": "© Institut Cartogràfic Valencià (ICV) – Generalitat Valenciana (CC BY 4.0, Ortofoto 2023); CC BY 4.0 scne.es (PNOA cedido por © Instituto Geográfico Nacional, Referenz 2024-07)",
+   "sources": [
+    {
+     "name": "ICV – Ortofoto 2023 Comunitat Valenciana (25 cm, 0202_2023CVAL0025)",
+     "license": "CC BY 4.0 Generalitat",
+     "url": "https://terramapas.icv.gva.es/0202_2023CVAL0025?service=WMS&request=GetCapabilities"
+    },
+    {
+     "name": "IGN / CNIG – PNOA Máxima Actualidad (25 cm, Referenz 2024-07)",
+     "license": "CC BY 4.0 scne.es",
+     "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "IGN / CNIG – PNOA Histórico (Vergleich 2012/2015/2018/2021)",
+     "license": "CC BY 4.0 scne.es",
+     "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Küstenlinie, Gewässer & GCP-Kreisverkehre Burriana)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/way/733343019"
+    }
+   ],
+   "zoneCount": 14,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_arenal_sound.json",
+   "bytes": 5507,
+   "sha256": "dc40a58dfa3d622be9d95ce0c623aa9040b38e2b347cec13fcc094b0d38c3e93",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_arenal_sound.json"
+  },
+  {
+   "id": "brass_wiesn",
+   "name": "Brass Wiesn",
+   "shortName": "Brass Wiesn",
+   "city": "Tuntenhausen (Maxlrain)",
+   "region": "Bayern",
+   "country": "DE",
+   "center": [
+    47.897278,
+    11.989201
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-05",
+    "end": "2027-08-07"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – WMS DOP20",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – WMS Historische DOP",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 2,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_brass_wiesn.json",
+   "bytes": 2382,
+   "sha256": "27c1c2dfd28df45d0e0c0a3b2cea6c2803f1c6a6bc97c8a5092b00f170ef7954",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_brass_wiesn.json"
+  },
+  {
+   "id": "burg_herzberg",
+   "name": "Burg Herzberg Festival",
+   "shortName": "Burg Herzberg",
+   "city": "Breitenbach am Herzberg",
+   "region": "Hessen",
+   "country": "DE",
+   "center": [
+    50.775541,
+    9.437634
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-29",
+    "end": "2027-08-01"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "HVBG Hessen (ohne Nutzungsbeschränkung nach § 24 HVGG; Zonenpolygone abgeleitet/bearbeitet nach § 18 HVGG); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "HVBG Hessen – WMS HE DOP (DOP20 RGB & ALKIS, Bildflug 2025-06-14)",
+     "license": "Freie Nutzung (§ 24 HVGG / DL-DE-Zero-2.0)",
+     "url": "https://www.gds-srv.hessen.de/cgi-bin/lika-services/ogc-free-images.ows?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Straßen-, Flur- und Gewässerkontext)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_burg_herzberg.json",
+   "bytes": 2507,
+   "sha256": "762527d564ac00da4e6160dd2762ee6083a6742845f9785a3ec190e5e704301a",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_burg_herzberg.json"
+  },
+  {
+   "id": "coachella",
+   "name": "Coachella Valley Music and Arts Festival",
+   "shortName": "Coachella",
+   "city": "Indio",
+   "region": "Kalifornien",
+   "country": "US",
+   "center": [
+    33.681848,
+    -116.238458
+   ],
+   "typicalMonth": "April",
+   "edition": {
+    "start": "2027-04-09",
+    "end": "2027-04-18"
+   },
+   "timezone": "America/Los_Angeles",
+   "quality": "silver",
+   "attribution": "USGS / USDA NAIP (Public Domain; Quellenangabe empfohlen) — USGS, USDA, The National Map: Orthoimagery (2022-04-15)",
+   "sources": [
+    {
+     "name": "USGS / USDA NAIP Plus Orthoimagery (The National Map, 2022-04-15)",
+     "license": "Public Domain (17 U.S.C. § 105)",
+     "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Kontrollpunkte & Straßenkreuzungen)",
+     "license": "ODbL 1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    },
+    {
+     "name": "Coachella Valley Music and Arts Festival (Ausgabentermine)",
+     "license": "Öffentliche Termininformation",
+     "url": "https://www.coachella.com/"
+    }
+   ],
+   "zoneCount": 28,
+   "stageCount": 8,
+   "updatedAt": "2026-12-15",
+   "file": "festival_coachella.json",
+   "bytes": 7969,
+   "sha256": "2b5da7a44ff6966e1f3fabedaf1ae3f7c2a0345b936462b19b2ae7f8aa7e57a5",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_coachella.json"
+  },
+  {
+   "id": "das_fest",
+   "name": "DAS FEST (Karlsruhe)",
+   "shortName": "DAS FEST",
+   "city": "Karlsruhe",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    48.998667,
+    8.373914
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-22",
+    "end": "2027-07-25"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de",
+   "sources": [
+    {
+     "name": "LGL-BW ATKIS DOP 20 RGB (2026-07-28)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS DOP 20 Bildflugkacheln Aktualität",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildflugkacheln_Aktualitaet?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS Historische DOP 20 RGB (Referenz 2025–2023)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_HIST_DOP_20_RGB?SERVICE=WMS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 14,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_das_fest.json",
+   "bytes": 4988,
+   "sha256": "695905daa2be23f4302e9e1d122705ac83aef78576dcb6b97baae039ef9696a0",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_das_fest.json"
+  },
+  {
+   "id": "defqon1",
+   "name": "Defqon.1 Weekend Festival",
+   "shortName": "Defqon.1",
+   "city": "Biddinghuizen",
+   "region": "Flevoland",
+   "country": "NL",
+   "center": [
+    52.438611,
+    5.755963
+   ],
+   "typicalMonth": "Juni",
+   "edition": {
+    "start": "2027-06-24",
+    "end": "2027-06-27"
+   },
+   "timezone": "Europe/Amsterdam",
+   "quality": "bronze",
+   "attribution": "© Beeldmateriaal Nederland / PDOK (CC BY 4.0); PDOK Basisregistratie Grootschalige Topografie (BGT, CC0 1.0)",
+   "sources": [
+    {
+     "name": "PDOK / Beeldmateriaal Nederland – Luchtfoto RGB WMS (2026_orthoHR 8 cm & 2016–2025 25 cm)",
+     "license": "CC BY 4.0 (Beeldmateriaal Nederland / PDOK)",
+     "url": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "PDOK / Kadaster – BGT OGC API Features (Gewässer, Wege, Parkplätze, Gebäude)",
+     "license": "CC0 1.0",
+     "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/"
+    },
+    {
+     "name": "Beeldmateriaal Nederland – Metadatenportal (Aufnahmezeiträume & Lizenz)",
+     "license": "CC BY 4.0",
+     "url": "https://www.beeldmateriaal.nl/"
+    },
+    {
+     "name": "Q-dance – Defqon.1 Weekend Festival (Offizielle Ausgabentermine 2026/2027)",
+     "license": "Öffentliche Termininformation",
+     "url": "https://www.q-dance.com/"
+    },
+    {
+     "name": "Wikipedia – Defqon.1 (Historische Ausgabentermine 2011–2027)",
+     "license": "CC BY-SA 4.0",
+     "url": "https://en.wikipedia.org/wiki/Defqon.1"
+    }
+   ],
+   "zoneCount": 6,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_defqon1.json",
+   "bytes": 3665,
+   "sha256": "2eb6f91594ea69288dd0f1eb74187c96ca4a2f7aee449fb40360041a4b7b2f71",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_defqon1.json"
+  },
+  {
+   "id": "echelon",
+   "name": "Echelon Festival",
+   "shortName": "Echelon",
+   "city": "Bad Aibling",
+   "region": "Bayern",
+   "country": "DE",
+   "center": [
+    47.878984,
+    11.989123
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-13",
+    "end": "2027-08-14"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0); OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – WMS DOP20",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – WMS DOP historisch",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "zoneCount": 2,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_echelon.json",
+   "bytes": 2123,
+   "sha256": "009173b92081b2f881f837b79313cd919e3a99bf4ee472eda82952af19279495",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_echelon.json"
+  },
+  {
+   "id": "edc_las_vegas",
+   "name": "Electric Daisy Carnival (EDC) Las Vegas",
+   "shortName": "EDC Las Vegas",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "US",
+   "center": [
+    36.272661,
+    -115.010481
+   ],
+   "typicalMonth": "Mai",
+   "edition": {
+    "start": "2027-05-14",
+    "end": "2027-05-23"
+   },
+   "timezone": "America/Los_Angeles",
+   "quality": "bronze",
+   "attribution": "USGS / USDA NAIP (Public Domain; Quellenangabe empfohlen) — USGS, USDA, The National Map: Orthoimagery (2022-06-10/11); OpenStreetMap-Mitwirkende (ODbL 1.0)",
+   "sources": [
+    {
+     "name": "USGS / USDA NAIP Plus Orthoimagery (The National Map, 2022-06-10/11)",
+     "license": "Public Domain (17 U.S.C. § 105)",
+     "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer"
+    },
+    {
+     "name": "OpenStreetMap (Nominatim & Overpass: Dauerstrukturen, Fixpunkte & Gewässer)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/"
+    },
+    {
+     "name": "Electric Daisy Carnival Las Vegas (Offizielle Ausgabentermine)",
+     "license": "Öffentliche Termininformation",
+     "url": "https://lasvegas.edc.com/"
+    },
+    {
+     "name": "Wikipedia: Electric Daisy Carnival (Historische Termine 2011–2027)",
+     "license": "CC BY-SA 4.0",
+     "url": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival"
+    }
+   ],
+   "zoneCount": 5,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_edc_las_vegas.json",
+   "bytes": 3807,
+   "sha256": "5b8f11633e12678c17079bb4b6a050a1b7d8dc876eae7f99b1bf706722dd4910",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_edc_las_vegas.json"
+  },
+  {
+   "id": "electrisize",
+   "name": "Electrisize Festival",
+   "shortName": "Electrisize",
+   "city": "Erkelenz",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.067556,
+    6.277554
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-06",
+    "end": "2027-08-08"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW DOP, 2025-03-06, 10 cm)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW HIST DOP, 2023-09-09, 10 cm)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Standort- & Referenzprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://nominatim.openstreetmap.org/search?q=Haus+Hohenbusch%2C+Erkelenz%2C+Germany&format=json&limit=1"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_electrisize.json",
+   "bytes": 2289,
+   "sha256": "9ad212acddb54512601efa1c55f74986bd6166e87514f0c92488ad65d8465a6f",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_electrisize.json"
+  },
+  {
+   "id": "feel_festival",
+   "name": "Feel Festival",
+   "shortName": "Feel",
+   "city": "Lichterfeld-Schacksdorf",
+   "region": "Brandenburg",
+   "country": "DE",
+   "center": [
+    51.586422,
+    13.777886
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-22",
+    "end": "2027-07-25"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GeoBasis-DE/LGB, dl-de/by-2-0; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LGB Brandenburg – WMS DOP20c (27.04.2025, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://isk.geobasis-bb.de/mapproxy/dop20c/service/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGB Brandenburg – WMS DOP20 2022–2024 (18.06.2022, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://isk.geobasis-bb.de/mapproxy/dop20_2022_2024/service/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGB Brandenburg – WMS DOP20 2016–2018 (24.06.2016, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://isk.geobasis-bb.de/mapproxy/dop20_2016_2018/service/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Uferlinie Bergheider See, Zaunring F60, Parkflächen & Passpunkte)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_feel_festival.json",
+   "bytes": 3182,
+   "sha256": "e8c8402f85e5c68da189c72b294266962b8b0878ef0a18000b4b6a2e16b318b6",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_feel_festival.json"
+  },
+  {
+   "id": "ferdinands_feld",
+   "name": "Ferdinands Feld",
+   "shortName": "Ferdinands Feld",
+   "city": "Rotenburg (Wümme)",
+   "region": "Niedersachsen",
+   "country": "DE",
+   "center": [
+    53.128413,
+    9.351505
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-07-30",
+    "end": "2027-07-31"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGLN (2026) Creative Commons Namensnennung – 4.0 International (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LGLN Niedersachsen – WMS NI DOP20 (TrueDOP20 RGBI, 2026-03-03, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://opendata.lgln.niedersachsen.de/doorman/noauth/dop_wms?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGLN Niedersachsen – WMS NI DOP20-Historisch (2024-06-26, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://opendata.lgln.niedersachsen.de/doorman/noauth/doph_wms?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Flugplatz Rotenburg EDXQ, Zufahrt & Gewässerprüfung)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/node/348127144"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_ferdinands_feld.json",
+   "bytes": 2542,
+   "sha256": "8b2d65a0ba2ea914c0b0f751fb0d264b9fcf956c748c6b995bc5f5330b260d8e",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_ferdinands_feld.json"
+  },
+  {
+   "id": "gluecksgefuehle",
+   "name": "Glücksgefühle Festival",
+   "shortName": "Glücksgefühle",
+   "city": "Hockenheim",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    49.328642,
+    8.567337
+   ],
+   "typicalMonth": "September",
+   "edition": {
+    "start": "2027-09-02",
+    "end": "2027-09-05"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de",
+   "sources": [
+    {
+     "name": "LGL-BW HIST DOP20 (2023-09-09, Los 654)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2020-2029?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS DOP20 (2026-07-29, Referenz)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW DOP20 Bildfluglose (Befliegungsmetadaten)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildfluglose?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Gewässer- & Fixpunktprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 11,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_gluecksgefuehle.json",
+   "bytes": 5106,
+   "sha256": "bdc93505ff24762fbfd18d16411e666f6076d7524b15119e488f7c076091174d",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_gluecksgefuehle.json"
+  },
+  {
+   "id": "gond",
+   "name": "G.O.N.D.",
+   "shortName": "G.O.N.D.",
+   "city": "Obermehler",
+   "region": "Thüringen",
+   "country": "DE",
+   "center": [
+    51.2656,
+    10.635781
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-14",
+    "end": "2027-07-18"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GDI-Th (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) – WMS TH DOP (TrueDOP20, 27.03.2024)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geoproxy.geoportal-th.de/geoproxy/services/DOP?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap – Flugplatz Obermehler-Schlotheim (Verifikation & Parkflächen)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/way/29332590"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_gond.json",
+   "bytes": 1905,
+   "sha256": "b78df23875efbecbf27a7461757df7baa0cdd443c0468301fbc78844deb2654c",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_gond.json"
+  },
+  {
+   "id": "greenfields",
+   "name": "Greenfields Open Air",
+   "shortName": "Greenfields",
+   "city": "München",
+   "region": "Bayern",
+   "country": "DE",
+   "center": [
+    48.146574,
+    11.673451
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-31",
+    "end": "2027-07-31"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL 1.0)",
+   "sources": [
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – DOP20 (24.08.2024)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – Historische DOP (2003–2025)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap / Nominatim (Galopprennbahn München-Riem)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/relation/12808129"
+    }
+   ],
+   "zoneCount": 2,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_greenfields.json",
+   "bytes": 2192,
+   "sha256": "9ae10515ad883750264880b336c324a8df2aba40b1041b92a7f0679a25f92c2b",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_greenfields.json"
+  },
+  {
+   "id": "happiness_festival",
+   "name": "Happiness Festival",
+   "shortName": "Happiness",
+   "city": "Straubenhardt",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    48.854514,
+    8.553005
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-15",
+    "end": "2027-07-17"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de",
+   "sources": [
+    {
+     "name": "LGL-BW ATKIS DOP20 Farbe (Befliegung 2026-07-28)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS DOP20 Bildflugkacheln Aktualität",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildflugkacheln_Aktualitaet?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW HIST DOP20 Farbe 2020-2029 (Referenz 2024)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2020-2029?SERVICE=WMS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 7,
+   "stageCount": 1,
+   "updatedAt": "2026-12-15",
+   "file": "festival_happiness_festival.json",
+   "bytes": 3602,
+   "sha256": "df48e082ae5a7f40ace4b2b97d06ef77ac72a05cb01d8511bd3ed3c58c6f9854",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_happiness_festival.json"
+  },
+  {
+   "id": "hellfest",
+   "name": "Hellfest Open Air",
+   "shortName": "Hellfest",
+   "city": "Clisson",
+   "region": "Pays de la Loire",
+   "country": "FR",
+   "center": [
+    47.097033,
+    -1.266731
+   ],
+   "typicalMonth": "Juni",
+   "edition": {
+    "start": "2027-06-17",
+    "end": "2027-06-20"
+   },
+   "timezone": "Europe/Paris",
+   "quality": "silver",
+   "attribution": "© IGN – BD ORTHO® (Licence Ouverte 2.0, Aufnahmen 2022-06-17 & 2025-05-17)",
+   "sources": [
+    {
+     "name": "IGN Géoplateforme – BD ORTHO® 2021–2023 (20 cm, 2022-06-17)",
+     "license": "Licence Ouverte / Open Licence v2.0 (Etalab)",
+     "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "IGN Géoplateforme – BD ORTHO® aktuell (20 cm, 2025-05-17)",
+     "license": "Licence Ouverte / Open Licence v2.0 (Etalab)",
+     "url": "https://geoservices.ign.fr/bdortho"
+    },
+    {
+     "name": "IGN Géoplateforme – BD TOPO® v3 Gewässerprüfung (WFS)",
+     "license": "Licence Ouverte / Open Licence v2.0 (Etalab)",
+     "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 19,
+   "stageCount": 5,
+   "updatedAt": "2026-12-15",
+   "file": "festival_hellfest.json",
+   "bytes": 6742,
+   "sha256": "641eba8acb253f5b37875d7b42df0986a6143b5d80f957c28c6ffa3b14895319",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_hellfest.json"
+  },
+  {
+   "id": "heroes_freiburg",
+   "name": "Heroes Festival Freiburg",
+   "shortName": "Heroes Freiburg",
+   "city": "Freiburg im Breisgau",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    48.013895,
+    7.83976
+   ],
+   "typicalMonth": "September",
+   "edition": {
+    "start": "2027-09-10",
+    "end": "2027-09-11"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LGL-BW ATKIS DOP20 (Befliegung 2025-08-25)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW DOP20 Bildflugkacheln Aktualität",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildflugkacheln_Aktualitaet?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Standort- & Referenzprüfung Messe Freiburg)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/way/22988861"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_heroes_freiburg.json",
+   "bytes": 2303,
+   "sha256": "fa3f4234ad54c552285b59da9cafc2974e7d5b02460b9ea345b3a834db983377",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_heroes_freiburg.json"
+  },
+  {
+   "id": "ikarus",
+   "name": "Ikarus Festival",
+   "shortName": "Ikarus",
+   "city": "Memmingerberg",
+   "region": "Bayern",
+   "country": "DE",
+   "center": [
+    47.982804,
+    10.233903
+   ],
+   "typicalMonth": "Juni",
+   "edition": {
+    "start": "2027-06-25",
+    "end": "2027-06-27"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0)",
+   "sources": [
+    {
+     "name": "LDBV Bayern – WMS BY DOP20 (Befliegung 2026-05-23, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LDBV Bayern – WMS BY DOP historisch (2022-07-25 / 2025-05-31, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?SERVICE=WMS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 15,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_ikarus.json",
+   "bytes": 5600,
+   "sha256": "6447eb677ef08dd12a43899a333eb1cae69057631a8265065d8aabf922755233",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_ikarus.json"
+  },
+  {
+   "id": "indian_spirit",
+   "name": "Indian Spirit Festival",
+   "shortName": "Indian Spirit",
+   "city": "Eldena",
+   "region": "Mecklenburg-Vorpommern",
+   "country": "DE",
+   "center": [
+    53.270086,
+    11.39457
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-25",
+    "end": "2027-08-30"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GeoBasis-DE/M-V 2026 (CC BY 4.0)",
+   "sources": [
+    {
+     "name": "LAiV M-V – WMS Digitale Orthophotos Sommer (adv_dop_sommer, 2022-08-11)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/adv_dop_sommer?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LAiV M-V – WMS Digitale Orthophotos (adv_dop, 2025-04-27)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/adv_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LAiV M-V – WMS Historische Orthophotos MV (doparchiv_wms, 2017/2020/2022)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/doparchiv_wms?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Lage- und Straßenreferenz)",
+     "license": "ODbL-1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 2,
+   "updatedAt": "2026-12-15",
+   "file": "festival_indian_spirit.json",
+   "bytes": 2943,
+   "sha256": "6f0d06e5648062b2b52c8dc8a9486053438b2485e6353ac27cebcadc39ad19cd",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_indian_spirit.json"
+  },
+  {
+   "id": "juicy_beats",
+   "name": "Juicy Beats Festival",
+   "shortName": "Juicy Beats",
+   "city": "Dortmund",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.495132,
+    7.476639
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-30",
+    "end": "2027-07-31"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW DOP)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW Hist. DOP)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Westfalenpark Dortmund)",
+     "license": "ODbL 1.0",
+     "url": "https://nominatim.openstreetmap.org/search?q=Westfalenpark%2C+Dortmund%2C+Germany&format=json&limit=1"
+    }
+   ],
+   "zoneCount": 5,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_juicy_beats.json",
+   "bytes": 3349,
+   "sha256": "11e976f3df90b73a235ecdec976725a713a1065ea0f96bc249294a431ab4cf9d",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_juicy_beats.json"
+  },
+  {
+   "id": "lollapalooza_berlin",
+   "name": "Lollapalooza Berlin",
+   "shortName": "Lolla Berlin",
+   "city": "Berlin",
+   "region": "Berlin",
+   "country": "DE",
+   "center": [
+    52.514457,
+    13.237687
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-17",
+    "end": "2027-07-18"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Geoportal Berlin / TrueDOP20RGBI (dl-de/zero-2-0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "Geoportal Berlin / TrueDOP20RGBI 2026 (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://gdi.berlin.de/services/wms/oi_dop2026?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Geoportal Berlin / TrueDOP20RGBI Sommer 2025 (Vergleichsbild)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://gdi.berlin.de/services/wms/truedop_2025_sommer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Dauerstrukturen, Gewässer & Kontrollpunkte)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 6,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_lollapalooza_berlin.json",
+   "bytes": 3628,
+   "sha256": "9e0d8dee72027245efc9b161dc627d179c82ce4737095732570d194ded4f16ee",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_lollapalooza_berlin.json"
+  },
+  {
+   "id": "love_music_festival",
+   "name": "Love Music Festival",
+   "shortName": "Love Music",
+   "city": "Magdeburg",
+   "region": "Sachsen-Anhalt",
+   "country": "DE",
+   "center": [
+    52.138448,
+    11.675262
+   ],
+   "typicalMonth": "Juni",
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GeoBasis-DE / LVermGeo ST (2026), dl-de/by-2-0; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LVermGeo Sachsen-Anhalt – DOP20 OpenData WMS (Befliegung 01.05.2026)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://www.geodatenportal.sachsen-anhalt.de/wss/service/ST_LVermGeo_DOP_WMS_OpenData/guest?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LVermGeo Sachsen-Anhalt – Geobasis-Bestand WMS (truedop_kacheln)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodatenportal.sachsen-anhalt.de/ows_lvermgeo_wms_st_geobasis?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Elbauenpark / Großer Cracauer Anger, Parkplätze & Gewässer)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/relation/5184946"
+    }
+   ],
+   "zoneCount": 5,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_love_music_festival.json",
+   "bytes": 3306,
+   "sha256": "7fd65ee1eecab900afe5e7acf635329bc12885da5fce9453f1b7f839117cdcec",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_love_music_festival.json"
+  },
+  {
+   "id": "lowlands",
+   "name": "Lowlands (A Campingflight to Lowlands Paradise)",
+   "shortName": "Lowlands",
+   "city": "Biddinghuizen",
+   "region": "Flevoland",
+   "country": "NL",
+   "center": [
+    52.439125,
+    5.754357
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-20",
+    "end": "2027-08-22"
+   },
+   "timezone": "Europe/Amsterdam",
+   "quality": "silver",
+   "attribution": "© Beeldmateriaal Nederland / PDOK (CC BY 4.0); PDOK Basisregistratie Grootschalige Topografie (BGT, CC0 1.0)",
+   "sources": [
+    {
+     "name": "PDOK / Beeldmateriaal Nederland – Luchtfoto RGB WMS (2024_ortho25 & 2025_ortho25, 25 cm)",
+     "license": "CC BY 4.0 (Beeldmateriaal Nederland / PDOK)",
+     "url": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "PDOK / Kadaster – BGT OGC API Features (Gewässer, Wege, Parkplätze, Gebäude)",
+     "license": "CC0 1.0",
+     "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/"
+    },
+    {
+     "name": "Beeldmateriaal Nederland – Metadatenportal & Beeldmiddenoverzicht (Flugdatum 2024-08-12)",
+     "license": "CC BY 4.0",
+     "url": "https://www.beeldmateriaal.nl/"
+    },
+    {
+     "name": "Lowlands – Offizielle Website (Ausgabentermin 2027: 20.–22.08.2027)",
+     "license": "Öffentliche Termininformation",
+     "url": "https://lowlands.nl/"
+    },
+    {
+     "name": "Wikipedia – Lowlands (festival) (Historische Ausgabentermine 2016–2026)",
+     "license": "CC BY-SA 4.0",
+     "url": "https://en.wikipedia.org/wiki/Lowlands_(festival)"
+    }
+   ],
+   "zoneCount": 26,
+   "stageCount": 6,
+   "updatedAt": "2026-12-15",
+   "file": "festival_lowlands.json",
+   "bytes": 8358,
+   "sha256": "fdd6ab0cf3ad14c95fa0693b6e59fdea775a11bdb46df721cfb46ff457a9ae4b",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_lowlands.json"
+  },
+  {
+   "id": "mediaval",
+   "name": "Festival-Mediaval",
+   "shortName": "Mediaval",
+   "city": "Selb",
+   "region": "Bayern",
+   "country": "DE",
+   "center": [
+    50.165861,
+    12.125015
+   ],
+   "typicalMonth": "September",
+   "edition": {
+    "start": "2027-09-10",
+    "end": "2027-09-12"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0); ergänzend OpenStreetMap-Mitwirkende (ODbL 1.0)",
+   "sources": [
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – DOP20 (2025-06-22)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bayerische Vermessungsverwaltung (LDBV) – Historische DOP (2021-06-17, 2017-08-30)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Goldberg, Parkplatz am Goldberg, WC-Anlage, Gewässer)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/way/223877100"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_mediaval.json",
+   "bytes": 2484,
+   "sha256": "6ad0dd9dcf99660b0830908d9392ad1d9fd1719b6dd545baa3a9df8d646c25a7",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_mediaval.json"
+  },
+  {
+   "id": "ms_dockville",
+   "name": "MS Dockville",
+   "shortName": "MS Dockville",
+   "city": "Hamburg-Wilhelmsburg",
+   "region": "Hamburg",
+   "country": "DE",
+   "center": [
+    53.504382,
+    9.977542
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-20",
+    "end": "2027-08-21"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV), dl-de/by-2-0; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LGV Hamburg – WMS DOP Zeitreihe belaubt (2016-08-31, 2024-05-08)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.hamburg.de/wms_dop_zeitreihe_belaubt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGV Hamburg – WMS DOP Zeitreihe unbelaubt (2026-03-18/19)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.hamburg.de/wms_dop_zeitreihe_unbelaubt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGV Hamburg – AdV-Metadaten DOP belaubt (Befliegungsdaten)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://daten-hamburg.de/opendata/fernerkundung_luftbilder/dop_belaubt/DOP_belaubt_AdV-Metadaten_Hamburg.zip"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Standort- & Referenzprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_ms_dockville.json",
+   "bytes": 2651,
+   "sha256": "cc32cdbadae2a1fd3b66358f6b635428d8105c3f8890aac48ff25a63a9b8c674",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_ms_dockville.json"
+  },
+  {
+   "id": "nibirii",
+   "name": "Nibirii Festival",
+   "shortName": "Nibirii",
+   "city": "Düren",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    50.803321,
+    6.445579
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-27",
+    "end": "2027-08-29"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Geobasis NRW – Historische Digitale Orthophotos (WMS nw_hist_dop_2023, 06.09.2023)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Geobasis NRW – Digitale Orthophotos (WMS nw_dop_rgb & nw_dop_nir, 08.03.2025)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 9,
+   "stageCount": 2,
+   "updatedAt": "2026-12-15",
+   "file": "festival_nibirii.json",
+   "bytes": 3785,
+   "sha256": "350b37d5af37859a2db56d9e1e855197b5673f75a14aaf3d89f1bc7832a9f1f4",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_nibirii.json"
+  },
+  {
+   "id": "obstwiesenfestival",
+   "name": "Obstwiesenfestival",
+   "shortName": "Obstwiesen",
+   "city": "Dornstadt",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    48.454332,
+    9.952233
+   ],
+   "typicalMonth": "August",
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de; © OpenStreetMap-Mitwirkende (ODbL 1.0)",
+   "sources": [
+    {
+     "name": "LGL-BW HIST DOP20 2020-2029 (Layer 2022, 13.08.2022, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2020-2029?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS DOP20 Farbe (10.08.2025, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS DOP20 Bildfluglose & Bildflugkacheln",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildfluglose?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Wege, Gewässer, Referenzpunkte)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 1,
+   "updatedAt": "2026-12-15",
+   "file": "festival_obstwiesenfestival.json",
+   "bytes": 2387,
+   "sha256": "da9d6bea675ca16aed1449a482a55a021177ae6cd1a5eee1eaac07df459e5bf0",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_obstwiesenfestival.json"
+  },
+  {
+   "id": "open_beatz",
+   "name": "Open Beatz Festival",
+   "shortName": "Open Beatz",
+   "city": "Herzogenaurach",
+   "region": "Bayern",
+   "country": "DE",
+   "center": [
+    49.535708,
+    10.83254
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-23",
+    "end": "2027-07-25"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0)",
+   "sources": [
+    {
+     "name": "LDBV Bayern – WMS BY DOP20 (by_dop20c, 20 cm, 2025-05-10)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LDBV Bayern – WMS Historische DOP (2011–2023, Zeitreihenabgleich)",
+     "license": "CC BY 4.0",
+     "url": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Gewässer-, Straßen-, Gebäude- & Passpunktprüfung)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_open_beatz.json",
+   "bytes": 2264,
+   "sha256": "636a06b5e51b123eade63b33d123bd644dfc3941aef471c13d420d8ff256911a",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_open_beatz.json"
+  },
+  {
+   "id": "open_flair",
+   "name": "Open Flair Festival",
+   "shortName": "Open Flair",
+   "city": "Eschwege",
+   "region": "Hessen",
+   "country": "DE",
+   "center": [
+    51.189289,
+    10.060695
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-04",
+    "end": "2027-08-08"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "HVBG Hessen (ohne Nutzungsbeschränkung nach § 24 HVGG; Zonen abgeleitet/bearbeitet aus DOP20, 2024-08-06)",
+   "sources": [
+    {
+     "name": "HVBG Hessen – WMS HE DOP (TrueDOP20 RGB, 2024-08-06)",
+     "license": "Freie Nutzung (§ 24 HVGG / DL-DE-Zero-2.0)",
+     "url": "https://www.gds-srv.hessen.de/cgi-bin/lika-services/ogc-free-images.ows?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Open Flair Festival (Termine 2027)",
+     "license": "Öffentliche Terminangabe",
+     "url": "https://www.open-flair.de/"
+    },
+    {
+     "name": "Wikipedia – Open Flair (Termine 2024–2027)",
+     "license": "CC BY-SA 4.0",
+     "url": "https://de.wikipedia.org/wiki/Open_Flair"
+    }
+   ],
+   "zoneCount": 21,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_open_flair.json",
+   "bytes": 6734,
+   "sha256": "d24b58b4401f41134b22b523cfa250ee483574dc7920ec8344cec636ab0166b5",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_open_flair.json"
+  },
+  {
+   "id": "pangea",
+   "name": "About You Pangea Festival",
+   "shortName": "Pangea",
+   "city": "Ribnitz-Damgarten",
+   "region": "Mecklenburg-Vorpommern",
+   "country": "DE",
+   "center": [
+    54.26294,
+    12.435597
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-05",
+    "end": "2027-08-08"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GeoBasis-DE/M-V 2026 (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LAiV M-V – WMS Digitale Orthophotos (adv_dop, 2024-05-02, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/adv_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LAiV M-V – WMS Digitale Orthophotos Sommer (adv_dop_sommer, 2021-06-17, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/adv_dop_sommer?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LAiV M-V – WMS Historische Orthophotos (doparchiv_wms, 2014/2016/2019)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geodaten-mv.de/dienste/doparchiv_wms?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap – Flugplatz Pütnitz (Hallen, Potsdamer Platz, Startbahn, Küste)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/node/471063769"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_pangea.json",
+   "bytes": 3048,
+   "sha256": "b874fb1356c1b074d14846b48d9c7d8fecf910d162fb522a9cf5907c3310a3a6",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_pangea.json"
+  },
+  {
+   "id": "polandrock",
+   "name": "Pol'and'Rock Festival",
+   "shortName": "Pol'and'Rock",
+   "city": "Czaplinek (Broczyno)",
+   "region": "Westpommern",
+   "country": "PL",
+   "center": [
+    53.518655,
+    16.284651
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-07-29",
+    "end": "2027-07-31"
+   },
+   "timezone": "Europe/Warsaw",
+   "quality": "bronze",
+   "attribution": "© Główny Urząd Geodezji i Kartografii (GUGiK), geoportal.gov.pl",
+   "sources": [
+    {
+     "name": "GUGiK Ortofotomapy archiwalne (StandardResolutionTime, 25 cm)",
+     "license": "Polnisches Geodäsiegesetz (offene Geodaten seit 2020, Ableitung frei)",
+     "url": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolutionTime?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "GUGiK Ortofotomapa StandardResolution (25 cm, Referenz 2025)",
+     "license": "Polnisches Geodäsiegesetz (offene Geodaten seit 2020, Ableitung frei)",
+     "url": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "GUGiK WFS Skorowidze Ortofotomapy (Befliegungsmetadaten)",
+     "license": "Polnisches Geodäsiegesetz (offene Geodaten seit 2020, Ableitung frei)",
+     "url": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WFS/Skorowidze?SERVICE=WFS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 15,
+   "stageCount": 2,
+   "updatedAt": "2026-12-15",
+   "file": "festival_polandrock.json",
+   "bytes": 5455,
+   "sha256": "425408ff241c5566b2d84d47c0e02cbd8a4e9cc1771e5180df897c1b5c7e2b47",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_polandrock.json"
+  },
+  {
+   "id": "pollerwiesen",
+   "name": "PollerWiesen Festival",
+   "shortName": "PollerWiesen",
+   "city": "Dortmund",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.519584,
+    7.402041
+   ],
+   "typicalMonth": "Mai",
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Geobasis NRW – WMS NW DOP (aktuell, 10 cm, Befliegung 2025-03-07)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Geobasis NRW – WMS NW HIST DOP (historisch, 10 cm, Befliegung 2023-06-04)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap / Nominatim (Revierpark Wischlingen & Objektgrenzen)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/way/25422214"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_pollerwiesen.json",
+   "bytes": 2747,
+   "sha256": "a4b06cd130839ee9ef870608ee4dc9711125191dedad0efccefb74fcabb9f9a4",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_pollerwiesen.json"
+  },
+  {
+   "id": "pukkelpop",
+   "name": "Pukkelpop",
+   "shortName": "Pukkelpop",
+   "city": "Hasselt (Kiewit)",
+   "region": "Flandern",
+   "country": "BE",
+   "center": [
+    50.959275,
+    5.356249
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-19",
+    "end": "2027-08-22"
+   },
+   "timezone": "Europe/Brussels",
+   "quality": "silver",
+   "attribution": "Bron: Luchtopnamen Digitaal Vlaanderen (Agentschap Digitaal Vlaanderen, Orthofotomozaïek Vlaanderen, Modellicentie voor gratis hergebruik v1.0)",
+   "sources": [
+    {
+     "name": "Agentschap Digitaal Vlaanderen – Orthofotomozaïek zomeropnamen 2024 (OMZ)",
+     "license": "Modellicentie voor gratis hergebruik v1.0",
+     "url": "https://geo.api.vlaanderen.be/OMZ/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Agentschap Digitaal Vlaanderen – Orthofotomozaïek winteropnamen (OMWRGBMRVL)",
+     "license": "Modellicentie voor gratis hergebruik v1.0",
+     "url": "https://geo.api.vlaanderen.be/OMWRGBMRVL/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Standort- & Passpunkt-Verifikation)",
+     "license": "ODbL-1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 20,
+   "stageCount": 7,
+   "updatedAt": "2026-12-15",
+   "file": "festival_pukkelpop.json",
+   "bytes": 6446,
+   "sha256": "50099c8658af91b7efb472ae0f1baf6d78b154636fa9cfa1ec93c0133a94410b",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_pukkelpop.json"
+  },
+  {
+   "id": "rock_werchter",
+   "name": "Rock Werchter",
+   "shortName": "Rock Werchter",
+   "city": "Werchter",
+   "region": "Flandern",
+   "country": "BE",
+   "center": [
+    50.967371,
+    4.685715
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-01",
+    "end": "2027-07-04"
+   },
+   "timezone": "Europe/Brussels",
+   "quality": "silver",
+   "attribution": "Bron: Agentschap Digitaal Vlaanderen (Orthofotomozaïek Vlaanderen, OMZ 2015/2018 & OMW 2026; Modellicentie voor gratis hergebruik v1.0)",
+   "sources": [
+    {
+     "name": "Agentschap Digitaal Vlaanderen – Orthofotomozaïek zomeropnamen (OMZ 2015-07-01 & 2018-06-29)",
+     "license": "Modellicentie voor gratis hergebruik v1.0",
+     "url": "https://geo.api.vlaanderen.be/OMZ/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Agentschap Digitaal Vlaanderen – Orthofotomozaïek winteropnamen (OMWRGBMRVL 2026-03-02)",
+     "license": "Modellicentie voor gratis hergebruik v1.0",
+     "url": "https://geo.api.vlaanderen.be/OMWRGBMRVL/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Kontrollpunkte & Standortanker)",
+     "license": "ODbL 1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    },
+    {
+     "name": "Rock Werchter (Ausgabentermine 2026/2027)",
+     "license": "Öffentliche Termininformation",
+     "url": "https://www.rockwerchter.be/"
+    },
+    {
+     "name": "Wikipedia – Rock Werchter (historische Ausgabentermine 2009–2025)",
+     "license": "CC BY-SA 4.0",
+     "url": "https://en.wikipedia.org/wiki/Rock_Werchter"
+    }
+   ],
+   "zoneCount": 18,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_rock_werchter.json",
+   "bytes": 6776,
+   "sha256": "6ac62ce912707ad1b8a58c2987dc2fe4e4c110648b8e10ffac3fef6b57e1a6d3",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rock_werchter.json"
+  },
+  {
+   "id": "rockharz",
+   "name": "Rockharz Open Air",
+   "shortName": "Rockharz",
+   "city": "Ballenstedt",
+   "region": "Sachsen-Anhalt",
+   "country": "DE",
+   "center": [
+    51.742981,
+    11.227876
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-07",
+    "end": "2027-07-10"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GeoBasis-DE / LVermGeo ST (2026), dl-de/by-2-0; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LVermGeo Sachsen-Anhalt – DOP20 OpenData WMS (Befliegung 29.05.2026)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://www.geodatenportal.sachsen-anhalt.de/wss/service/ST_LVermGeo_DOP_WMS_OpenData/guest?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LVermGeo Sachsen-Anhalt – Geobasis-Bestand WMS (truedop_kacheln)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodatenportal.sachsen-anhalt.de/ows_lvermgeo_wms_st_geobasis?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Flugplatz Ballenstedt-Quedlinburg, Zufahrten & Gewässer)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/way/119170895"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_rockharz.json",
+   "bytes": 2344,
+   "sha256": "612c56273b1f58f935f05543a9f66a483be5b5ba01868ea9ffb2865f663db9e0",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rockharz.json"
+  },
+  {
+   "id": "roskilde",
+   "name": "Roskilde Festival",
+   "shortName": "Roskilde",
+   "city": "Roskilde",
+   "region": "Seeland",
+   "country": "DK",
+   "center": [
+    55.620756,
+    12.07835
+   ],
+   "typicalMonth": "Juni/Juli",
+   "edition": {
+    "start": "2027-06-26",
+    "end": "2027-07-03"
+   },
+   "timezone": "Europe/Copenhagen",
+   "quality": "bronze",
+   "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+   "sources": [
+    {
+     "name": "OpenStreetMap (Roskilde Dyrskueplads, way/1283217639)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/way/1283217639"
+    },
+    {
+     "name": "OpenStreetMap (Roskilde Festivalplads St., relation/11629149)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/relation/11629149"
+    },
+    {
+     "name": "Roskilde Festival (Termine 2027)",
+     "license": "Öffentliche Textangabe",
+     "url": "https://www.roskilde-festival.dk/en"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_roskilde.json",
+   "bytes": 2493,
+   "sha256": "b94e9e7eebe5882d6f9319d19803af375950a7d17fce6ebbcbf05b22cc605673",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_roskilde.json"
+  },
+  {
+   "id": "rudolstadt_festival",
+   "name": "Rudolstadt-Festival",
+   "shortName": "Rudolstadt",
+   "city": "Rudolstadt",
+   "region": "Thüringen",
+   "country": "DE",
+   "center": [
+    50.716741,
+    11.340016
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-01",
+    "end": "2027-07-04"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GDI-Th (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "TLBG Thüringen – WMS Digitale Orthophotos (DOP20, 07.03.2025)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geoproxy.geoportal-th.de/geoproxy/services/DOP?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Park-, Schloss-, Parkplatz- und Gewässergeometrien)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+     "name": "Rudolstadt-Festival – Offizielle Terminangabe (01.–04.07.2027)",
+     "license": "Faktenangabe",
+     "url": "https://www.rudolstadt-festival.de/"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_rudolstadt_festival.json",
+   "bytes": 2807,
+   "sha256": "8b86dfadeaf184a9b843ba10d929d7d48099c8ab8008ec4529bb2bf435170d97",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_rudolstadt_festival.json"
+  },
+  {
+   "id": "ruhr_in_love",
+   "name": "Ruhr-in-Love",
+   "shortName": "Ruhr-in-Love",
+   "city": "Oberhausen",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.501092,
+    6.874387
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-03",
+    "end": "2027-07-03"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW DOP)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW Hist. DOP)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (OLGA-Park Oberhausen)",
+     "license": "ODbL 1.0",
+     "url": "https://nominatim.openstreetmap.org/search?q=OLGA-Park%2C+Oberhausen%2C+Germany&format=json&limit=1"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_ruhr_in_love.json",
+   "bytes": 2215,
+   "sha256": "fa307601c1a40a5ef61b9c8da04af672e171b52317d55ab39931bed69ca074f6",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_ruhr_in_love.json"
+  },
+  {
+   "id": "san_hejmo",
+   "name": "San Hejmo Festival",
+   "shortName": "San Hejmo",
+   "city": "Weeze",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.607168,
+    6.12188
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-13",
+    "end": "2027-08-14"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Geobasis NRW – WMS NW DOP (nw_dop_rgb, 10 cm, 2024-06-07)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Geobasis NRW – WMS NW HIST DOP (2012–2022, Zeitreihenkontrolle)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Dauerstrukturen, Gewässer- & Fixpunktprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 2,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_san_hejmo.json",
+   "bytes": 2419,
+   "sha256": "94aeeb488c8cc977f0319e8f3b71918687a34aa3208eeab3720c5b719fd5afa2",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_san_hejmo.json"
+  },
+  {
+   "id": "sea_you",
+   "name": "Sea You Festival",
+   "shortName": "Sea You",
+   "city": "Freiburg im Breisgau",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    48.067766,
+    7.813398
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-16",
+    "end": "2027-07-18"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de",
+   "sources": [
+    {
+     "name": "LGL-BW ATKIS DOP20 (2025-08-14, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW HIST DOP20 (2015–2023, Zeitreihenabgleich)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2020-2029?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW DOP20 Aktualität & Bildfluglose (Metadaten)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildflugkacheln_Aktualitaet?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Gewässer-, Camping- & Passpunktprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 7,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_sea_you.json",
+   "bytes": 4078,
+   "sha256": "40994e8ce83b2f75554564cf2daad99ff42cb954c01b9a1a5df4f39cbfe94aa2",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_sea_you.json"
+  },
+  {
+   "id": "sonnemondsterne",
+   "name": "SonneMondSterne",
+   "shortName": "SMS",
+   "city": "Saalburg-Ebersdorf",
+   "region": "Thüringen",
+   "country": "DE",
+   "center": [
+    50.509114,
+    11.722789
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-06",
+    "end": "2027-08-08"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GDI-Th (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "TLBG Thüringen – WMS Digitale Orthophotos (DOP 20 cm, 2025-04-20)",
+     "license": "CC BY 4.0",
+     "url": "https://www.geoproxy.geoportal-th.de/geoproxy/services/DOP?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Uferlinie Bleilochtalsperre, Wege & Standortprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "zoneCount": 2,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_sonnemondsterne.json",
+   "bytes": 1997,
+   "sha256": "c6c506297a0d187e7bb47c00c25a92a5ee7d9a86946c62b62a61c7ba7bc481d9",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_sonnemondsterne.json"
+  },
+  {
+   "id": "sputnik_spring_break",
+   "name": "Sputnik Spring Break",
+   "shortName": "Spring Break",
+   "city": "Muldestausee (Pouch)",
+   "region": "Sachsen-Anhalt",
+   "country": "DE",
+   "center": [
+    51.625634,
+    12.374192
+   ],
+   "typicalMonth": "Mai",
+   "edition": {
+    "start": "2027-05-14",
+    "end": "2027-05-17"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "© GeoBasis-DE / LVermGeo ST (2026), dl-de/by-2-0; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LVermGeo Sachsen-Anhalt – WMS Digitale Orthophotos (TrueDOP20, 20 cm, 2026-06-24)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://www.geodatenportal.sachsen-anhalt.de/wss/service/ST_LVermGeo_DOP_WMS_OpenData/guest?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LVermGeo Sachsen-Anhalt – WMS Geobasisdaten-Übersichten (truedop_kacheln)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodatenportal.sachsen-anhalt.de/ows_lvermgeo_wms_st_geobasis?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Uferlinie Großer Goitzschesee, Teich, Wege & Passpunkte)",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "zoneCount": 2,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_sputnik_spring_break.json",
+   "bytes": 2303,
+   "sha256": "ab62c3f64e3d828c36ee86058b712e07f40048921a9c1e234fa0f7b6fc406037",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_sputnik_spring_break.json"
+  },
+  {
+   "id": "stagecoach",
+   "name": "Stagecoach Festival",
+   "shortName": "Stagecoach",
+   "city": "Indio",
+   "region": "Kalifornien",
+   "country": "US",
+   "center": [
+    33.681802,
+    -116.23835
+   ],
+   "typicalMonth": "April",
+   "edition": {
+    "start": "2027-04-23",
+    "end": "2027-04-25"
+   },
+   "timezone": "America/Los_Angeles",
+   "quality": "bronze",
+   "attribution": "USGS / USDA NAIP (Public Domain; Quellenangabe empfohlen) — USGS, USDA, The National Map: Orthoimagery (2022-04-15); © OpenStreetMap-Mitwirkende (ODbL 1.0)",
+   "sources": [
+    {
+     "name": "USGS / USDA NAIP Plus Orthoimagery (The National Map, 2022-04-15)",
+     "license": "Public Domain (17 U.S.C. § 105)",
+     "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer"
+    },
+    {
+     "name": "OpenStreetMap / Nominatim (Geländelage & Kontrollpunkte)",
+     "license": "ODbL 1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    },
+    {
+     "name": "Stagecoach Festival (Offizielle Ausgabentermine)",
+     "license": "Öffentliche Termininformation",
+     "url": "https://www.stagecoachfestival.com/"
+    },
+    {
+     "name": "Wikipedia – Stagecoach Festival (Historische Ausgabentermine)",
+     "license": "CC BY-SA 4.0",
+     "url": "https://en.wikipedia.org/wiki/Stagecoach_Festival"
+    }
+   ],
+   "zoneCount": 5,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_stagecoach.json",
+   "bytes": 2874,
+   "sha256": "133876298d0e57eab2778a7e0056083f69bcfcb03132035ced867c8526e5156a",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_stagecoach.json"
+  },
+  {
+   "id": "summerjam",
+   "name": "Summerjam Festival",
+   "shortName": "Summerjam",
+   "city": "Köln",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.021936,
+    6.927468
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-02",
+    "end": "2027-07-04"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Geobasis NRW – Historische Digitale Orthophotos (WMS nw_hist_dop_2013, 08.07.2013)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Geobasis NRW – Digitale Orthophotos (WMS nw_dop_rgb, 2025)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 14,
+   "stageCount": 1,
+   "updatedAt": "2026-12-15",
+   "file": "festival_summerjam.json",
+   "bytes": 5285,
+   "sha256": "33f0c47a94b75f54b37c56b7811fa58f84a72291ed78f2d1b23718818e522bc9",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_summerjam.json"
+  },
+  {
+   "id": "tante_mia_tanzt",
+   "name": "Tante Mia tanzt",
+   "shortName": "Tante Mia",
+   "city": "Vechta",
+   "region": "Niedersachsen",
+   "country": "DE",
+   "center": [
+    52.747937,
+    8.295942
+   ],
+   "typicalMonth": "Mai",
+   "edition": {
+    "start": "2027-05-06",
+    "end": "2027-05-06"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGLN (2026) Creative Commons Namensnennung – 4.0 International (CC BY 4.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LGLN Niedersachsen – WMS NI DOP20 (2025-03-08, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://opendata.lgln.niedersachsen.de/doorman/noauth/dop_wms?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGLN Niedersachsen – WMS NI DOP20-Historisch (2023-05-31, 20 cm)",
+     "license": "CC BY 4.0",
+     "url": "https://opendata.lgln.niedersachsen.de/doorman/noauth/doph_wms?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Stoppelmarktgelände, Infrastruktur & Gewässerprüfung)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/way/734270182"
+    }
+   ],
+   "zoneCount": 3,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_tante_mia_tanzt.json",
+   "bytes": 2311,
+   "sha256": "7625dda768f778c15e5e29234896b394b24a08459a65264c3e1ab15da1f5fc60",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_tante_mia_tanzt.json"
+  },
+  {
+   "id": "tomorrowland",
+   "name": "Tomorrowland",
+   "shortName": "Tomorrowland",
+   "city": "Boom",
+   "region": "Flandern",
+   "country": "BE",
+   "center": [
+    51.090489,
+    4.38316
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-16",
+    "end": "2027-07-25"
+   },
+   "timezone": "Europe/Brussels",
+   "quality": "silver",
+   "attribution": "Bron: Agentschap Digitaal Vlaanderen (Orthofotomozaïek Vlaanderen 2012/2024/2026, Modellicentie voor Gratis Hergebruik v1.0)",
+   "sources": [
+    {
+     "name": "Agentschap Digitaal Vlaanderen – Orthofotomozaïek zomeropnamen (OMZ 2012/2024)",
+     "license": "Modellicentie voor Gratis Hergebruik v1.0",
+     "url": "https://geo.api.vlaanderen.be/OMZ/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Agentschap Digitaal Vlaanderen – Orthofotomozaïek winteropnamen (OMWRGBMRVL 2026)",
+     "license": "Modellicentie voor Gratis Hergebruik v1.0",
+     "url": "https://geo.api.vlaanderen.be/OMWRGBMRVL/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 17,
+   "stageCount": 6,
+   "updatedAt": "2026-12-15",
+   "file": "festival_tomorrowland.json",
+   "bytes": 6204,
+   "sha256": "6d2d1ada48a567bb4f07d154d5e6a98b2cd9a1c3f17a47cdfaafcc5ee8732a53",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_tomorrowland.json"
+  },
+  {
+   "id": "traumzeit",
+   "name": "Traumzeit-Festival",
+   "shortName": "Traumzeit",
+   "city": "Duisburg",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.480613,
+    6.781629
+   ],
+   "typicalMonth": "Juni",
+   "edition": {
+    "start": "2027-06-18",
+    "end": "2027-06-20"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW DOP, Bildflug 2024-05-14, 10 cm)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Bezirksregierung Köln – Geobasis NRW (WMS NW HIST DOP, Bildflug 2022-07-19, 10 cm)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Dauerstrukturen, Parkplätze, Gewässer)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/relation/9487766"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_traumzeit.json",
+   "bytes": 2679,
+   "sha256": "95b6c2043986ab2921ca61716a1b577613fe7600f99d887b0502459c6042483f",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_traumzeit.json"
+  },
+  {
+   "id": "vainstream",
+   "name": "Vainstream Rockfest",
+   "shortName": "Vainstream",
+   "city": "Münster",
+   "region": "Nordrhein-Westfalen",
+   "country": "DE",
+   "center": [
+    51.94579,
+    7.638503
+   ],
+   "typicalMonth": "Juni",
+   "edition": {
+    "start": "2027-06-25",
+    "end": "2027-06-26"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "Land NRW (2026), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0)",
+   "sources": [
+    {
+     "name": "Geobasis NRW – Historische Digitale Orthophotos (WMS nw_hist_dop_2024, 25.06.2024, 10 cm)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_hist_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "Geobasis NRW – Digitale Orthophotos (WMS nw_dop_rgb & nw_dop_nir, 27.02.2026, 10 cm)",
+     "license": "DL-DE-Zero-2.0",
+     "url": "https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities"
+    }
+   ],
+   "zoneCount": 11,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_vainstream.json",
+   "bytes": 3988,
+   "sha256": "22016eae2771bd5ae032e88e1e380a698d217bd57c09e772767a4ae3f727ee54",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_vainstream.json"
+  },
+  {
+   "id": "vieilles_charrues",
+   "name": "Festival des Vieilles Charrues",
+   "shortName": "Vieilles Charrues",
+   "city": "Carhaix-Plouguer",
+   "region": "Bretagne",
+   "country": "FR",
+   "center": [
+    48.271262,
+    -3.55891
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-15",
+    "end": "2027-07-18"
+   },
+   "timezone": "Europe/Paris",
+   "quality": "bronze",
+   "attribution": "© IGN – BD ORTHO® (Licence Ouverte 2.0); © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "IGN – Géoplateforme BD ORTHO® (20 cm, 2024-09-14)",
+     "license": "Licence Ouverte 2.0 (Etalab)",
+     "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap-Mitwirkende (Referenzdaten Kerampuilh)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 6,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_vieilles_charrues.json",
+   "bytes": 2813,
+   "sha256": "b94fa0c0d9bb6787a669af5d4d6ba31222b481072f3ede5e726c8cca43298b84",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_vieilles_charrues.json"
+  },
+  {
+   "id": "wave_gotik_treffen",
+   "name": "Wave-Gotik-Treffen",
+   "shortName": "WGT",
+   "city": "Leipzig",
+   "region": "Sachsen",
+   "country": "DE",
+   "center": [
+    51.283729,
+    12.391754
+   ],
+   "typicalMonth": "Mai",
+   "edition": {
+    "start": "2027-05-14",
+    "end": "2027-05-17"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "silver",
+   "attribution": "© Landesamt für Geobasisinformation Sachsen (GeoSN), 2026, dl-de/by-2-0 (https://www.govdata.de/dl-de/by-2-0)",
+   "sources": [
+    {
+     "name": "GeoSN Historische DOP 2023-2024 (Bildflug Leipzig 28.05.2023, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.sachsen.de/wms_geosn_dop_2023_2024/guest?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "GeoSN Aktuelle DOP20 RGB (Referenzbildflug Leipzig 09./10.03.2025, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.sachsen.de/wms_geosn_dop-rgb/guest?SERVICE=WMS&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "GeoSN Bildflugübersicht (Befliegungsdaten Sachsen ab 1995)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.sachsen.de/ags-relay/ArcGISServer/guest/arcgis/rest/services/geosn/rest_geosn_bilflueber/MapServer"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Standort- & Referenzprüfung)",
+     "license": "ODbL-1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 10,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_wave_gotik_treffen.json",
+   "bytes": 4534,
+   "sha256": "e80a02f08b69fcc9cbed3c4f1e01b371fffbf751c72103d3f203941020fefc63",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_wave_gotik_treffen.json"
+  },
+  {
+   "id": "world_club_dome",
+   "name": "BigCityBeats World Club Dome",
+   "shortName": "World Club Dome",
+   "city": "Frankfurt am Main",
+   "region": "Hessen",
+   "country": "DE",
+   "center": [
+    50.068616,
+    8.645468
+   ],
+   "typicalMonth": "Juni",
+   "edition": {
+    "start": "2027-06-04",
+    "end": "2027-06-06"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "HVBG Hessen (ohne Nutzungsbeschränkung nach § 24 HVGG) – Zonenpolygone aus TrueDOP20 (19.08.2025) abgeleitet (§ 18 HVGG)",
+   "sources": [
+    {
+     "name": "HVBG Hessen – WMS HE DOP (he_dop20_rgb, 20 cm, 2025-08-19)",
+     "license": "Freie Nutzung (§ 24 HVGG / DL-DE-Zero-2.0)",
+     "url": "https://www.gds-srv.hessen.de/cgi-bin/lika-services/ogc-free-images.ows?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Standort- & Referenzprüfung)",
+     "license": "ODbL 1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 5,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_world_club_dome.json",
+   "bytes": 3186,
+   "sha256": "834d06497c7cbd53de13f8531b80eff46cedf4c2ed89286e83b751a06022f1b7",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_world_club_dome.json"
+  },
+  {
+   "id": "wutzrock",
+   "name": "Wutzrock Festival",
+   "shortName": "Wutzrock",
+   "city": "Hamburg-Bergedorf",
+   "region": "Hamburg",
+   "country": "DE",
+   "center": [
+    53.483085,
+    10.112957
+   ],
+   "typicalMonth": "August",
+   "edition": {
+    "start": "2027-08-06",
+    "end": "2027-08-08"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV), dl-de/by-2-0; © OpenStreetMap-Mitwirkende (ODbL)",
+   "sources": [
+    {
+     "name": "LGV Hamburg – WMS DOP Zeitreihe belaubt (2024 True-DOP, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.hamburg.de/wms_dop_zeitreihe_belaubt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGV Hamburg – WMS DOP Zeitreihe unbelaubt (2026 True-DOP, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://geodienste.hamburg.de/wms_dop_zeitreihe_unbelaubt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap (Festwiese Way 279317723 & Infrastruktur Eichbaumsee)",
+     "license": "ODbL 1.0",
+     "url": "https://www.openstreetmap.org/way/279317723"
+    }
+   ],
+   "zoneCount": 4,
+   "stageCount": 0,
+   "updatedAt": "2026-12-15",
+   "file": "festival_wutzrock.json",
+   "bytes": 2195,
+   "sha256": "8aa48226a91b9397542b03b9b32f2a6de18763932d382a78d911a30c148d0b7b",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_wutzrock.json"
+  },
+  {
+   "id": "zmf_freiburg",
+   "name": "Zelt-Musik-Festival (ZMF)",
+   "shortName": "ZMF Freiburg",
+   "city": "Freiburg im Breisgau",
+   "region": "Baden-Württemberg",
+   "country": "DE",
+   "center": [
+    48.009013,
+    7.780059
+   ],
+   "typicalMonth": "Juli",
+   "edition": {
+    "start": "2027-07-14",
+    "end": "2027-08-01"
+   },
+   "timezone": "Europe/Berlin",
+   "quality": "bronze",
+   "attribution": "LGL-BW (2026) Datenlizenz Deutschland – Namensnennung – Version 2.0, www.lgl-bw.de",
+   "sources": [
+    {
+     "name": "LGL-BW HIST Digitale Orthophotos 2010–2019 (Layer 2015 & 2012, 20 cm)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2010-2019?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS Digitale Orthophotos 20 cm Farbe (2025-08-25)",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_C?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "LGL-BW ATKIS DOP 20 Bildflugkacheln Aktualität",
+     "license": "DL-DE-BY-2.0",
+     "url": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ATKIS_DOP_20_Bildflugkacheln_Aktualitaet?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    {
+     "name": "OpenStreetMap Nominatim (Referenzpunkte & Parkplatz-Abgleich)",
+     "license": "ODbL-1.0",
+     "url": "https://nominatim.openstreetmap.org/"
+    }
+   ],
+   "zoneCount": 7,
+   "stageCount": 3,
+   "updatedAt": "2026-12-15",
+   "file": "festival_zmf_freiburg.json",
+   "bytes": 3819,
+   "sha256": "8396139f96fa55f085d79182b320b209d951aac85e87c1312f84d08040723e54",
+   "url": "https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/festival_zmf_freiburg.json"
   }
  ]
 }
