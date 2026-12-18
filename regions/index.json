@@ -565,9 +565,9 @@
       "continent": "EU",
       "adm1Count": 16,
       "adm2Count": 38,
-      "adm1Label": "Länder",
-      "adm2Label": "Government District",
-      "bytes": 268808,
+      "adm1Label": "Bundesländer",
+      "adm2Label": "Regierungsbezirke",
+      "bytes": 268812,
       "file": "de.json"
     },
     {
