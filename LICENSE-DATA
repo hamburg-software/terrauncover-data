@@ -18,6 +18,7 @@ Quellen der Inhalte:
 
 - `tunnels/*.json` — abgeleitet aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL 1.0).
 - `rail/*.json` — abgeleitet aus OpenStreetMap / Geofabrik-Extrakten (© OpenStreetMap-Mitwirkende, ODbL 1.0).
+- `regions/*.json` — Verwaltungsgrenzen (Admin-1 / Admin-2) abgeleitet aus geoBoundaries (`gbOpen`, CC BY 4.0 / ODbL / Public Domain / jeweilige Open-Data-Lizenz pro Land).
 - `festivals/*.json` — eigene Erhebung (Layouts, Bühnen, Campgrounds, Zonen).
 
 Die Skripte und Workflows (`.github/`, `tools/`) stehen unter der MIT-Lizenz, siehe LICENSE.

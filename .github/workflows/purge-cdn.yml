@@ -41,9 +41,9 @@ jobs:
         run: |
           : > changed-paths.txt
           if [ "$EVENT_NAME" = "push" ] && [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
-            git diff --name-only --diff-filter=ACMR "$BEFORE_SHA" "$AFTER_SHA" -- festivals tunnels rail > changed-paths.txt || true
+            git diff --name-only --diff-filter=ACMR "$BEFORE_SHA" "$AFTER_SHA" -- festivals tunnels rail regions > changed-paths.txt || true
           elif git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
-            git diff --name-only --diff-filter=ACMR HEAD~1 HEAD -- festivals tunnels rail > changed-paths.txt || true
+            git diff --name-only --diff-filter=ACMR HEAD~1 HEAD -- festivals tunnels rail regions > changed-paths.txt || true
           fi
           echo "Changed data paths:"
           cat changed-paths.txt
