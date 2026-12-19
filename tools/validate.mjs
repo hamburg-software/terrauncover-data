@@ -842,8 +842,16 @@ if (existsSync(abs(railRel))) {
     }
     if (rail.license !== 'ODbL-1.0') fail(`${railRel}: license must be "ODbL-1.0", got ${rail.license}`);
     // bundled[] is kept for old app versions (4.9.x); since 4.9.2 it is empty and DE is a normal download.
-    if (rail.bundled !== undefined && !Array.isArray(rail.bundled)) {
-      fail(`${railRel}: bundled must be an array when present`);
+    if (rail.bundled !== undefined) {
+      if (!Array.isArray(rail.bundled)) {
+        fail(`${railRel}: bundled must be an array when present`);
+      } else {
+        for (const b of rail.bundled) {
+          if (typeof b !== 'string' || !/^[A-Z]{2}(-[A-Z0-9]{1,3})?$/.test(b)) {
+            fail(`${railRel}: bad bundled region id ${String(b)}`);
+          }
+        }
+      }
     }
     if (!Array.isArray(rail.regions) || rail.regions.length === 0) fail(`${railRel}: regions[] empty`);
     const ids = new Set();
