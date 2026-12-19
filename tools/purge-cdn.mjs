@@ -3,7 +3,7 @@
  * Purges jsDelivr CDN cache for TerraUncover data files on `@main`.
  *
  * Always includes `festivals/index.json` and `festivals/geo.json`, plus any
- * changed files under `festivals/`, `tunnels/`, or `rail/` (strictly excluding
+ * changed files under `festivals/`, `tunnels/`, `rail/`, or `regions/` (strictly excluding
  * `festivals/_drafts/`).
  *
  * Usage:
@@ -20,11 +20,11 @@ export const ALWAYS_PURGE_PATHS = Object.freeze([
   'festivals/geo.json',
 ]);
 
-const SAFE_DATA_PATH_RE = /^(festivals|tunnels|rail)\/[A-Za-z0-9._/-]+$/;
+const SAFE_DATA_PATH_RE = /^(festivals|tunnels|rail|regions)\/[A-Za-z0-9._/-]+$/;
 
 /**
  * Normalizes and validates a repo-relative path eligible for jsDelivr purging.
- * Returns `null` for paths outside `festivals/`, `tunnels/`, `rail/`, traversal attempts,
+ * Returns `null` for paths outside `festivals/`, `tunnels/`, `rail/`, `regions/`, traversal attempts,
  * or unreleased `festivals/_drafts/` files.
  */
 export function normalizePurgePath(rawPath) {

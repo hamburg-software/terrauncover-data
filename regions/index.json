@@ -13,18 +13,20 @@
       "adm2Count": 0,
       "adm1Label": "Parish",
       "bytes": 2469,
+      "sha256": "ca2b777dc652f022f3a613aa02bec87541403d2e975d71430d859774bc9c2640",
       "file": "ad.json"
     },
     {
       "iso2": "AE",
       "iso3": "ARE",
-      "name": "Vereinigte Arabische Emirate",
+      "name": "United Arab Emirates",
       "flag": "🇦🇪",
       "continent": "AS",
       "adm1Count": 7,
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 23394,
+      "sha256": "42c2af4d5bada072a390ca8da512e602f100aa15921ef7f3c7d80d4ff38568d6",
       "file": "ae.json"
     },
     {
@@ -38,24 +40,26 @@
       "adm1Label": "Wilayat",
       "adm2Label": "wuleswali",
       "bytes": 256426,
+      "sha256": "5f68b2a5257847e858ac139e8ffb79a3a193a90e4d0915b8a3dd255b9151a2c2",
       "file": "af.json"
     },
     {
       "iso2": "AG",
       "iso3": "ATG",
-      "name": "Antigua und Barbuda",
+      "name": "Antigua & Barbuda",
       "flag": "🇦🇬",
       "continent": "NA",
       "adm1Count": 8,
       "adm2Count": 0,
       "adm1Label": "Parish and Dependency",
       "bytes": 3473,
+      "sha256": "0e88eb6bc1bfb5e500897534c73bc2856c14fa06d37ef312e84f6efec71fed33",
       "file": "ag.json"
     },
     {
       "iso2": "AL",
       "iso3": "ALB",
-      "name": "Albanien",
+      "name": "Albania",
       "flag": "🇦🇱",
       "continent": "EU",
       "adm1Count": 12,
@@ -63,12 +67,13 @@
       "adm1Label": "Qarqet",
       "adm2Label": "rrethe",
       "bytes": 28283,
+      "sha256": "236f5c17825febc3d068a25f54cf34d516a0b9f45fd3022e50f0ed6cf559f4fb",
       "file": "al.json"
     },
     {
       "iso2": "AM",
       "iso3": "ARM",
-      "name": "Armenien",
+      "name": "Armenia",
       "flag": "🇦🇲",
       "continent": "AS",
       "adm1Count": 11,
@@ -76,6 +81,7 @@
       "adm1Label": "Province and City",
       "adm2Label": "Municipal Communities",
       "bytes": 36266,
+      "sha256": "9a8d6e3b65f16d76c47bf1e854ad429c8f32a5fb693f871dd1a97ee4475680d7",
       "file": "am.json"
     },
     {
@@ -89,12 +95,13 @@
       "adm1Label": "Province",
       "adm2Label": "Municipality",
       "bytes": 254032,
+      "sha256": "6c2360d6aff18d251478fe854237a9770e1ca3cb8476453ab4dbb5ebcf30128c",
       "file": "ao.json"
     },
     {
       "iso2": "AR",
       "iso3": "ARG",
-      "name": "Argentinien",
+      "name": "Argentina",
       "flag": "🇦🇷",
       "continent": "SA",
       "adm1Count": 24,
@@ -102,12 +109,13 @@
       "adm1Label": "Province",
       "adm2Label": "departments",
       "bytes": 373832,
+      "sha256": "7756c992bf61715d287a8336fcbe917f195625a2712565747d6e322008787d49",
       "file": "ar.json"
     },
     {
       "iso2": "AT",
       "iso3": "AUT",
-      "name": "Österreich",
+      "name": "Austria",
       "flag": "🇦🇹",
       "continent": "EU",
       "adm1Count": 9,
@@ -115,12 +123,13 @@
       "adm1Label": "Bundesländer",
       "adm2Label": "Bezirke",
       "bytes": 144149,
+      "sha256": "d2f3e7e4e7e1d2e6732b6fa3db02901cac63c62b57b347a1c69853260a2fe5f3",
       "file": "at.json"
     },
     {
       "iso2": "AU",
       "iso3": "AUS",
-      "name": "Australien",
+      "name": "Australia",
       "flag": "🇦🇺",
       "continent": "OC",
       "adm1Count": 9,
@@ -128,12 +137,13 @@
       "adm1Label": "States and Territories",
       "adm2Label": "Local Government Areas",
       "bytes": 890170,
+      "sha256": "4d20184c211c11f791fa284dde574a0f47b953d5ddd70f6f8bb2f5bec209dd43",
       "file": "au.json"
     },
     {
       "iso2": "AZ",
       "iso3": "AZE",
-      "name": "Aserbaidschan",
+      "name": "Azerbaijan",
       "flag": "🇦🇿",
       "continent": "AS",
       "adm1Count": 2,
@@ -141,12 +151,13 @@
       "adm1Label": "Contiguous Regions",
       "adm2Label": "Districts",
       "bytes": 62559,
+      "sha256": "c549a585727e551118f50d80f494b14788cdf971fa5bbe0f211403b0f1d0a209",
       "file": "az.json"
     },
     {
       "iso2": "BA",
       "iso3": "BIH",
-      "name": "Bosnien & Herz.",
+      "name": "Bosnia & Herzegovina",
       "flag": "🇧🇦",
       "continent": "EU",
       "adm1Count": 3,
@@ -154,6 +165,7 @@
       "adm1Label": "gbOpen",
       "adm2Label": "gbOpen",
       "bytes": 31725,
+      "sha256": "b7419706fddb0bee4534574162d9cb466e26558f2e98ef1174910376a02eb39c",
       "file": "ba.json"
     },
     {
@@ -166,12 +178,13 @@
       "adm2Count": 0,
       "adm1Label": "Parish",
       "bytes": 3046,
+      "sha256": "9ca61f04f4af24dc578360294316ca999e070a8f6b7927cf574844ac566a0b59",
       "file": "bb.json"
     },
     {
       "iso2": "BD",
       "iso3": "BGD",
-      "name": "Bangladesch",
+      "name": "Bangladesh",
       "flag": "🇧🇩",
       "continent": "AS",
       "adm1Count": 8,
@@ -179,12 +192,13 @@
       "adm1Label": "Division",
       "adm2Label": "district",
       "bytes": 154277,
+      "sha256": "72b1a89144bf34d71fd555e40f1af880e672af267e996c0f8b7c89fc5f43ab66",
       "file": "bd.json"
     },
     {
       "iso2": "BE",
       "iso3": "BEL",
-      "name": "Belgien",
+      "name": "Belgium",
       "flag": "🇧🇪",
       "continent": "EU",
       "adm1Count": 3,
@@ -192,6 +206,7 @@
       "adm1Label": "Region",
       "adm2Label": "Provincies",
       "bytes": 27874,
+      "sha256": "eb924da6332e28a76dc51d662ecd3168081ef54679b1b70bd34275749b69f8f8",
       "file": "be.json"
     },
     {
@@ -205,12 +220,13 @@
       "adm1Label": "Region",
       "adm2Label": "Province",
       "bytes": 94788,
+      "sha256": "39f5e24ba6d48b5d4f666dbe2669961f171425f218fb7db66f0c3418a430aa09",
       "file": "bf.json"
     },
     {
       "iso2": "BG",
       "iso3": "BGR",
-      "name": "Bulgarien",
+      "name": "Bulgaria",
       "flag": "🇧🇬",
       "continent": "EU",
       "adm1Count": 28,
@@ -218,6 +234,7 @@
       "adm1Label": "Province",
       "adm2Label": "Municipality",
       "bytes": 126726,
+      "sha256": "5d40a32df1781e3206487a81595dc27701c175b7a59c24a9cdf571ad02ac84b6",
       "file": "bg.json"
     },
     {
@@ -230,6 +247,7 @@
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 4546,
+      "sha256": "28cd4ec88a1a6e1b840d96da339956abdf175ef8f4c27aeb08525748b0bc67a2",
       "file": "bh.json"
     },
     {
@@ -243,6 +261,7 @@
       "adm1Label": "Province",
       "adm2Label": "Districts",
       "bytes": 74169,
+      "sha256": "eb275ae934d067a600e0d88ebaaa1e58ba618043e3bb7d3e08b72f6a70c940c6",
       "file": "bi.json"
     },
     {
@@ -256,12 +275,13 @@
       "adm1Label": "Departments",
       "adm2Label": "Commune",
       "bytes": 49094,
+      "sha256": "e5b970c312a3816b62158a874e713fc3bc53c02dbec8a57f015220d39f5d6d61",
       "file": "bj.json"
     },
     {
       "iso2": "BN",
       "iso3": "BRN",
-      "name": "Brunei Darussalam",
+      "name": "Brunei",
       "flag": "🇧🇳",
       "continent": "AS",
       "adm1Count": 4,
@@ -269,12 +289,13 @@
       "adm1Label": "gbOpen",
       "adm2Label": "Mukim",
       "bytes": 14767,
+      "sha256": "0ace4f82feb5d53aa8e8b3f54664d9e77c537e3144d9cdc59ff284121b44fe64",
       "file": "bn.json"
     },
     {
       "iso2": "BO",
       "iso3": "BOL",
-      "name": "Bolivien",
+      "name": "Bolivia",
       "flag": "🇧🇴",
       "continent": "SA",
       "adm1Count": 9,
@@ -282,12 +303,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 298343,
+      "sha256": "17bb22e149df2afe4ab80c99e7f3c9b6d090b329298ecc84712d95581471b650",
       "file": "bo.json"
     },
     {
       "iso2": "BR",
       "iso3": "BRA",
-      "name": "Brasilien",
+      "name": "Brazil",
       "flag": "🇧🇷",
       "continent": "SA",
       "adm1Count": 27,
@@ -295,6 +317,7 @@
       "adm1Label": "State",
       "adm2Label": "municipality",
       "bytes": 2392390,
+      "sha256": "72f621bb5c305544cb0474f6bd336483ce830a092e9c3357a3c5b02d4d73e7b9",
       "file": "br.json"
     },
     {
@@ -308,6 +331,7 @@
       "adm1Label": "Districts",
       "adm2Label": "Second Schedule Districts & Third Schedule Districts",
       "bytes": 126086,
+      "sha256": "8d4848732cafc72eba46b128303ec48dea95ea000d8933eddb1382c23441ce1a",
       "file": "bs.json"
     },
     {
@@ -321,12 +345,13 @@
       "adm1Label": "Dzongdeys",
       "adm2Label": "Gewog",
       "bytes": 105408,
+      "sha256": "e00f9fe7fc0ecfa9e6a5f5c544bc52a8a657bf03276835f873942df6d463e5ac",
       "file": "bt.json"
     },
     {
       "iso2": "BW",
       "iso3": "BWA",
-      "name": "Botsuana",
+      "name": "Botswana",
       "flag": "🇧🇼",
       "continent": "AF",
       "adm1Count": 10,
@@ -334,6 +359,7 @@
       "adm1Label": "districts",
       "adm2Label": "Districts",
       "bytes": 39478,
+      "sha256": "8047fb2ad39bae2078bb4ca5574af96617c3127205fa570cbea380bba01707c2",
       "file": "bw.json"
     },
     {
@@ -347,6 +373,7 @@
       "adm1Label": "Oblast",
       "adm2Label": "Raion",
       "bytes": 163859,
+      "sha256": "a3b4c3671fb3d719172690ed6f9284bd5d50b606a2e803266bf6e23eda5e0491",
       "file": "by.json"
     },
     {
@@ -360,12 +387,13 @@
       "adm1Label": "Districts",
       "adm2Label": "Constituencies",
       "bytes": 28320,
+      "sha256": "ab6e69b8bfa85ccfce8bab13646d41cb3eb014d92d19e989276315260c909f87",
       "file": "bz.json"
     },
     {
       "iso2": "CA",
       "iso3": "CAN",
-      "name": "Kanada",
+      "name": "Canada",
       "flag": "🇨🇦",
       "continent": "NA",
       "adm1Count": 13,
@@ -373,12 +401,13 @@
       "adm1Label": "Province",
       "adm2Label": "Divisions",
       "bytes": 2144413,
+      "sha256": "aa944ffa4314986424cb5cca861ea946702d108411c8f6b7568f65430f0f88c2",
       "file": "ca.json"
     },
     {
       "iso2": "CD",
       "iso3": "COD",
-      "name": "Kongo-Kinshasa",
+      "name": "Congo - Kinshasa",
       "flag": "🇨🇩",
       "continent": "AF",
       "adm1Count": 26,
@@ -386,12 +415,13 @@
       "adm1Label": "Provinces",
       "adm2Label": "territory, city",
       "bytes": 457906,
+      "sha256": "17dd8c53a60871a138fca9afc62c9cedcf2696e43e55be2c9bf999cac2b2c363",
       "file": "cd.json"
     },
     {
       "iso2": "CF",
       "iso3": "CAF",
-      "name": "Zentralafrikanische Republik",
+      "name": "Central African Republic",
       "flag": "🇨🇫",
       "continent": "AF",
       "adm1Count": 17,
@@ -399,12 +429,13 @@
       "adm1Label": "Prefecture and Commune",
       "adm2Label": "Sub-Prefectures",
       "bytes": 100665,
+      "sha256": "86a7e048c86e0b9ef84c42f4936a27ee0ca04cac9c723f7e396c711f368d49d2",
       "file": "cf.json"
     },
     {
       "iso2": "CG",
       "iso3": "COG",
-      "name": "Kongo-Brazzaville",
+      "name": "Congo - Brazzaville",
       "flag": "🇨🇬",
       "continent": "AF",
       "adm1Count": 12,
@@ -412,12 +443,13 @@
       "adm1Label": "Departments",
       "adm2Label": "Districts",
       "bytes": 56983,
+      "sha256": "4c152bb5236ef61e408aa3720e90ceddd72415581f982f131a02fff469426141",
       "file": "cg.json"
     },
     {
       "iso2": "CH",
       "iso3": "CHE",
-      "name": "Schweiz",
+      "name": "Switzerland",
       "flag": "🇨🇭",
       "continent": "EU",
       "adm1Count": 26,
@@ -425,6 +457,7 @@
       "adm1Label": "Canton",
       "adm2Label": "District",
       "bytes": 134291,
+      "sha256": "6b5051f7e1b34ac900522ccf94bfd8355db7e91aad32333e92d2496b9ecca66b",
       "file": "ch.json"
     },
     {
@@ -438,6 +471,7 @@
       "adm1Label": "districts de Côte d’Ivoire",
       "adm2Label": "régions de Côte d'Ivoire",
       "bytes": 109196,
+      "sha256": "b3aaff4c8ece2819ce1e047e7ce45c4cfa508903bc908f1a3509b100b163cdcc",
       "file": "ci.json"
     },
     {
@@ -451,12 +485,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 1053036,
+      "sha256": "29987b97d0fc52d7adabeec9c31a84587898c39ed34bc7a1445257a86a8215d5",
       "file": "cl.json"
     },
     {
       "iso2": "CM",
       "iso3": "CMR",
-      "name": "Kamerun",
+      "name": "Cameroon",
       "flag": "🇨🇲",
       "continent": "AF",
       "adm1Count": 10,
@@ -464,6 +499,7 @@
       "adm1Label": "Region",
       "adm2Label": "department",
       "bytes": 70700,
+      "sha256": "2981272b9494837e65a4c6c31b9797d04042c63b328e86bc03a11d2ebacf0a76",
       "file": "cm.json"
     },
     {
@@ -477,12 +513,13 @@
       "adm1Label": "People’s Republic of China",
       "adm2Label": "County Level",
       "bytes": 1150338,
+      "sha256": "7e9c50fd4ab23233362c2b6668197705effe7406312b0deea3e948c33c8fb7b6",
       "file": "cn.json"
     },
     {
       "iso2": "CO",
       "iso3": "COL",
-      "name": "Kolumbien",
+      "name": "Colombia",
       "flag": "🇨🇴",
       "continent": "SA",
       "adm1Count": 33,
@@ -490,6 +527,7 @@
       "adm1Label": "Departamentos",
       "adm2Label": "Districts",
       "bytes": 584446,
+      "sha256": "7fd9a51dd556ac22f3f576678859b667a088b9616a6ae43ea67751b7193ea55b",
       "file": "co.json"
     },
     {
@@ -503,12 +541,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Cantons",
       "bytes": 74396,
+      "sha256": "f8b5584a0f7454a9e28a98ad5b55920bab1d3a077d98d597f2c5f69f47f79c4d",
       "file": "cr.json"
     },
     {
       "iso2": "CU",
       "iso3": "CUB",
-      "name": "Kuba",
+      "name": "Cuba",
       "flag": "🇨🇺",
       "continent": "NA",
       "adm1Count": 16,
@@ -516,12 +555,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 203521,
+      "sha256": "f66d565ad59af1eb7d1f4b0863d3aba5ced6d0fa04d405e6b3c8ec55bdedc389",
       "file": "cu.json"
     },
     {
       "iso2": "CV",
       "iso3": "CPV",
-      "name": "Cabo Verde",
+      "name": "Cape Verde",
       "flag": "🇨🇻",
       "continent": "AF",
       "adm1Count": 22,
@@ -529,12 +569,13 @@
       "adm1Label": "Regions",
       "adm2Label": "freguesia",
       "bytes": 24901,
+      "sha256": "48745af697a122716b193560f853d6ac019e979356027df9615b591d58af5e95",
       "file": "cv.json"
     },
     {
       "iso2": "CY",
       "iso3": "CYP",
-      "name": "Zypern",
+      "name": "Cyprus",
       "flag": "🇨🇾",
       "continent": "EU",
       "adm1Count": 6,
@@ -542,12 +583,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 163297,
+      "sha256": "90d376fcb8eaaa61fda507399227e3d8deb402eaeb1add8fed61783c21a42913",
       "file": "cy.json"
     },
     {
       "iso2": "CZ",
       "iso3": "CZE",
-      "name": "Tschechien",
+      "name": "Czechia",
       "flag": "🇨🇿",
       "continent": "EU",
       "adm1Count": 14,
@@ -555,12 +597,13 @@
       "adm1Label": "regions",
       "adm2Label": "District",
       "bytes": 138742,
+      "sha256": "0f54d00adeb1abb52ccb85750c3333414f72f9e2679a493e798405fd9f2bbb66",
       "file": "cz.json"
     },
     {
       "iso2": "DE",
       "iso3": "DEU",
-      "name": "Deutschland",
+      "name": "Germany",
       "flag": "🇩🇪",
       "continent": "EU",
       "adm1Count": 16,
@@ -568,12 +611,13 @@
       "adm1Label": "Bundesländer",
       "adm2Label": "Regierungsbezirke",
       "bytes": 268812,
+      "sha256": "fd92896767b9cdf81c6adcdd421f3673d71b1698a733b459ac0c404630f14343",
       "file": "de.json"
     },
     {
       "iso2": "DJ",
       "iso3": "DJI",
-      "name": "Dschibuti",
+      "name": "Djibouti",
       "flag": "🇩🇯",
       "continent": "AF",
       "adm1Count": 6,
@@ -581,12 +625,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 7966,
+      "sha256": "cf14fe3a23b9e3fb6631d5e56e068551e039e3b12b208a2e6779f0261b9d977b",
       "file": "dj.json"
     },
     {
       "iso2": "DK",
       "iso3": "DNK",
-      "name": "Dänemark",
+      "name": "Denmark",
       "flag": "🇩🇰",
       "continent": "EU",
       "adm1Count": 5,
@@ -594,6 +639,7 @@
       "adm1Label": "Regions",
       "adm2Label": "kommune",
       "bytes": 96087,
+      "sha256": "63d5bd6a1d91c9d63cd61f0299bdce29c3dd6849dd58f8c56a9e5aeb7f8a3617",
       "file": "dk.json"
     },
     {
@@ -606,12 +652,13 @@
       "adm2Count": 0,
       "adm1Label": "Parish",
       "bytes": 3558,
+      "sha256": "9e88e091b6e114318b3d2b87483ba1fc28467543ec9200d1e23c2cec20d2e6ce",
       "file": "dm.json"
     },
     {
       "iso2": "DO",
       "iso3": "DOM",
-      "name": "Dominikanische Republik",
+      "name": "Dominican Republic",
       "flag": "🇩🇴",
       "continent": "NA",
       "adm1Count": 32,
@@ -619,12 +666,13 @@
       "adm1Label": "Province",
       "adm2Label": "Municipalities",
       "bytes": 100634,
+      "sha256": "c5aca25c667a8a013005fdf51d6a54facac3ec16dfc697f182542c091b529453",
       "file": "do.json"
     },
     {
       "iso2": "DZ",
       "iso3": "DZA",
-      "name": "Algerien",
+      "name": "Algeria",
       "flag": "🇩🇿",
       "continent": "AF",
       "adm1Count": 48,
@@ -632,6 +680,7 @@
       "adm1Label": "Regions",
       "adm2Label": "the People's Democratic Republic of Algeria",
       "bytes": 115649,
+      "sha256": "6c5aaf585041131bcccfbed0d15eac0ca251f93f9fc0a82a0a9e78e47959ecac",
       "file": "dz.json"
     },
     {
@@ -645,12 +694,13 @@
       "adm1Label": "Province",
       "adm2Label": "Cantons",
       "bytes": 283429,
+      "sha256": "f57ef02cea2d38feff8e8da182be0d9eb1ffa0fb24db1274c1b4abb238338865",
       "file": "ec.json"
     },
     {
       "iso2": "EE",
       "iso3": "EST",
-      "name": "Estland",
+      "name": "Estonia",
       "flag": "🇪🇪",
       "continent": "EU",
       "adm1Count": 15,
@@ -658,12 +708,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 188848,
+      "sha256": "b3387e7e20e2654ab1c2a6a0ee79d0379a4ed999874c0319b9abf409247221b4",
       "file": "ee.json"
     },
     {
       "iso2": "EG",
       "iso3": "EGY",
-      "name": "Ägypten",
+      "name": "Egypt",
       "flag": "🇪🇬",
       "continent": "AF",
       "adm1Count": 27,
@@ -671,6 +722,7 @@
       "adm1Label": "Regions",
       "adm2Label": "marakiz and aqsam",
       "bytes": 174367,
+      "sha256": "8a4f52466565116a0cfa53cdea2614ef9916941e34ba85e85a4fa7e277d88aa7",
       "file": "eg.json"
     },
     {
@@ -684,12 +736,13 @@
       "adm1Label": "Regions",
       "adm2Label": "districts",
       "bytes": 77144,
+      "sha256": "a99e97dc3d350acbd2f2b9be250bac72f354e3acb8780bb5b4b927b9ab74b674",
       "file": "er.json"
     },
     {
       "iso2": "ES",
       "iso3": "ESP",
-      "name": "Spanien",
+      "name": "Spain",
       "flag": "🇪🇸",
       "continent": "EU",
       "adm1Count": 19,
@@ -697,12 +750,13 @@
       "adm1Label": "Comunidades Autónomas",
       "adm2Label": "Province",
       "bytes": 270960,
+      "sha256": "6d95e1c237294854160b231dc8ec3fade56f68335b434833cf0267bba8248a5a",
       "file": "es.json"
     },
     {
       "iso2": "ET",
       "iso3": "ETH",
-      "name": "Äthiopien",
+      "name": "Ethiopia",
       "flag": "🇪🇹",
       "continent": "AF",
       "adm1Count": 6,
@@ -710,12 +764,13 @@
       "adm1Label": "kilil and astedader",
       "adm2Label": "Districts",
       "bytes": 132191,
+      "sha256": "e9e24eca570e6e840af2c32a5993771f06519945620c0bbb52f39a599802bd3d",
       "file": "et.json"
     },
     {
       "iso2": "FI",
       "iso3": "FIN",
-      "name": "Finnland",
+      "name": "Finland",
       "flag": "🇫🇮",
       "continent": "EU",
       "adm1Count": 19,
@@ -723,12 +778,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 352749,
+      "sha256": "f9e88ad11e0b0c7a49bb9be201894f5e62e3b914fa9534384a99e17212c40cb9",
       "file": "fi.json"
     },
     {
       "iso2": "FJ",
       "iso3": "FJI",
-      "name": "Fidschi",
+      "name": "Fiji",
       "flag": "🇫🇯",
       "continent": "OC",
       "adm1Count": 4,
@@ -736,12 +792,13 @@
       "adm1Label": "Divisions",
       "adm2Label": "Provinces",
       "bytes": 33535,
+      "sha256": "50fcdff6c27371453f3e4b0930ec7697f4d4658bcdc61bd3635fce8dee0de1ee",
       "file": "fj.json"
     },
     {
       "iso2": "FM",
       "iso3": "FSM",
-      "name": "Mikronesien",
+      "name": "Micronesia",
       "flag": "🇫🇲",
       "continent": "OC",
       "adm1Count": 4,
@@ -749,12 +806,13 @@
       "adm1Label": "State",
       "adm2Label": "Municipality",
       "bytes": 26017,
+      "sha256": "09c8ae1acefa2cea93d4ca43cd0538280902f12316f9f1d7d03e8bb4bffd27fb",
       "file": "fm.json"
     },
     {
       "iso2": "FR",
       "iso3": "FRA",
-      "name": "Frankreich",
+      "name": "France",
       "flag": "🇫🇷",
       "continent": "EU",
       "adm1Count": 13,
@@ -762,12 +820,13 @@
       "adm1Label": "Region",
       "adm2Label": "Department",
       "bytes": 426723,
+      "sha256": "232e75c13689fa711a1f7ca3c9e6428ab65baa16a1537983533341812b63f5f2",
       "file": "fr.json"
     },
     {
       "iso2": "GA",
       "iso3": "GAB",
-      "name": "Gabun",
+      "name": "Gabon",
       "flag": "🇬🇦",
       "continent": "AF",
       "adm1Count": 9,
@@ -775,18 +834,20 @@
       "adm1Label": "Provinces",
       "adm2Label": "Department",
       "bytes": 51878,
+      "sha256": "5222450ad453dd39fb397a7f2094a62e1cbf8d40f68f9b14623ed05adbf5e211",
       "file": "ga.json"
     },
     {
       "iso2": "GB",
       "iso3": "GBR",
-      "name": "Großbritannien",
+      "name": "United Kingdom",
       "flag": "🇬🇧",
       "continent": "EU",
       "adm1Count": 4,
       "adm2Count": 0,
       "adm1Label": "Country",
       "bytes": 31810,
+      "sha256": "4f77dd6074fca47c71f83f3d823543ce2f9999d16fbf1dcb8c83af16868ec73b",
       "file": "gb.json"
     },
     {
@@ -799,12 +860,13 @@
       "adm2Count": 0,
       "adm1Label": "Parish",
       "bytes": 2778,
+      "sha256": "69dd6ef3d40eaf080119d04b54572ffad1b01b185dc9111f665ea0b16d1ea025",
       "file": "gd.json"
     },
     {
       "iso2": "GE",
       "iso3": "GEO",
-      "name": "Georgien",
+      "name": "Georgia",
       "flag": "🇬🇪",
       "continent": "AS",
       "adm1Count": 12,
@@ -812,6 +874,7 @@
       "adm1Label": "Autonomous Republic, Region, City",
       "adm2Label": "Municipality",
       "bytes": 61913,
+      "sha256": "d22aefa9ae6d33e0d3f1d2ce92e3d3bf3ec5e746493fb0b7c113c7cfdc1ad90a",
       "file": "ge.json"
     },
     {
@@ -825,18 +888,20 @@
       "adm1Label": "Region",
       "adm2Label": "Districts",
       "bytes": 183455,
+      "sha256": "a275ce18763dc8a0bda3c5e26fdbf0ef52a65b874d6f81dc69cc88699998de06",
       "file": "gh.json"
     },
     {
       "iso2": "GL",
       "iso3": "GRL",
-      "name": "Grönland",
+      "name": "Greenland",
       "flag": "🇬🇱",
       "continent": "NA",
       "adm1Count": 6,
       "adm2Count": 0,
       "adm1Label": "Municipalities",
       "bytes": 161388,
+      "sha256": "95c89ed5359d928c5b5631ea3e87dfd5f9a9339d1380c8c86000765ff21c9407",
       "file": "gl.json"
     },
     {
@@ -850,6 +915,7 @@
       "adm1Label": "Local Government Areas",
       "adm2Label": "District",
       "bytes": 27738,
+      "sha256": "d6b87d501ff7bad4955d309c8107b54b4e31cf4506f25ec65105e43ca0b0e550",
       "file": "gm.json"
     },
     {
@@ -863,12 +929,13 @@
       "adm1Label": "Administrative regions and governate",
       "adm2Label": "prefecture",
       "bytes": 75733,
+      "sha256": "89b4b122de54d4e5556552bda766ea22e35ff11406ada789a28c71d90a65a274",
       "file": "gn.json"
     },
     {
       "iso2": "GQ",
       "iso3": "GNQ",
-      "name": "Äquatorialguinea",
+      "name": "Equatorial Guinea",
       "flag": "🇬🇶",
       "continent": "AF",
       "adm1Count": 7,
@@ -876,12 +943,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 21095,
+      "sha256": "31fd6775b5c04c0f92f25048d06f1e7efe9eca55d96c4c683b09b966f158b556",
       "file": "gq.json"
     },
     {
       "iso2": "GR",
       "iso3": "GRC",
-      "name": "Griechenland",
+      "name": "Greece",
       "flag": "🇬🇷",
       "continent": "EU",
       "adm1Count": 8,
@@ -889,6 +957,7 @@
       "adm1Label": "Decentralized administration",
       "adm2Label": "Districts",
       "bytes": 114125,
+      "sha256": "53414f19d23897b639365246bb538c0150e4a1088d46d37a9f9f496adc2687db",
       "file": "gr.json"
     },
     {
@@ -902,6 +971,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Municipio",
       "bytes": 154816,
+      "sha256": "bc945a4d4ac49bbde4326c70b2b26df9016d819381b19ac78b347c4a8850ed71",
       "file": "gt.json"
     },
     {
@@ -915,6 +985,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Village",
       "bytes": 5703,
+      "sha256": "309d4d7fb551985a9aea81597d225294268e2a399bb0b8721ec9907f9b72e78b",
       "file": "gu.json"
     },
     {
@@ -928,6 +999,7 @@
       "adm1Label": "Regiões",
       "adm2Label": "Districts",
       "bytes": 51613,
+      "sha256": "481e92b50e94328a5913dae2bb8120ee7f1cad22ce534cb4c8991401948a35cc",
       "file": "gw.json"
     },
     {
@@ -941,6 +1013,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Neighbourhood Councils",
       "bytes": 50262,
+      "sha256": "92b492629bef2445b51bc28d61fd5d764f4b52c5ad50b0aa7ec9e4eebff42ec6",
       "file": "gy.json"
     },
     {
@@ -954,12 +1027,13 @@
       "adm1Label": "Departments",
       "adm2Label": "Municipalities",
       "bytes": 151628,
+      "sha256": "310d2e46fa4eca9a39781590bc13b1a57f6e38ace3749b6d18488aecaace5ea0",
       "file": "hn.json"
     },
     {
       "iso2": "HR",
       "iso3": "HRV",
-      "name": "Kroatien",
+      "name": "Croatia",
       "flag": "🇭🇷",
       "continent": "EU",
       "adm1Count": 21,
@@ -967,6 +1041,7 @@
       "adm1Label": "Croatia",
       "adm2Label": "Municipalities and Towns",
       "bytes": 271910,
+      "sha256": "6b9e3267d577dd716d2019d407397062fd7f427bc5310f00d2b63b4fcb6c5493",
       "file": "hr.json"
     },
     {
@@ -980,12 +1055,13 @@
       "adm1Label": "Departments",
       "adm2Label": "Districts",
       "bytes": 57878,
+      "sha256": "1a45a7798be454e29875ada655c3c126aeef5b1737c641c34533e37b957f4815",
       "file": "ht.json"
     },
     {
       "iso2": "HU",
       "iso3": "HUN",
-      "name": "Ungarn",
+      "name": "Hungary",
       "flag": "🇭🇺",
       "continent": "EU",
       "adm1Count": 19,
@@ -993,12 +1069,13 @@
       "adm1Label": "County",
       "adm2Label": "Districts",
       "bytes": 172884,
+      "sha256": "90a193c0d83a26c516ba98ca4d5cd86fbc96094709460028c43acd6e5f81c889",
       "file": "hu.json"
     },
     {
       "iso2": "ID",
       "iso3": "IDN",
-      "name": "Indonesien",
+      "name": "Indonesia",
       "flag": "🇮🇩",
       "continent": "AS",
       "adm1Count": 34,
@@ -1006,12 +1083,13 @@
       "adm1Label": "Regions",
       "adm2Label": "regency, city",
       "bytes": 929548,
+      "sha256": "fbf1ce7e22da3d3c2c263b861b7c79f1748cd31eee26a68117b498be7abdded3",
       "file": "id.json"
     },
     {
       "iso2": "IE",
       "iso3": "IRL",
-      "name": "Irland",
+      "name": "Ireland",
       "flag": "🇮🇪",
       "continent": "EU",
       "adm1Count": 26,
@@ -1019,6 +1097,7 @@
       "adm1Label": "County",
       "adm2Label": "Municipal District, Borough District, City Council",
       "bytes": 218155,
+      "sha256": "ed80adc79191207daf2fd630e6ced9b88519f8d30e378d69cf0f502d87e7d21c",
       "file": "ie.json"
     },
     {
@@ -1032,12 +1111,13 @@
       "adm1Label": "Districts",
       "adm2Label": "Subdistrict",
       "bytes": 16847,
+      "sha256": "7ba336f36ea7ef972470ed0bc9bd489b6a4364d3e141d0b6ee3bcf5b1f2601a7",
       "file": "il.json"
     },
     {
       "iso2": "IN",
       "iso3": "IND",
-      "name": "Indien",
+      "name": "India",
       "flag": "🇮🇳",
       "continent": "AS",
       "adm1Count": 36,
@@ -1045,12 +1125,13 @@
       "adm1Label": "States",
       "adm2Label": "District",
       "bytes": 1253316,
+      "sha256": "b399aedf93382f7acfc288594fff55430eb455abaa70b2f2341c12a6fae63210",
       "file": "in.json"
     },
     {
       "iso2": "IQ",
       "iso3": "IRQ",
-      "name": "Irak",
+      "name": "Iraq",
       "flag": "🇮🇶",
       "continent": "AS",
       "adm1Count": 18,
@@ -1058,6 +1139,7 @@
       "adm1Label": "Governorates (muḥāfaẓāt)",
       "adm2Label": "Districts",
       "bytes": 88582,
+      "sha256": "26cc522fb5b30adad18911c1e8723a3a335d0246140c2fef060f72d993eb3c33",
       "file": "iq.json"
     },
     {
@@ -1071,12 +1153,13 @@
       "adm1Label": "ostānhā / provinces",
       "adm2Label": "Shahrestan",
       "bytes": 359274,
+      "sha256": "66de1543d89a5f40e72b72f02e29ae2de08b162a01cd7be23c262074cb1b9255",
       "file": "ir.json"
     },
     {
       "iso2": "IS",
       "iso3": "ISL",
-      "name": "Island",
+      "name": "Iceland",
       "flag": "🇮🇸",
       "continent": "EU",
       "adm1Count": 8,
@@ -1084,12 +1167,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Municipalities",
       "bytes": 132897,
+      "sha256": "96054e0a5184dcbf42e0e98c9337a1594074807901fb025a90124c417d3d0496",
       "file": "is.json"
     },
     {
       "iso2": "IT",
       "iso3": "ITA",
-      "name": "Italien",
+      "name": "Italy",
       "flag": "🇮🇹",
       "continent": "EU",
       "adm1Count": 5,
@@ -1097,12 +1181,13 @@
       "adm1Label": "Makroregionen",
       "adm2Label": "Regionen",
       "bytes": 150783,
+      "sha256": "094e010be7a4a40b8af4af1cd8ac0fadb909c18c97e9ce55939b2d196776d798",
       "file": "it.json"
     },
     {
       "iso2": "JM",
       "iso3": "JAM",
-      "name": "Jamaika",
+      "name": "Jamaica",
       "flag": "🇯🇲",
       "continent": "NA",
       "adm1Count": 14,
@@ -1110,12 +1195,13 @@
       "adm1Label": "parish",
       "adm2Label": "community",
       "bytes": 207060,
+      "sha256": "4f20afe75e7854361c06e7165b2b579679751a56e723a524e8daedf5fbe7ebb5",
       "file": "jm.json"
     },
     {
       "iso2": "JO",
       "iso3": "JOR",
-      "name": "Jordanien",
+      "name": "Jordan",
       "flag": "🇯🇴",
       "continent": "AS",
       "adm1Count": 12,
@@ -1123,6 +1209,7 @@
       "adm1Label": "Governorate",
       "adm2Label": "Nahias",
       "bytes": 30804,
+      "sha256": "98ec75cada3705322b13e2217f76c76fa9fa936d2b008e36089fac93228d5c4d",
       "file": "jo.json"
     },
     {
@@ -1136,12 +1223,13 @@
       "adm1Label": "Prefectures",
       "adm2Label": "Subprefectures",
       "bytes": 749647,
+      "sha256": "294b65e0590a38341068415a6341de48e9cf8c7a0ac1251586c7aa138ef38399",
       "file": "jp.json"
     },
     {
       "iso2": "KE",
       "iso3": "KEN",
-      "name": "Kenia",
+      "name": "Kenya",
       "flag": "🇰🇪",
       "continent": "AF",
       "adm1Count": 47,
@@ -1149,12 +1237,13 @@
       "adm1Label": "Counties",
       "adm2Label": "Sub-Counties",
       "bytes": 220067,
+      "sha256": "c8d1a8859e8cdb877411471c93a30fc3d249a7460f02cac3bc87983b27467239",
       "file": "ke.json"
     },
     {
       "iso2": "KG",
       "iso3": "KGZ",
-      "name": "Kirgisistan",
+      "name": "Kyrgyzstan",
       "flag": "🇰🇬",
       "continent": "AS",
       "adm1Count": 7,
@@ -1162,12 +1251,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Raions",
       "bytes": 70846,
+      "sha256": "800f747efb9cb5dd9e2a5c50392c72a971399272696bc6c40a2a9e928a045df4",
       "file": "kg.json"
     },
     {
       "iso2": "KH",
       "iso3": "KHM",
-      "name": "Kambodscha",
+      "name": "Cambodia",
       "flag": "🇰🇭",
       "continent": "AS",
       "adm1Count": 25,
@@ -1175,6 +1265,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 184272,
+      "sha256": "6acd53bfe2fd07ad35123a506c606548d71f9652b78d47db9e46c5e4221ba780",
       "file": "kh.json"
     },
     {
@@ -1188,12 +1279,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 16853,
+      "sha256": "223e1c820caa42a16ed31e35e23234db93085cadca95ec6efe80be09bd63e1f9",
       "file": "ki.json"
     },
     {
       "iso2": "KM",
       "iso3": "COM",
-      "name": "Komoren",
+      "name": "Comoros",
       "flag": "🇰🇲",
       "continent": "AF",
       "adm1Count": 3,
@@ -1201,24 +1293,26 @@
       "adm1Label": "Regions",
       "adm2Label": "Prefecture",
       "bytes": 8875,
+      "sha256": "04ec5d236efcdcfee916956dc7347497ab5a31b70c717ca794e884e6eb7e3140",
       "file": "km.json"
     },
     {
       "iso2": "KN",
       "iso3": "KNA",
-      "name": "St. Kitts und Nevis",
+      "name": "St. Kitts & Nevis",
       "flag": "🇰🇳",
       "continent": "NA",
       "adm1Count": 14,
       "adm2Count": 0,
       "adm1Label": "parish",
       "bytes": 4616,
+      "sha256": "5bf528ba7145d5c9bc897cd4bbc696198b5fa5dfbb855b783df24c02a482748d",
       "file": "kn.json"
     },
     {
       "iso2": "KP",
       "iso3": "PRK",
-      "name": "Nordkorea",
+      "name": "North Korea",
       "flag": "🇰🇵",
       "continent": "AS",
       "adm1Count": 11,
@@ -1226,12 +1320,13 @@
       "adm1Label": "Provinces",
       "adm2Label": "county, city, special city",
       "bytes": 134045,
+      "sha256": "07baada9b3489e0653d958bf0ad6e8f18374fc77e507205f91b00696b04b3f14",
       "file": "kp.json"
     },
     {
       "iso2": "KR",
       "iso3": "KOR",
-      "name": "Südkorea",
+      "name": "South Korea",
       "flag": "🇰🇷",
       "continent": "AS",
       "adm1Count": 17,
@@ -1239,6 +1334,7 @@
       "adm1Label": "Province",
       "adm2Label": "Si, Kun (districts and city districts)",
       "bytes": 157797,
+      "sha256": "4f583b86984408cd2bd352f660c79b6cc0e833539dea031a4ede4aed2b49f72b",
       "file": "kr.json"
     },
     {
@@ -1252,12 +1348,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Areas",
       "bytes": 40451,
+      "sha256": "9dc7d18d4bb2ce5e5dae472646aa6169c11ab13d43179a3ac557718cc545a355",
       "file": "kw.json"
     },
     {
       "iso2": "KZ",
       "iso3": "KAZ",
-      "name": "Kasachstan",
+      "name": "Kazakhstan",
       "flag": "🇰🇿",
       "continent": "AS",
       "adm1Count": 16,
@@ -1265,6 +1362,7 @@
       "adm1Label": "Regions",
       "adm2Label": "District",
       "bytes": 241643,
+      "sha256": "1d6ad44a4c9a11cb1271c3f0e24d2f439d266f67f1b16b94bdc8d1cf2378209d",
       "file": "kz.json"
     },
     {
@@ -1278,12 +1376,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 175236,
+      "sha256": "35c575c03cf2eb67b0739c6e334d0f072fd04b7d4a9526fdeab0c383e07f1e15",
       "file": "la.json"
     },
     {
       "iso2": "LB",
       "iso3": "LBN",
-      "name": "Libanon",
+      "name": "Lebanon",
       "flag": "🇱🇧",
       "continent": "AS",
       "adm1Count": 9,
@@ -1291,6 +1390,7 @@
       "adm1Label": "Governorates / Muhafazah",
       "adm2Label": "Districts (Aqdya)",
       "bytes": 24346,
+      "sha256": "1b893a63b2015776fb659d77942f2b5d70190859a6e54bbd12ec5e32653d93f4",
       "file": "lb.json"
     },
     {
@@ -1304,6 +1404,7 @@
       "adm1Label": "District",
       "adm2Label": "Communities",
       "bytes": 81901,
+      "sha256": "67bd600f2baa3019d27778e2471615af3d3fefdd08ed7a3debd6f189894fde6a",
       "file": "lc.json"
     },
     {
@@ -1316,6 +1417,7 @@
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 4047,
+      "sha256": "16da2c48cf0fc14e59e909335dda67b914d7de12ce9dcefb6f32e1377549c5e2",
       "file": "li.json"
     },
     {
@@ -1329,6 +1431,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 57446,
+      "sha256": "f4a09472479b7e76d8e09f813e7318e9dc5f65f50476f24db466c9c6dd3325e8",
       "file": "lk.json"
     },
     {
@@ -1342,6 +1445,7 @@
       "adm1Label": "Counties",
       "adm2Label": "Districts",
       "bytes": 109005,
+      "sha256": "c733194ce2e4f1508da446100dedc166f572c0418ae22bc861b6cdb187d908c9",
       "file": "lr.json"
     },
     {
@@ -1354,12 +1458,13 @@
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 20672,
+      "sha256": "9506668dd26815b16fced890fd81008db309700a33e7624d4640f0c9f5ede207",
       "file": "ls.json"
     },
     {
       "iso2": "LT",
       "iso3": "LTU",
-      "name": "Litauen",
+      "name": "Lithuania",
       "flag": "🇱🇹",
       "continent": "EU",
       "adm1Count": 10,
@@ -1367,12 +1472,13 @@
       "adm1Label": "Counties",
       "adm2Label": "Districts",
       "bytes": 113081,
+      "sha256": "f5fe9141a79d9ef8fe2a69331776148fb0002c88220fef7ddcd9efe7fcfe3d8f",
       "file": "lt.json"
     },
     {
       "iso2": "LU",
       "iso3": "LUX",
-      "name": "Luxemburg",
+      "name": "Luxembourg",
       "flag": "🇱🇺",
       "continent": "EU",
       "adm1Count": 12,
@@ -1380,12 +1486,13 @@
       "adm1Label": "Regions",
       "adm2Label": "commune",
       "bytes": 48069,
+      "sha256": "f17be38eb0d9ec5f450fa0fb53fcd0fb85ba9edfc4e80edcd2725b6b382ed22a",
       "file": "lu.json"
     },
     {
       "iso2": "LV",
       "iso3": "LVA",
-      "name": "Lettland",
+      "name": "Latvia",
       "flag": "🇱🇻",
       "continent": "EU",
       "adm1Count": 43,
@@ -1393,24 +1500,26 @@
       "adm1Label": "Administratīvās teritorijas",
       "adm2Label": "pilsētās un pagastos",
       "bytes": 300264,
+      "sha256": "350ed82bf5945d9571f7a4d5df10027783eb4c14248c3b897e3b4cc86668a8ea",
       "file": "lv.json"
     },
     {
       "iso2": "LY",
       "iso3": "LBY",
-      "name": "Libyen",
+      "name": "Libya",
       "flag": "🇱🇾",
       "continent": "AF",
       "adm1Count": 22,
       "adm2Count": 0,
       "adm1Label": "Districts",
       "bytes": 15820,
+      "sha256": "a650faceb7030b230e1595e195877b79823f70f9414c8a9259301889f84564ac",
       "file": "ly.json"
     },
     {
       "iso2": "MA",
       "iso3": "MAR",
-      "name": "Marokko",
+      "name": "Morocco",
       "flag": "🇲🇦",
       "continent": "AF",
       "adm1Count": 12,
@@ -1418,6 +1527,7 @@
       "adm1Label": "Region",
       "adm2Label": "Districts",
       "bytes": 134638,
+      "sha256": "2d40a908b6a143aed1f2acfb70448d8c37b0888cddf79e9a54eb1afd53905a6b",
       "file": "ma.json"
     },
     {
@@ -1431,18 +1541,20 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 1786,
+      "sha256": "42de058fe58a006774782515c754848245cc3af409e328b190d73ae25ff1040d",
       "file": "mc.json"
     },
     {
       "iso2": "MD",
       "iso3": "MDA",
-      "name": "Moldau",
+      "name": "Moldova",
       "flag": "🇲🇩",
       "continent": "EU",
       "adm1Count": 37,
       "adm2Count": 0,
       "adm1Label": "Districts",
       "bytes": 41097,
+      "sha256": "64a33ac8d3d97244a0ac5d4de674fa68f4e8f9c27343b388bd4bc058299f7271",
       "file": "md.json"
     },
     {
@@ -1455,12 +1567,13 @@
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 14844,
+      "sha256": "5a4d5b400e857c58acb25dd466327b17cb3a09044555ebd4f6f84509fcac4885",
       "file": "me.json"
     },
     {
       "iso2": "MG",
       "iso3": "MDG",
-      "name": "Madagaskar",
+      "name": "Madagascar",
       "flag": "🇲🇬",
       "continent": "AF",
       "adm1Count": 22,
@@ -1468,24 +1581,26 @@
       "adm1Label": "Regions",
       "adm2Label": "districts",
       "bytes": 303504,
+      "sha256": "a84c186123131511cd41b85d530c1e710e14b0decb4be967b655425ad272c616",
       "file": "mg.json"
     },
     {
       "iso2": "MH",
       "iso3": "MHL",
-      "name": "Marshallinseln",
+      "name": "Marshall Islands",
       "flag": "🇲🇭",
       "continent": "OC",
       "adm1Count": 24,
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 8611,
+      "sha256": "9d02ed8af478b7269a52c58cb59aed59d05199b850811da9c81452d91b4426f5",
       "file": "mh.json"
     },
     {
       "iso2": "MK",
       "iso3": "MKD",
-      "name": "Nordmazedonien",
+      "name": "North Macedonia",
       "flag": "🇲🇰",
       "continent": "EU",
       "adm1Count": 2,
@@ -1493,6 +1608,7 @@
       "adm1Label": "Statistical Region",
       "adm2Label": "Opštini",
       "bytes": 56445,
+      "sha256": "bf3f9ea92b3ab6896f22a423673e3cff2702c68815d57918afde4bdce274941a",
       "file": "mk.json"
     },
     {
@@ -1506,12 +1622,13 @@
       "adm1Label": "Region or Capital District",
       "adm2Label": "Cercle",
       "bytes": 93183,
+      "sha256": "4f88b340c5fd782c3355134c3666532dbdb1ae07c0229cfa059b6b3cfaa2bde2",
       "file": "ml.json"
     },
     {
       "iso2": "MM",
       "iso3": "MMR",
-      "name": "Myanmar",
+      "name": "Myanmar (Burma)",
       "flag": "🇲🇲",
       "continent": "AS",
       "adm1Count": 12,
@@ -1519,12 +1636,13 @@
       "adm1Label": "State",
       "adm2Label": "District",
       "bytes": 334161,
+      "sha256": "8bec62e6933f2d0e5d9c2b547914e3d5505937bbec765d4f5c4b9aa8cd3aa6d8",
       "file": "mm.json"
     },
     {
       "iso2": "MN",
       "iso3": "MNG",
-      "name": "Mongolei",
+      "name": "Mongolia",
       "flag": "🇲🇳",
       "continent": "AS",
       "adm1Count": 22,
@@ -1532,12 +1650,13 @@
       "adm1Label": "Regions",
       "adm2Label": "soum, düüregs",
       "bytes": 238319,
+      "sha256": "db74fafedb4e5ccf868b3b7117b9a13c562bf2cbe7ce651d07ab1be37cfdfe08",
       "file": "mn.json"
     },
     {
       "iso2": "MP",
       "iso3": "MNP",
-      "name": "Nördliche Marianen",
+      "name": "Northern Mariana Islands",
       "flag": "🇲🇵",
       "continent": "OC",
       "adm1Count": 0,
@@ -1545,12 +1664,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Municipality",
       "bytes": 2484,
+      "sha256": "eecded9aa88c0b851d6f7b420159be212f0b64de076ee21a1ca6468f5ceb944f",
       "file": "mp.json"
     },
     {
       "iso2": "MR",
       "iso3": "MRT",
-      "name": "Mauretanien",
+      "name": "Mauritania",
       "flag": "🇲🇷",
       "continent": "AF",
       "adm1Count": 13,
@@ -1558,6 +1678,7 @@
       "adm1Label": "Wilya",
       "adm2Label": "Mauritania",
       "bytes": 46963,
+      "sha256": "06646d836aea181302c928b578264888ae2c70283c93409d1d3a90119e88aac5",
       "file": "mr.json"
     },
     {
@@ -1570,6 +1691,7 @@
       "adm2Count": 0,
       "adm1Label": "Local Council",
       "bytes": 15321,
+      "sha256": "6dcf5c5cc7d522d50c02643b64a08454cf79ea32008609756949e8a7dd6bea23",
       "file": "mt.json"
     },
     {
@@ -1582,12 +1704,13 @@
       "adm2Count": 0,
       "adm1Label": "Districts and Outer Islands of Mauritius",
       "bytes": 6057,
+      "sha256": "6e66197e34dace28f5ff333060e912272e74d2c3aa149bed5ec63aeb4a4a0ada",
       "file": "mu.json"
     },
     {
       "iso2": "MV",
       "iso3": "MDV",
-      "name": "Malediven",
+      "name": "Maldives",
       "flag": "🇲🇻",
       "continent": "AS",
       "adm1Count": 21,
@@ -1595,6 +1718,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Administrative Atolls",
       "bytes": 16389,
+      "sha256": "c4f011db8d208b4279db3dc64d1395348030c6f16a42f1438ada38f72c28f35e",
       "file": "mv.json"
     },
     {
@@ -1608,12 +1732,13 @@
       "adm1Label": "Regions",
       "adm2Label": "district",
       "bytes": 34051,
+      "sha256": "9d675d5552acc36f91b2053ba62674dc671d5562ace03162c32e26425e6bb531",
       "file": "mw.json"
     },
     {
       "iso2": "MX",
       "iso3": "MEX",
-      "name": "Mexiko",
+      "name": "Mexico",
       "flag": "🇲🇽",
       "continent": "NA",
       "adm1Count": 32,
@@ -1621,6 +1746,7 @@
       "adm1Label": "gbOpen",
       "adm2Label": "municipios",
       "bytes": 1249758,
+      "sha256": "a0bea4112ac3266e9299c3e89fb7723b9f0530d8181d44a8f612f771cea8f5f2",
       "file": "mx.json"
     },
     {
@@ -1634,12 +1760,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 193947,
+      "sha256": "719928fd4743cda002f7470679773996dfaba90e52f622e05d8d283ba2707785",
       "file": "my.json"
     },
     {
       "iso2": "MZ",
       "iso3": "MOZ",
-      "name": "Mosambik",
+      "name": "Mozambique",
       "flag": "🇲🇿",
       "continent": "AF",
       "adm1Count": 10,
@@ -1647,6 +1774,7 @@
       "adm1Label": "Regions",
       "adm2Label": "districts",
       "bytes": 257318,
+      "sha256": "6dc9bd3f5e6234724b11223f8f0e6109685798d6f0b442c68bc11c98c0441c68",
       "file": "mz.json"
     },
     {
@@ -1660,6 +1788,7 @@
       "adm1Label": "Administrative Division",
       "adm2Label": "Districts",
       "bytes": 89441,
+      "sha256": "6f6fc2eebf6aed1b9e45a43bcb4a3668dc4a02796e51080dd391b263e146a308",
       "file": "na.json"
     },
     {
@@ -1673,6 +1802,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Department",
       "bytes": 50912,
+      "sha256": "6ba9ec23c8992d4d24106c25b29ae9641919fc0506bc2ec16a24cf3a9e0c0f1a",
       "file": "ne.json"
     },
     {
@@ -1686,6 +1816,7 @@
       "adm1Label": "State",
       "adm2Label": "Local Government Areas",
       "bytes": 465673,
+      "sha256": "1d4d236204cec32a8da408fed322ab958bab7faa73265986661e2b2eef20a154",
       "file": "ng.json"
     },
     {
@@ -1699,12 +1830,13 @@
       "adm1Label": "Departamentos",
       "adm2Label": "Districts",
       "bytes": 127789,
+      "sha256": "d44952ca9415c57d490ffc4972ba173d9be0cf5a9fdbfca1934d7abd42468d79",
       "file": "ni.json"
     },
     {
       "iso2": "NL",
       "iso3": "NLD",
-      "name": "Niederlande",
+      "name": "Netherlands",
       "flag": "🇳🇱",
       "continent": "EU",
       "adm1Count": 12,
@@ -1712,12 +1844,13 @@
       "adm1Label": "Province",
       "adm2Label": "Municipality",
       "bytes": 131319,
+      "sha256": "30ae857c31fbddd57372ad637b8cdbaeee6579f750009bdf235d5f66bc1d2e0d",
       "file": "nl.json"
     },
     {
       "iso2": "NO",
       "iso3": "NOR",
-      "name": "Norwegen",
+      "name": "Norway",
       "flag": "🇳🇴",
       "continent": "EU",
       "adm1Count": 11,
@@ -1725,6 +1858,7 @@
       "adm1Label": "Fylke",
       "adm2Label": "Kommuner",
       "bytes": 658594,
+      "sha256": "d5ac28c4f8b969f90aed45c0c0b7e405a0816dad7a06fa33fdbf4792cfc048fa",
       "file": "no.json"
     },
     {
@@ -1738,6 +1872,7 @@
       "adm1Label": "Provinces",
       "adm2Label": "District",
       "bytes": 66010,
+      "sha256": "bdea8d4c917ef63ed81d2f1f8343d27acf79ed58e466aa3a6bc81ebe7c8cf723",
       "file": "np.json"
     },
     {
@@ -1750,6 +1885,7 @@
       "adm2Count": 0,
       "adm1Label": "District",
       "bytes": 3209,
+      "sha256": "4722fb5d36b383948fb909900f98fce5fac05576bb527e52f85902a79ee3a56c",
       "file": "nr.json"
     },
     {
@@ -1762,12 +1898,13 @@
       "adm2Count": 0,
       "adm1Label": "village",
       "bytes": 3742,
+      "sha256": "fc0a6abd7515b9f747fd4db342ccbdb981f0745df9c4ac1ac2a869c1f99973cb",
       "file": "nu.json"
     },
     {
       "iso2": "NZ",
       "iso3": "NZL",
-      "name": "Neuseeland",
+      "name": "New Zealand",
       "flag": "🇳🇿",
       "continent": "OC",
       "adm1Count": 17,
@@ -1775,6 +1912,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Territorial Authorities",
       "bytes": 298502,
+      "sha256": "33469d62feb78dbc02894261538eff7c2e613d0fdde83f13fe995e97bebc8b8c",
       "file": "nz.json"
     },
     {
@@ -1787,6 +1925,7 @@
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 15399,
+      "sha256": "95e9d5d8102de5aa2acbd2d790495e15762afaf47b9e80cd1ba0670e4575888f",
       "file": "om.json"
     },
     {
@@ -1800,6 +1939,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 167486,
+      "sha256": "c43a0a3e1752fd3ea5cd252bbbfc2d564080c9f9739b237d2fc1e03921c36890",
       "file": "pa.json"
     },
     {
@@ -1813,12 +1953,13 @@
       "adm1Label": "gbOpen",
       "adm2Label": "Provinces",
       "bytes": 396668,
+      "sha256": "cd7e7909207239d29daecb12c43796789cd7d8c5495f86b2fce63ccd1a7a09b1",
       "file": "pe.json"
     },
     {
       "iso2": "PG",
       "iso3": "PNG",
-      "name": "Papua-Neuguinea",
+      "name": "Papua New Guinea",
       "flag": "🇵🇬",
       "continent": "OC",
       "adm1Count": 22,
@@ -1826,12 +1967,13 @@
       "adm1Label": "Provinces",
       "adm2Label": "District",
       "bytes": 253241,
+      "sha256": "f900750fc12344f23091ab863c0ad526ca9c93acb15e390e0c0ab86f9c47dd9a",
       "file": "pg.json"
     },
     {
       "iso2": "PH",
       "iso3": "PHL",
-      "name": "Philippinen",
+      "name": "Philippines",
       "flag": "🇵🇭",
       "continent": "AS",
       "adm1Count": 17,
@@ -1839,6 +1981,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Provinces",
       "bytes": 397280,
+      "sha256": "b9ec9eb6e9f8fde0628b573dc0f1f95f0a94ffd3cce05f4c32888522c11e9240",
       "file": "ph.json"
     },
     {
@@ -1852,12 +1995,13 @@
       "adm1Label": "Province",
       "adm2Label": "Districts",
       "bytes": 154872,
+      "sha256": "81d84c2422298351a202e518fdeb47b29ee4ae829049da769e251915ca03df16",
       "file": "pk.json"
     },
     {
       "iso2": "PL",
       "iso3": "POL",
-      "name": "Polen",
+      "name": "Poland",
       "flag": "🇵🇱",
       "continent": "EU",
       "adm1Count": 16,
@@ -1865,6 +2009,7 @@
       "adm1Label": "Voivodeships",
       "adm2Label": "Powiaty",
       "bytes": 389909,
+      "sha256": "48b4bb00926380fd7bb2273ebd466a1814306e1594dbf99b73036411d642bf8f",
       "file": "pl.json"
     },
     {
@@ -1878,6 +2023,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Municipality",
       "bytes": 35316,
+      "sha256": "668d26a33926020b027371a908f088e5f2064d979997cb8dfe3dfd18097b35c1",
       "file": "pr.json"
     },
     {
@@ -1891,6 +2037,7 @@
       "adm1Label": "Distritos / Regiões",
       "adm2Label": "gbOpen",
       "bytes": 143095,
+      "sha256": "e2b5f11bd5bfb201b4ed71993140efb568f20ccd5e58fa985b24c13c84b62122",
       "file": "pt.json"
     },
     {
@@ -1904,6 +2051,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Hamlets",
       "bytes": 26798,
+      "sha256": "b7bee4c4e9a5d089f3fd1b40208deb5eef0b980c694111a0f32a0359ce4e1096",
       "file": "pw.json"
     },
     {
@@ -1917,12 +2065,13 @@
       "adm1Label": "Regions",
       "adm2Label": "gbOpen",
       "bytes": 266405,
+      "sha256": "f166c9ffb22f9208c9fc25fc4c0cc116ac2f185e253dec96ee143649c3a00e94",
       "file": "py.json"
     },
     {
       "iso2": "QA",
       "iso3": "QAT",
-      "name": "Katar",
+      "name": "Qatar",
       "flag": "🇶🇦",
       "continent": "AS",
       "adm1Count": 8,
@@ -1930,12 +2079,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 32345,
+      "sha256": "3b6f2bf73f6879aab479ece113bc955dbd75e9a283103ac4b7a63a4d12e40514",
       "file": "qa.json"
     },
     {
       "iso2": "RO",
       "iso3": "ROU",
-      "name": "Rumänien",
+      "name": "Romania",
       "flag": "🇷🇴",
       "continent": "EU",
       "adm1Count": 42,
@@ -1943,12 +2093,13 @@
       "adm1Label": "Counties",
       "adm2Label": "municipalities",
       "bytes": 915246,
+      "sha256": "13e57b15630d7cb701005e8c6c794357bb0401db3346aceb64fbde373d3e1d2d",
       "file": "ro.json"
     },
     {
       "iso2": "RS",
       "iso3": "SRB",
-      "name": "Serbien",
+      "name": "Serbia",
       "flag": "🇷🇸",
       "continent": "EU",
       "adm1Count": 25,
@@ -1956,12 +2107,13 @@
       "adm1Label": "district",
       "adm2Label": "Districts",
       "bytes": 161182,
+      "sha256": "9b35f0f006860f1267c061ca62c944a2d614ab7eeecf73e9e90f37ac096abad2",
       "file": "rs.json"
     },
     {
       "iso2": "RU",
       "iso3": "RUS",
-      "name": "Russland",
+      "name": "Russia",
       "flag": "🇷🇺",
       "continent": "EU",
       "adm1Count": 83,
@@ -1969,12 +2121,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Raion",
       "bytes": 2438906,
+      "sha256": "48ff55068a7a88eda781e7b28b7e4d35a49196c5ab06ddc010588ede37e4abdb",
       "file": "ru.json"
     },
     {
       "iso2": "RW",
       "iso3": "RWA",
-      "name": "Ruanda",
+      "name": "Rwanda",
       "flag": "🇷🇼",
       "continent": "AF",
       "adm1Count": 5,
@@ -1982,12 +2135,13 @@
       "adm1Label": "Province",
       "adm2Label": "Districts",
       "bytes": 33783,
+      "sha256": "a42cfe6e46e02c008fb5124cf938f6ffa7da159f915a67e5b7bde3e86586e534",
       "file": "rw.json"
     },
     {
       "iso2": "SA",
       "iso3": "SAU",
-      "name": "Saudi-Arabien",
+      "name": "Saudi Arabia",
       "flag": "🇸🇦",
       "continent": "AS",
       "adm1Count": 13,
@@ -1995,12 +2149,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Governorate",
       "bytes": 279080,
+      "sha256": "f384aef98bf9de3f010fe42b817d4718b15cbc3f4b0550a20b752412afbc49c8",
       "file": "sa.json"
     },
     {
       "iso2": "SB",
       "iso3": "SLB",
-      "name": "Salomonen",
+      "name": "Solomon Islands",
       "flag": "🇸🇧",
       "continent": "OC",
       "adm1Count": 10,
@@ -2008,12 +2163,13 @@
       "adm1Label": "Province",
       "adm2Label": "Constituency",
       "bytes": 76185,
+      "sha256": "d6b31ab70c54ac04425925817b93cb8cf050c00657c6763093d74cc111b01255",
       "file": "sb.json"
     },
     {
       "iso2": "SC",
       "iso3": "SYC",
-      "name": "Seychellen",
+      "name": "Seychelles",
       "flag": "🇸🇨",
       "continent": "AF",
       "adm1Count": 27,
@@ -2021,6 +2177,7 @@
       "adm1Label": "Districts",
       "adm2Label": "Regions",
       "bytes": 16921,
+      "sha256": "1009741c8d1779d9c26c2ea72aed8c71ebdeab5c3958136e3b7919e320d79585",
       "file": "sc.json"
     },
     {
@@ -2034,12 +2191,13 @@
       "adm1Label": "Wilayat/State",
       "adm2Label": "District",
       "bytes": 154706,
+      "sha256": "7920abde25918236c14a4fba9b308fa381a6df9722769ccc27b6ff670ca9bed7",
       "file": "sd.json"
     },
     {
       "iso2": "SE",
       "iso3": "SWE",
-      "name": "Schweden",
+      "name": "Sweden",
       "flag": "🇸🇪",
       "continent": "EU",
       "adm1Count": 21,
@@ -2047,12 +2205,13 @@
       "adm1Label": "County",
       "adm2Label": "Municipality",
       "bytes": 267382,
+      "sha256": "b32ca3dd6688fac410173c3f6c223cf247eb097085a36f5a4e1bd481f3ee53e0",
       "file": "se.json"
     },
     {
       "iso2": "SG",
       "iso3": "SGP",
-      "name": "Singapur",
+      "name": "Singapore",
       "flag": "🇸🇬",
       "continent": "AS",
       "adm1Count": 5,
@@ -2060,12 +2219,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Divisions",
       "bytes": 19706,
+      "sha256": "42c6377610ae50dda7443f9ece350aed27b034a3f8655fe70755d7eb5d985f24",
       "file": "sg.json"
     },
     {
       "iso2": "SI",
       "iso3": "SVN",
-      "name": "Slowenien",
+      "name": "Slovenia",
       "flag": "🇸🇮",
       "continent": "EU",
       "adm1Count": 2,
@@ -2073,12 +2233,13 @@
       "adm1Label": "Macroregions",
       "adm2Label": "Districts",
       "bytes": 108047,
+      "sha256": "4e819fd4938dbf2bd131ea1ba124b3ae859c4432da8d81d55882dc1d57f74d73",
       "file": "si.json"
     },
     {
       "iso2": "SK",
       "iso3": "SVK",
-      "name": "Slowakei",
+      "name": "Slovakia",
       "flag": "🇸🇰",
       "continent": "EU",
       "adm1Count": 8,
@@ -2086,6 +2247,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Okres",
       "bytes": 103381,
+      "sha256": "10ed53d9dc68179e30c25cc2ea7b24e06407f36ea37cd4aa1116ca4139e02e7a",
       "file": "sk.json"
     },
     {
@@ -2099,6 +2261,7 @@
       "adm1Label": "Province",
       "adm2Label": "Districts",
       "bytes": 41346,
+      "sha256": "23443e51d39dd0ff7ec4b520bab128f79acc5e632321947cb5868993d000f5e5",
       "file": "sl.json"
     },
     {
@@ -2111,6 +2274,7 @@
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 2678,
+      "sha256": "b76870cf43cbaeab17c1a3d73dac0304dcc030b29e4319f3c59cf28fcdbe4ec0",
       "file": "sm.json"
     },
     {
@@ -2124,6 +2288,7 @@
       "adm1Label": "region",
       "adm2Label": "department",
       "bytes": 63371,
+      "sha256": "7d7394d266b99fa6a169f5de38e877b3df81836eb6b5ad8074c51f821e32bc70",
       "file": "sn.json"
     },
     {
@@ -2137,6 +2302,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 53080,
+      "sha256": "9f2575a429b7db6a8ecbcb38f78cfb626e766b56a1a93c12e73411632103064f",
       "file": "so.json"
     },
     {
@@ -2150,12 +2316,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Ressorten",
       "bytes": 50328,
+      "sha256": "7067cfaf9f5536ab0ebaf562a2f05255d66310661e4317a64f306ccb1110462b",
       "file": "sr.json"
     },
     {
       "iso2": "ST",
       "iso3": "STP",
-      "name": "São Tomé und Príncipe",
+      "name": "São Tomé & Príncipe",
       "flag": "🇸🇹",
       "continent": "AF",
       "adm1Count": 2,
@@ -2163,6 +2330,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 5164,
+      "sha256": "abc9fc8a1b3abdaecce4e95edca7630816514fb93bbe229113d94b67d8ff0f0d",
       "file": "st.json"
     },
     {
@@ -2176,12 +2344,13 @@
       "adm1Label": "Departments",
       "adm2Label": "Municipalities",
       "bytes": 94103,
+      "sha256": "cf1db3bb95b4ab7acc41d6e23142b461cd7d053d84b5b0afdc88db29be3d3e8a",
       "file": "sv.json"
     },
     {
       "iso2": "SY",
       "iso3": "SYR",
-      "name": "Syrien",
+      "name": "Syria",
       "flag": "🇸🇾",
       "continent": "AS",
       "adm1Count": 14,
@@ -2189,6 +2358,7 @@
       "adm1Label": "Governorate",
       "adm2Label": "District",
       "bytes": 71549,
+      "sha256": "ba131a323d25012e4ca3e8be658f2c64555e96bfe736ecf88be0fe28f97c0e15",
       "file": "sy.json"
     },
     {
@@ -2202,12 +2372,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 33420,
+      "sha256": "bd21204724e15b9d82aea7b62ab96d93f224e694eb537a15e6972950d0d8b9f5",
       "file": "sz.json"
     },
     {
       "iso2": "TD",
       "iso3": "TCD",
-      "name": "Tschad",
+      "name": "Chad",
       "flag": "🇹🇩",
       "continent": "AF",
       "adm1Count": 23,
@@ -2215,6 +2386,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Departments",
       "bytes": 59208,
+      "sha256": "344e0d645ae528011c52022c0aea0f82d7c41fdac42e77b8855dd0e527246434",
       "file": "td.json"
     },
     {
@@ -2228,6 +2400,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Prefectures",
       "bytes": 31727,
+      "sha256": "7c0c6f09247b779b56c9eade2f472e30e4f72e6ccfd90cec08684585d3c73169",
       "file": "tg.json"
     },
     {
@@ -2241,12 +2414,13 @@
       "adm1Label": "Regions",
       "adm2Label": "districts",
       "bytes": 577695,
+      "sha256": "f6651cb13740e3b9f14a0e6372f58ba91e5db0f9a5125770365848cda0f36172",
       "file": "th.json"
     },
     {
       "iso2": "TJ",
       "iso3": "TJK",
-      "name": "Tadschikistan",
+      "name": "Tajikistan",
       "flag": "🇹🇯",
       "continent": "AS",
       "adm1Count": 5,
@@ -2254,6 +2428,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 68378,
+      "sha256": "992866b2b0bb42e5a9f5c386020df438ae4a7332a813d8ab4d29f33d2471b990",
       "file": "tj.json"
     },
     {
@@ -2267,6 +2442,7 @@
       "adm1Label": "Municipalities",
       "adm2Label": "Administrative Posts",
       "bytes": 41412,
+      "sha256": "ce6b7286b9342c9916ba44bfd6085168d4ad2e54f8b84a2fd8c01174f37bfd9a",
       "file": "tl.json"
     },
     {
@@ -2280,12 +2456,13 @@
       "adm1Label": "Regions (Welayat)",
       "adm2Label": "Districts",
       "bytes": 39284,
+      "sha256": "93e1a3e974c33f8376eada63d182313f3e22f1f566e9f951be487b0ba19943fc",
       "file": "tm.json"
     },
     {
       "iso2": "TN",
       "iso3": "TUN",
-      "name": "Tunesien",
+      "name": "Tunisia",
       "flag": "🇹🇳",
       "continent": "AF",
       "adm1Count": 24,
@@ -2293,6 +2470,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 150153,
+      "sha256": "3d395300e505dd4042a1110136f95cfaac679b53a2ab15b54abd0879f356127a",
       "file": "tn.json"
     },
     {
@@ -2306,12 +2484,13 @@
       "adm1Label": "Regions",
       "adm2Label": "district",
       "bytes": 12989,
+      "sha256": "edbd5a78c541baebfdab974d3452a66f4873723b91cbc4c0461f715fd862183d",
       "file": "to.json"
     },
     {
       "iso2": "TR",
       "iso3": "TUR",
-      "name": "Türkei",
+      "name": "Türkiye",
       "flag": "🇹🇷",
       "continent": "AS",
       "adm1Count": 81,
@@ -2319,18 +2498,20 @@
       "adm1Label": "province",
       "adm2Label": "Districts",
       "bytes": 642639,
+      "sha256": "329a4a15aa435e189a8c14d70aa1f0aeb88c7c8c0bc88ad36bf1f9945f564234",
       "file": "tr.json"
     },
     {
       "iso2": "TT",
       "iso3": "TTO",
-      "name": "Trinidad und Tobago",
+      "name": "Trinidad & Tobago",
       "flag": "🇹🇹",
       "continent": "NA",
       "adm1Count": 14,
       "adm2Count": 0,
       "adm1Label": "Regions",
       "bytes": 7096,
+      "sha256": "c1aae5eb2ca86340be2c13f05ef0ea586684b0b45559b40150ff27ca5768bef7",
       "file": "tt.json"
     },
     {
@@ -2344,6 +2525,7 @@
       "adm1Label": "Regions",
       "adm2Label": "village",
       "bytes": 6960,
+      "sha256": "fe19793106be6e1372c4618e79e7e668863be9cc4f799d608eaa1ba5d7d1d113",
       "file": "tv.json"
     },
     {
@@ -2357,12 +2539,13 @@
       "adm1Label": "Chinese Taipei",
       "adm2Label": "Townships",
       "bytes": 150260,
+      "sha256": "9d316ffd623ec08eb07122f868ddb1d1b835c9fc5efe4839591e3e776f90b06e",
       "file": "tw.json"
     },
     {
       "iso2": "TZ",
       "iso3": "TZA",
-      "name": "Tansania",
+      "name": "Tanzania",
       "flag": "🇹🇿",
       "continent": "AF",
       "adm1Count": 31,
@@ -2370,6 +2553,7 @@
       "adm1Label": "United Republic of Tanzania",
       "adm2Label": "Districts",
       "bytes": 349596,
+      "sha256": "1c15c2baae28768c40ea352ba1a41e5fe4703e6ca647dadfbb8d58a64b7b4d8d",
       "file": "tz.json"
     },
     {
@@ -2383,6 +2567,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Raions",
       "bytes": 291900,
+      "sha256": "bf8e71b2e648a0976eacb3dfa92ff52e88c3d0998267301d3240ce05bfd8263f",
       "file": "ua.json"
     },
     {
@@ -2396,12 +2581,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Counties",
       "bytes": 118038,
+      "sha256": "72b54ee51a8c7512d39d945268e2290687507cddb85fbf93ec1a0a85ff8a6ea8",
       "file": "ug.json"
     },
     {
       "iso2": "US",
       "iso3": "USA",
-      "name": "Vereinigte Staaten",
+      "name": "United States",
       "flag": "🇺🇸",
       "continent": "NA",
       "adm1Count": 56,
@@ -2409,6 +2595,7 @@
       "adm1Label": "States and Territories",
       "adm2Label": "Counties",
       "bytes": 1375412,
+      "sha256": "7654b909370bf49406309543826885556f10c66adaa4871c2d9670db338e62fa",
       "file": "us.json"
     },
     {
@@ -2422,12 +2609,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Municipalities",
       "bytes": 128805,
+      "sha256": "0c73fb59db7bf1bbad0b2de0ea17a540e286dceff383f7aadb533702ba68b465",
       "file": "uy.json"
     },
     {
       "iso2": "UZ",
       "iso3": "UZB",
-      "name": "Usbekistan",
+      "name": "Uzbekistan",
       "flag": "🇺🇿",
       "continent": "AS",
       "adm1Count": 14,
@@ -2435,18 +2623,20 @@
       "adm1Label": "Province",
       "adm2Label": "Tuman",
       "bytes": 150975,
+      "sha256": "6e85106fdcab61970880d92261049d884784f2b440657d733bdb9af7e8cb89b0",
       "file": "uz.json"
     },
     {
       "iso2": "VC",
       "iso3": "VCT",
-      "name": "St. Vincent und die Grenadinen",
+      "name": "St. Vincent & Grenadines",
       "flag": "🇻🇨",
       "continent": "NA",
       "adm1Count": 6,
       "adm2Count": 0,
       "adm1Label": "Parishes",
       "bytes": 2905,
+      "sha256": "0ea45940944b2b0f8371a0a4cd8a805319978d652cdb650c2f9823bb5da7a982",
       "file": "vc.json"
     },
     {
@@ -2460,6 +2650,7 @@
       "adm1Label": "Estados",
       "adm2Label": "Municipios",
       "bytes": 291774,
+      "sha256": "2867e4418ef24d3fb5d04d4a36232176fe599519348b40b45f5f7983a19303e0",
       "file": "ve.json"
     },
     {
@@ -2473,6 +2664,7 @@
       "adm1Label": "Municipalities and Provinces",
       "adm2Label": "District",
       "bytes": 407002,
+      "sha256": "4cfd76ed0b511e9634fb531275a47edaced5b46599f3d7ceb508d265deb79a83",
       "file": "vn.json"
     },
     {
@@ -2486,6 +2678,7 @@
       "adm1Label": "Regions",
       "adm2Label": "Area Council",
       "bytes": 48224,
+      "sha256": "255735496511384c027176018191c58984e421e5287c501a780f4b3c664c096e",
       "file": "vu.json"
     },
     {
@@ -2499,12 +2692,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 19915,
+      "sha256": "e0a1986c662b1652ca1105d33d33d7f29992512d202f9c9b2eeb13f0e2f1ceff",
       "file": "ws.json"
     },
     {
       "iso2": "YE",
       "iso3": "YEM",
-      "name": "Jemen",
+      "name": "Yemen",
       "flag": "🇾🇪",
       "continent": "AS",
       "adm1Count": 22,
@@ -2512,12 +2706,13 @@
       "adm1Label": "Regions",
       "adm2Label": "Districts",
       "bytes": 169025,
+      "sha256": "fc325299db45258b797139fb5420902af9cf38fa06d77467bdc5964af922c247",
       "file": "ye.json"
     },
     {
       "iso2": "ZA",
       "iso3": "ZAF",
-      "name": "Südafrika",
+      "name": "South Africa",
       "flag": "🇿🇦",
       "continent": "AF",
       "adm1Count": 9,
@@ -2525,12 +2720,13 @@
       "adm1Label": "Province",
       "adm2Label": "District municipality",
       "bytes": 217478,
+      "sha256": "5038210063fea213821b7119768b1143dcd17f518d02b2f8966e2bc65e3f9d59",
       "file": "za.json"
     },
     {
       "iso2": "ZM",
       "iso3": "ZMB",
-      "name": "Sambia",
+      "name": "Zambia",
       "flag": "🇿🇲",
       "continent": "AF",
       "adm1Count": 10,
@@ -2538,12 +2734,13 @@
       "adm1Label": "Province",
       "adm2Label": "Districts",
       "bytes": 247071,
+      "sha256": "b1f1c91423f16225e05a6c2f2a1e68bd6956e82a00ab47ccfab7c891cd0979a6",
       "file": "zm.json"
     },
     {
       "iso2": "ZW",
       "iso3": "ZWE",
-      "name": "Simbabwe",
+      "name": "Zimbabwe",
       "flag": "🇿🇼",
       "continent": "AF",
       "adm1Count": 10,
@@ -2551,6 +2748,7 @@
       "adm1Label": "Province",
       "adm2Label": "District",
       "bytes": 139036,
+      "sha256": "3bdd4b2df959bb8e7296d15eb66e06014ed214bd1ec1091cf3503fa0d4b14cc8",
       "file": "zw.json"
     }
   ]

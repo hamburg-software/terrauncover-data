@@ -18,10 +18,12 @@ import {
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SCRIPT = resolve(HERE, 'purge-cdn.mjs');
 
-test('purge-cdn: normalizePurgePath allows festivals/tunnels/rail and rejects drafts/traversal/other', () => {
+test('purge-cdn: normalizePurgePath allows festivals/tunnels/rail/regions and rejects drafts/traversal/other', () => {
   assert.equal(normalizePurgePath('festivals/index.json'), 'festivals/index.json');
   assert.equal(normalizePurgePath('./tunnels/it.json'), 'tunnels/it.json');
   assert.equal(normalizePurgePath('/rail/us-ca.json'), 'rail/us-ca.json');
+  assert.equal(normalizePurgePath('regions/index.json'), 'regions/index.json');
+  assert.equal(normalizePurgePath('./regions/de.json'), 'regions/de.json');
   assert.equal(normalizePurgePath('festivals\\_drafts\\foo.json'), null);
   assert.equal(normalizePurgePath('festivals/_drafts/festival_x.json'), null);
   assert.equal(normalizePurgePath('festivals/../README.md'), null);

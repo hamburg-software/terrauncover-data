@@ -1,7 +1,9 @@
-Open Database License (ODbL) v1.0 — Datenlizenz
+Open Database License (ODbL) v1.0 & Open-Data-Lizenzen — Datenlizenz
 
-Alle Daten in diesem Repository (Verzeichnisse `tunnels/`, `rail/` und `festivals/`, einschließlich der
-Katalogdateien) stehen unter der Open Database License (ODbL) v1.0.
+Die OpenStreetMap-basierten und eigenen Datensätze in diesem Repository (Verzeichnisse `tunnels/`, `rail/`
+und `festivals/`, einschließlich ihrer Katalogdateien) stehen unter der Open Database License (ODbL) v1.0;
+die weltweiten Verwaltungsgrenzen unter `regions/` stammen aus geoBoundaries (`gbOpen`, CC BY 4.0 / ODbL /
+Public Domain gemäß jeweiliger Länderlizenz).
 
 Vollständiger Lizenztext: https://opendatacommons.org/licenses/odbl/1-0/
 Human-readable summary:  https://opendatacommons.org/licenses/odbl/summary/

@@ -1,19 +1,21 @@
 # TerraUncover data
 
 Static, versioned geodata for the **TerraUncover** app (offline tunnel bridging, offline rail
-networks for automatic train detection, festival layouts, and — planned — typical flight routes).
-Served through jsDelivr; the app bundles a small core and caches the rest on device.
+networks for automatic train detection, worldwide Admin-1/Admin-2 administrative boundaries, and
+festival layouts). Served through jsDelivr and downloaded on demand by the app.
 
-**Data licence: [ODbL 1.0](LICENSE-DATA)** (tunnels and rail networks derive from OpenStreetMap).
+**Data licences: [ODbL 1.0 / CC BY 4.0 / Open Data](LICENSE-DATA)** (tunnels and rail networks derive from OpenStreetMap under ODbL 1.0; administrative regions derive from geoBoundaries `gbOpen`).
 **Scripts licence: [MIT](LICENSE).**
 
 ## Layout
 
 ```
 tunnels/index.json          catalog of downloadable tunnel regions
-tunnels/<cc>.json           one file per ISO-3166-1 alpha-2 country (lowercase)
+tunnels/<cc>.json           one file per ISO-3166-1 alpha-2 country or ISO-3166-2 subregion
 rail/index.json             catalog of downloadable worldwide rail regions
 rail/<id>.json              rail tracks + stations per country or ISO-3166-2 subregion (≤ 8 MiB)
+regions/index.json          catalog of downloadable worldwide Admin-1/Admin-2 boundary packs (SHA-256 verified)
+regions/<cc>.json           Admin-1 / Admin-2 boundary polygons per ISO-3166-1 alpha-2 country (geoBoundaries gbOpen)
 festivals/index.json        festival catalog (published festivals only, incl. geo.json & relays.json checksums)
 festivals/geo.json          continent -> region -> country hierarchy (249 ISO-3166-1 entries, 6 languages)
 festivals/relays.json       public Nostr relays for Festival VS-Camps (2–8 wss:// relays, SHA-256 verified)
@@ -23,15 +25,15 @@ tools/validate.mjs          schema/size/checksum validator (run in CI)
 tools/purge-cdn.mjs         jsDelivr cache purge helper (run automatically on push to main)
 ```
 
-Countries bundled with the app (`DE AT CH FR BE NL LU DK PL CZ` for tunnels; `DE` for rail) are
-intentionally absent from their respective catalogs — they ship inside the binary and are only ever
-updated via an app release.
+Since TerraUncover 4.9.2, no country tunnel or rail payloads are bundled inside the app binary: every
+country (including `DE AT CH FR BE NL LU DK PL CZ`) is listed in its catalog and downloaded on demand.
 
 ## URLs
 
 ```
 https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/tunnels/index.json
 https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/rail/index.json
+https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/regions/index.json
 https://cdn.jsdelivr.net/gh/hamburg-software/terrauncover-data@main/festivals/index.json
 ```
 
@@ -133,8 +135,8 @@ Neue Festivals weltweit werden **ausschließlich** über dieses Daten-Repo verö
 Offline rail networks (tracks, stations/halts, and precomputed `sharedCorridor` flags for parallel
 roads within 60 m / ≤ 30°) built exclusively from local Geofabrik OSM PBF extracts (ODbL 1.0).
 The app downloads matching regions by `bbox` to detect train rides offline (excluding `railway=tram`
-and industrial/military/test/tourism tracks). Germany (`DE`) is bundled inside the app and listed
-under `bundled: ["DE"]` rather than `regions`.
+and industrial/military/test/tourism tracks). Since app 4.9.2, `bundled` is empty (`[]`) and all
+countries (including `DE`) are ordinary catalog downloads.
 
 Region IDs use ISO-3166-1 alpha-2 for whole countries (`FR`, `LU`, `CH`) and `ISO2-<SUB>`
 (`^[A-Z]{2}(-[A-Z0-9]{1,3})?$`, e.g. `US-CA`, `RU-CFD`, `JP-KAN`, `GB-ENG`) when large countries
@@ -186,6 +188,6 @@ repository is public. Never hand-edit a payload file: the checksum check fails t
 
 ## Provenance
 
-Contents were migrated on 2026-12-08 from the legacy secret gist
-`gist.github.com/Karl-von-Heinz/a4f087c3ef8affe9e094b42c1d8f50a7` (166 tunnel regions,
-18 festival layouts). The same payloads, unchanged, plus checksums.
+Initial tunnel and festival datasets were migrated on 2026-12-08 from the project's earlier v1
+static feed (166 tunnel regions, 18 festival layouts) and extended with SHA-256 checksums, worldwide
+rail networks, and 198 geoBoundaries administrative region packs.

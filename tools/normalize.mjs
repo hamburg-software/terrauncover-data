@@ -600,7 +600,80 @@ if (mode === 'tunnels' && paths[0]) {
   };
   writeFileSync(outPath, JSON.stringify(out, null, 1));
   console.log(`festivals: ${festivals.length} entries written to ${basename(outPath)}`);
+} else if (mode === 'regions' && paths[0]) {
+  const catalogPath = resolve(paths[0]);
+  const dir = dirname(catalogPath);
+  const prevCat = JSON.parse(readFileSync(catalogPath, 'utf8'));
+  const enRegionNames = new Intl.DisplayNames(['en'], { type: 'region' });
+  const REGION_ENTRY_ORDER = [
+    'iso2',
+    'iso3',
+    'name',
+    'flag',
+    'continent',
+    'adm1Count',
+    'adm2Count',
+    'adm1Label',
+    'adm2Label',
+    'bytes',
+    'sha256',
+    'file',
+  ];
+  const orderRegionEntry = (entry) => {
+    const out = {};
+    for (const k of REGION_ENTRY_ORDER) if (k in entry && entry[k] !== undefined) out[k] = entry[k];
+    for (const k of Object.keys(entry).sort()) if (!(k in out) && entry[k] !== undefined) out[k] = entry[k];
+    return out;
+  };
+  let updated = 0;
+  const countries = [];
+  for (const entry of prevCat.countries ?? []) {
+    const iso2 = String(entry.iso2 ?? '').toUpperCase();
+    const file = entry.file ?? `${iso2.toLowerCase()}.json`;
+    const filePath = resolve(dir, file);
+    if (!existsSync(filePath)) {
+      console.error(`missing region payload: ${file}`);
+      process.exit(1);
+    }
+    const buf = readFileSync(filePath);
+    const sha256 = createHash('sha256').update(buf).digest('hex');
+    const data = JSON.parse(buf.toString('utf8'));
+    const units = Array.isArray(data.units) ? data.units : [];
+    const adm1Count = units.filter((u) => u && u.kind === 'adm1').length;
+    const adm2Count = units.filter((u) => u && u.kind === 'adm2').length;
+    let intlName = entry.name;
+    try {
+      const candidate = enRegionNames.of(iso2);
+      if (candidate && candidate !== iso2) intlName = candidate;
+    } catch {
+      // keep existing fallback name
+    }
+    const next = orderRegionEntry({
+      ...entry,
+      iso2,
+      name: intlName,
+      adm1Count,
+      adm2Count,
+      adm1Label: data.adm1Label ?? entry.adm1Label,
+      ...(adm2Count > 0 ? { adm2Label: data.adm2Label ?? entry.adm2Label } : { adm2Label: undefined }),
+      bytes: buf.length,
+      sha256,
+      file,
+    });
+    if (canon(entry) !== canon(next)) updated++;
+    countries.push(next);
+  }
+  countries.sort((a, b) => (a.iso2 < b.iso2 ? -1 : a.iso2 > b.iso2 ? 1 : 0));
+  const unchanged = canon(prevCat.countries ?? []) === canon(countries);
+  const outCat = {
+    v: 1,
+    generatedAt: unchanged && prevCat.generatedAt ? prevCat.generatedAt : prevCat.generatedAt ?? Date.now(),
+    attribution: prevCat.attribution ?? 'geoBoundaries (CC BY 4.0 / ODbL / Public Domain)',
+    countries,
+  };
+  writeFileSync(catalogPath, JSON.stringify(outCat, null, 2) + '\n');
+  console.log(`regions: ${countries.length} countries, ${updated} entries refreshed`);
 } else {
-  console.error('usage: node tools/normalize.mjs tunnels <catalog.json> | rail <catalog.json> | festivals <in.json|dir> [out.json] [--scan]');
+  console.error('usage: node tools/normalize.mjs tunnels <catalog.json> | rail <catalog.json> | regions <catalog.json> | festivals <in.json|dir> [out.json] [--scan]');
   process.exit(2);
 }

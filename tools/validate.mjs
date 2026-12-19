@@ -871,13 +871,136 @@ if (existsSync(abs(railRel))) {
   }
 }
 
+// ---- regions (worldwide Admin-1 / Admin-2 boundary packs) ----
+const MAX_REGION_PAYLOAD_BYTES = 3_500_000;
+const regionsRel = 'regions/index.json';
+let regionsCat = null;
+if (existsSync(abs(regionsRel))) {
+  regionsCat = loadCatalog(regionsRel, MAX_CATALOG_BYTES);
+  if (regionsCat) {
+    if (regionsCat.v !== 1) fail(`${regionsRel}: v must be 1, got ${regionsCat.v}`);
+    if (typeof regionsCat.attribution !== 'string' || !regionsCat.attribution.includes('geoBoundaries')) {
+      fail(`${regionsRel}: missing geoBoundaries attribution`);
+    }
+    if (!Array.isArray(regionsCat.countries) || regionsCat.countries.length === 0) {
+      fail(`${regionsRel}: countries[] empty`);
+    }
+    const iso2Seen = new Set();
+    const fileSeen = new Set();
+    for (const c of regionsCat.countries ?? []) {
+      if (typeof c.iso2 !== 'string' || !/^[A-Z]{2}$/.test(c.iso2)) {
+        fail(`${regionsRel}: invalid iso2 "${c.iso2}"`);
+        continue;
+      }
+      if (iso2Seen.has(c.iso2)) fail(`${regionsRel}: duplicate iso2 ${c.iso2}`);
+      iso2Seen.add(c.iso2);
+      const expectedFile = `${c.iso2.toLowerCase()}.json`;
+      if (c.file !== expectedFile) {
+        fail(`${regionsRel}: ${c.iso2} file "${c.file}" must be "${expectedFile}"`);
+        continue;
+      }
+      if (fileSeen.has(c.file)) fail(`${regionsRel}: duplicate file ${c.file}`);
+      fileSeen.add(c.file);
+      if (typeof c.name !== 'string' || c.name.trim().length === 0) {
+        fail(`${regionsRel}: ${c.iso2} missing name`);
+      }
+      const rel = `regions/${c.file}`;
+      const p = abs(rel);
+      if (!existsSync(p)) {
+        fail(`${rel}: missing payload`);
+        continue;
+      }
+      const buf = readFileSync(p);
+      if (buf.length > MAX_REGION_PAYLOAD_BYTES) {
+        fail(`${rel}: ${buf.length} bytes exceeds region payload guard ${MAX_REGION_PAYLOAD_BYTES}`);
+      }
+      if (typeof c.bytes !== 'number' || c.bytes !== buf.length) {
+        fail(`${rel}: catalog bytes=${c.bytes} but file is ${buf.length}`);
+      }
+      if (typeof c.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(c.sha256)) {
+        fail(`${rel}: missing or invalid sha256 in catalog`);
+      } else {
+        const sha = createHash('sha256').update(buf).digest('hex');
+        if (sha !== c.sha256) {
+          fail(`${rel}: sha256 mismatch (catalog ${c.sha256.slice(0, 12)}…, file ${sha.slice(0, 12)}…)`);
+        }
+      }
+      let data;
+      try {
+        data = JSON.parse(buf.toString('utf8'));
+      } catch (e) {
+        fail(`${rel}: invalid JSON (${e.message})`);
+        continue;
+      }
+      if (!data || typeof data !== 'object' || data.v !== 1 || data.iso2 !== c.iso2) {
+        fail(`${rel}: invalid pack header (expected v=1, iso2=${c.iso2})`);
+        continue;
+      }
+      if (!Array.isArray(data.units) || data.units.length === 0) {
+        fail(`${rel}: units[] missing or empty`);
+        continue;
+      }
+      let adm1 = 0;
+      let adm2 = 0;
+      let badUnit = false;
+      for (let i = 0; i < data.units.length; i++) {
+        const u = data.units[i];
+        const b = u?.border;
+        const bbox = b?.bbox;
+        if (
+          !u ||
+          typeof u.id !== 'string' ||
+          !u.id ||
+          typeof u.label !== 'string' ||
+          !u.label ||
+          (u.kind !== 'adm1' && u.kind !== 'adm2') ||
+          typeof u.areaKm2 !== 'number' ||
+          u.areaKm2 <= 0 ||
+          !b ||
+          typeof b.scale !== 'number' ||
+          b.scale <= 0 ||
+          !Array.isArray(bbox) ||
+          bbox.length !== 4 ||
+          bbox.some((n) => typeof n !== 'number' || !Number.isFinite(n)) ||
+          bbox[0] < -90 ||
+          bbox[1] > 90 ||
+          bbox[0] > bbox[1] ||
+          bbox[2] < -180 ||
+          bbox[3] > 180 ||
+          bbox[2] > bbox[3] ||
+          !Array.isArray(b.parts) ||
+          b.parts.length === 0 ||
+          b.parts.some(
+            (part) =>
+              !part ||
+              !Array.isArray(part.rings) ||
+              part.rings.length === 0 ||
+              part.rings.some((ring) => !Array.isArray(ring) || ring.length < 6 || ring.length % 2 !== 0)
+          )
+        ) {
+          badUnit = true;
+          fail(`${rel}: invalid unit/border at index ${i}`);
+          break;
+        }
+        if (u.kind === 'adm1') adm1++;
+        else adm2++;
+      }
+      if (!badUnit) {
+        if (c.adm1Count !== adm1) fail(`${rel}: catalog adm1Count=${c.adm1Count} != payload ${adm1}`);
+        if (c.adm2Count !== adm2) fail(`${rel}: catalog adm2Count=${c.adm2Count} != payload ${adm2}`);
+      }
+    }
+  }
+}
+
 if (errors.length) {
   console.error(`✗ ${errors.length} problem(s):`);
   for (const e of errors) console.error('  - ' + e);
   process.exit(1);
 }
 const railSuffix = rail ? `, ${rail.regions?.length ?? 0} rail regions` : '';
+const regionsSuffix = regionsCat ? `, ${regionsCat.countries?.length ?? 0} admin-region countries` : '';
 const draftSuffix = draftCount > 0 ? `, ${draftCount} festival draft(s)` : '';
 const geoSuffix = geoSummary ? `, ${geoSummary.countryCodes.size} geo countries` : '';
 const relaysSuffix = relaysSummary ? `, ${relaysSummary.count} relays` : '';
-console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${relaysSuffix}${draftSuffix}${railSuffix}`);
+console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${relaysSuffix}${draftSuffix}${railSuffix}${regionsSuffix}`);
