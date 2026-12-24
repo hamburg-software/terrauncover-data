@@ -1,0 +1,231 @@
+{
+  "v": 1,
+  "id": "douro-portugal",
+  "name": {
+    "de": "Douro (Porto–Pocinho)",
+    "en": "Douro River (Porto–Pocinho)"
+  },
+  "kind": "river",
+  "waypoints": [
+    {
+      "name": "Porto",
+      "lat": 41.15022,
+      "lng": -8.61035,
+      "countryCode": "PT",
+      "osmType": "relation",
+      "osmId": 3372453,
+      "displayName": "Porto, Portugal"
+    },
+    {
+      "name": "Peso da Régua",
+      "lat": 41.1637,
+      "lng": -7.78758,
+      "countryCode": "PT",
+      "osmType": "relation",
+      "osmId": 4203811,
+      "displayName": "Peso da Régua, Vila Real, Portugal"
+    },
+    {
+      "name": "Pinhão",
+      "lat": 41.19105,
+      "lng": -7.546,
+      "countryCode": "PT",
+      "osmType": "relation",
+      "osmId": 4204530,
+      "displayName": "Pinhão, Alijó, Vila Real, Portugal"
+    },
+    {
+      "name": "Vila Nova de Foz Côa (Pocinho)",
+      "lat": 41.08184,
+      "lng": -7.14241,
+      "countryCode": "PT",
+      "osmType": "relation",
+      "osmId": 3984652,
+      "displayName": "Vila Nova de Foz Côa, Guarda, Portugal"
+    }
+  ],
+  "circles": [
+    {
+      "lat": 41.1506,
+      "lng": -8.58698,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15137,
+      "lng": -8.54024,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15213,
+      "lng": -8.4935,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.1529,
+      "lng": -8.44676,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15367,
+      "lng": -8.40002,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15443,
+      "lng": -8.35327,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.1552,
+      "lng": -8.30653,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15596,
+      "lng": -8.25979,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15673,
+      "lng": -8.21305,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.1575,
+      "lng": -8.1663,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15826,
+      "lng": -8.11956,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15903,
+      "lng": -8.07281,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15979,
+      "lng": -8.02606,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.16056,
+      "lng": -7.97932,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.16132,
+      "lng": -7.93257,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.16209,
+      "lng": -7.88582,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.16286,
+      "lng": -7.83908,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.16362,
+      "lng": -7.79233,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.1684,
+      "lng": -7.74603,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.17364,
+      "lng": -7.69979,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.17888,
+      "lng": -7.65354,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.18411,
+      "lng": -7.60729,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.18935,
+      "lng": -7.56103,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.18301,
+      "lng": -7.51629,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.1711,
+      "lng": -7.47227,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15919,
+      "lng": -7.42827,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.14729,
+      "lng": -7.38427,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.13538,
+      "lng": -7.34028,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.12348,
+      "lng": -7.2963,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.11158,
+      "lng": -7.25232,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.09968,
+      "lng": -7.20835,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.08779,
+      "lng": -7.16439,
+      "radiusM": 2500
+    },
+    {
+      "lat": 41.15022,
+      "lng": -8.61035,
+      "radiusM": 3000
+    },
+    {
+      "lat": 41.1637,
+      "lng": -7.78758,
+      "radiusM": 3000
+    },
+    {
+      "lat": 41.19105,
+      "lng": -7.546,
+      "radiusM": 3000
+    },
+    {
+      "lat": 41.08184,
+      "lng": -7.14241,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}

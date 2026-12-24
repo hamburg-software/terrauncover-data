@@ -1,0 +1,196 @@
+{
+  "v": 1,
+  "id": "mosel-deutschland",
+  "name": {
+    "de": "Mosel (Trier–Koblenz)",
+    "en": "Moselle River (Trier–Koblenz)"
+  },
+  "kind": "river",
+  "waypoints": [
+    {
+      "name": "Trier",
+      "lat": 49.75962,
+      "lng": 6.64419,
+      "countryCode": "DE",
+      "osmType": "relation",
+      "osmId": 172679,
+      "displayName": "Trier, Trierweiler, Rhineland-Palatinate, Germany"
+    },
+    {
+      "name": "Bernkastel-Kues",
+      "lat": 49.91574,
+      "lng": 7.07082,
+      "countryCode": "DE",
+      "osmType": "relation",
+      "osmId": 1258355,
+      "displayName": "Bernkastel-Kues, Landkreis Bernkastel-Wittlich, Rhineland-Palatinate, 54470, Germany"
+    },
+    {
+      "name": "Cochem",
+      "lat": 50.14839,
+      "lng": 7.16632,
+      "countryCode": "DE",
+      "osmType": "relation",
+      "osmId": 1259317,
+      "displayName": "Cochem, Landkreis Cochem-Zell, Rhineland-Palatinate, Germany"
+    },
+    {
+      "name": "Koblenz",
+      "lat": 50.35333,
+      "lng": 7.5944,
+      "countryCode": "DE",
+      "osmType": "relation",
+      "osmId": 62512,
+      "displayName": "Koblenz, Rhineland-Palatinate, Germany"
+    }
+  ],
+  "circles": [
+    {
+      "lat": 49.76848,
+      "lng": 6.66841,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.78621,
+      "lng": 6.71685,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.80394,
+      "lng": 6.76531,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.82168,
+      "lng": 6.81378,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.83942,
+      "lng": 6.86226,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.85717,
+      "lng": 6.91076,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.87492,
+      "lng": 6.95927,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.89268,
+      "lng": 7.00779,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.91044,
+      "lng": 7.05633,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.94013,
+      "lng": 7.08083,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.97489,
+      "lng": 7.0951,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.00966,
+      "lng": 7.10937,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.04442,
+      "lng": 7.12364,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.07919,
+      "lng": 7.13792,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.11397,
+      "lng": 7.15219,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.14861,
+      "lng": 7.16677,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.17013,
+      "lng": 7.21173,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.19166,
+      "lng": 7.2567,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.21319,
+      "lng": 7.30168,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.23474,
+      "lng": 7.34668,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.25629,
+      "lng": 7.39169,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.27784,
+      "lng": 7.43672,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.2994,
+      "lng": 7.48175,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.32097,
+      "lng": 7.5268,
+      "radiusM": 2500
+    },
+    {
+      "lat": 50.34254,
+      "lng": 7.57186,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.75962,
+      "lng": 6.64419,
+      "radiusM": 3000
+    },
+    {
+      "lat": 49.91574,
+      "lng": 7.07082,
+      "radiusM": 3000
+    },
+    {
+      "lat": 50.14839,
+      "lng": 7.16632,
+      "radiusM": 3000
+    },
+    {
+      "lat": 50.35333,
+      "lng": 7.5944,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}

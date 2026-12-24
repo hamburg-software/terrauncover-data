@@ -1,0 +1,255 @@
+{
+  "v": 1,
+  "id": "suedsee-tahiti",
+  "name": {
+    "de": "Südsee & Tahiti (Französisch-Polynesien)",
+    "en": "South Pacific & Tahiti (French Polynesia)"
+  },
+  "kind": "sea",
+  "waypoints": [
+    {
+      "name": "Papeete",
+      "lat": -17.53738,
+      "lng": -149.566,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 5829526,
+      "displayName": "Papeete, Windward Islands, French Polynesia, 98714, France"
+    },
+    {
+      "name": "Moorea",
+      "lat": -17.53331,
+      "lng": -149.8386,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 6083351,
+      "displayName": "Moorea-Maiao, Windward Islands, French Polynesia, 98728, France"
+    },
+    {
+      "name": "Bora Bora (Vaitape)",
+      "lat": -16.50652,
+      "lng": -151.75143,
+      "countryCode": "FR",
+      "osmType": "node",
+      "osmId": 269261093,
+      "displayName": "Vaitape, Bora-Bora, Leeward Islands, French Polynesia, 98730, France"
+    },
+    {
+      "name": "Raiatea (Uturoa)",
+      "lat": -16.72983,
+      "lng": -151.44403,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 10045848,
+      "displayName": "Uturoa, Leeward Islands, French Polynesia, 98735, France"
+    },
+    {
+      "name": "Papeete",
+      "lat": -17.53738,
+      "lng": -149.566,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 5829526,
+      "displayName": "Papeete, Windward Islands, French Polynesia, 98714, France"
+    }
+  ],
+  "circles": [
+    {
+      "lat": -17.53637,
+      "lng": -149.63633,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.53426,
+      "lng": -149.777,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.49671,
+      "lng": -149.90773,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.43154,
+      "lng": -150.03065,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.3663,
+      "lng": -150.15348,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.30098,
+      "lng": -150.27622,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.23559,
+      "lng": -150.39887,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.17012,
+      "lng": -150.52144,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.10457,
+      "lng": -150.64392,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.03896,
+      "lng": -150.76632,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.97327,
+      "lng": -150.88863,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.90751,
+      "lng": -151.01085,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.84167,
+      "lng": -151.13299,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.77577,
+      "lng": -151.25505,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.70979,
+      "lng": -151.37702,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.64374,
+      "lng": -151.4989,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.57762,
+      "lng": -151.6207,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.51142,
+      "lng": -151.74242,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.58161,
+      "lng": -151.64821,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.66265,
+      "lng": -151.53665,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.73931,
+      "lng": -151.4223,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.79489,
+      "lng": -151.29479,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.85039,
+      "lng": -151.16721,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.90581,
+      "lng": -151.03955,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.96115,
+      "lng": -150.91181,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.01641,
+      "lng": -150.784,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.0716,
+      "lng": -150.65611,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.1267,
+      "lng": -150.52815,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.18172,
+      "lng": -150.40011,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.23666,
+      "lng": -150.272,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.29152,
+      "lng": -150.14381,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.3463,
+      "lng": -150.01554,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.401,
+      "lng": -149.88719,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.45561,
+      "lng": -149.75877,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.51014,
+      "lng": -149.63028,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.53738,
+      "lng": -149.566,
+      "radiusM": 3000
+    },
+    {
+      "lat": -17.53331,
+      "lng": -149.8386,
+      "radiusM": 3000
+    },
+    {
+      "lat": -16.50652,
+      "lng": -151.75143,
+      "radiusM": 3000
+    },
+    {
+      "lat": -16.72983,
+      "lng": -151.44403,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}

@@ -1,0 +1,296 @@
+{
+  "v": 1,
+  "id": "seine-normandie",
+  "name": {
+    "de": "Seine & Normandie (Paris–Honfleur)",
+    "en": "Seine & Normandy (Paris–Honfleur)"
+  },
+  "kind": "river",
+  "waypoints": [
+    {
+      "name": "Paris",
+      "lat": 48.8535,
+      "lng": 2.34839,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 71525,
+      "displayName": "Paris, Ile-de-France, Metropolitan France, France"
+    },
+    {
+      "name": "Vernon",
+      "lat": 49.0932,
+      "lng": 1.48572,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 74780,
+      "displayName": "Vernon, Les Andelys, Eure, Normandy, Metropolitan France, 27200, France"
+    },
+    {
+      "name": "Rouen",
+      "lat": 49.44046,
+      "lng": 1.09397,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 75628,
+      "displayName": "Rouen, Seine-Maritime, Normandy, Metropolitan France, France"
+    },
+    {
+      "name": "Honfleur",
+      "lat": 49.41972,
+      "lng": 0.23389,
+      "countryCode": "FR",
+      "osmType": "relation",
+      "osmId": 126415,
+      "displayName": "Honfleur, Lisieux, Calvados, Normandy, Metropolitan France, 14600, France"
+    }
+  ],
+  "circles": [
+    {
+      "lat": 48.86044,
+      "lng": 2.32341,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.87433,
+      "lng": 2.27343,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.88822,
+      "lng": 2.22345,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.90211,
+      "lng": 2.17345,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.91601,
+      "lng": 2.12344,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.9299,
+      "lng": 2.07342,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.94381,
+      "lng": 2.02338,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.95771,
+      "lng": 1.97334,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.97162,
+      "lng": 1.92328,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.98553,
+      "lng": 1.87321,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.99945,
+      "lng": 1.82313,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.01337,
+      "lng": 1.77303,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.02729,
+      "lng": 1.72293,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.04121,
+      "lng": 1.67281,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.05514,
+      "lng": 1.62268,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.06908,
+      "lng": 1.57254,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.08301,
+      "lng": 1.52239,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.10092,
+      "lng": 1.47701,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.12963,
+      "lng": 1.44463,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.15834,
+      "lng": 1.41223,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.18706,
+      "lng": 1.37983,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.21579,
+      "lng": 1.34743,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.24452,
+      "lng": 1.31502,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.27326,
+      "lng": 1.2826,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.302,
+      "lng": 1.25017,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.33075,
+      "lng": 1.21774,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.3595,
+      "lng": 1.1853,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.38826,
+      "lng": 1.15285,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.41703,
+      "lng": 1.1204,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.44021,
+      "lng": 1.08379,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.43889,
+      "lng": 1.02894,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.43757,
+      "lng": 0.9741,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.43625,
+      "lng": 0.91926,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.43492,
+      "lng": 0.86443,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.4336,
+      "lng": 0.80959,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.43228,
+      "lng": 0.75475,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.43096,
+      "lng": 0.69992,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42964,
+      "lng": 0.64509,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42831,
+      "lng": 0.59026,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42699,
+      "lng": 0.53543,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42567,
+      "lng": 0.4806,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42435,
+      "lng": 0.42577,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42302,
+      "lng": 0.37095,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.4217,
+      "lng": 0.31612,
+      "radiusM": 2500
+    },
+    {
+      "lat": 49.42038,
+      "lng": 0.2613,
+      "radiusM": 2500
+    },
+    {
+      "lat": 48.8535,
+      "lng": 2.34839,
+      "radiusM": 3000
+    },
+    {
+      "lat": 49.0932,
+      "lng": 1.48572,
+      "radiusM": 3000
+    },
+    {
+      "lat": 49.44046,
+      "lng": 1.09397,
+      "radiusM": 3000
+    },
+    {
+      "lat": 49.41972,
+      "lng": 0.23389,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}

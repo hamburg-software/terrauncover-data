@@ -2,7 +2,7 @@
   "v": 1,
   "attribution": "© OpenStreetMap contributors (ODbL)",
   "license": "ODbL-1.0",
-  "generatedAt": "2026-12-24T17:36:18Z",
+  "generatedAt": "2026-12-24T17:50:14Z",
   "tours": [
     {
       "id": "nil-luxor-assuan",
@@ -343,6 +343,706 @@
         139.63438
       ],
       "sha256": "0d1d4f0d9f33e3c5cd0845378ccbf469fe9b01ef1aa8951c5d1ed7eb43a468ca"
+    },
+    {
+      "id": "karibik-westkaribik",
+      "name": {
+        "de": "Karibik-Kreuzfahrt (Westkaribik)",
+        "en": "Caribbean Cruise (Western Caribbean)"
+      },
+      "region": "caribbean",
+      "kind": "sea",
+      "file": "karibik-westkaribik.json",
+      "bytes": 13051,
+      "circleCount": 140,
+      "lengthKm": 2031,
+      "bbox": [
+        16.31674,
+        20.50143,
+        -88.19887,
+        -81.38078
+      ],
+      "sha256": "be203a88932f94ffddeed49611efe772153fcbb9fe0b5ec3b555991ab1af0510"
+    },
+    {
+      "id": "bahamas-nassau-freeport",
+      "name": {
+        "de": "Bahamas (Nassau & Freeport)",
+        "en": "Bahamas (Nassau & Freeport)"
+      },
+      "region": "caribbean",
+      "kind": "sea",
+      "file": "bahamas-nassau-freeport.json",
+      "bytes": 5237,
+      "circleCount": 49,
+      "lengthKm": 680.3,
+      "bbox": [
+        25.07823,
+        26.53568,
+        -80.1936,
+        -77.33834
+      ],
+      "sha256": "d2efd4cd0e167aa8b3c87d41641792da939bb74e84157becee0c9abefcbeafe8"
+    },
+    {
+      "id": "hawaii-inselwelt",
+      "name": {
+        "de": "Hawaii-Inselwelt",
+        "en": "Hawaiian Islands Cruise"
+      },
+      "region": "pacific",
+      "kind": "sea",
+      "file": "hawaii-inselwelt.json",
+      "bytes": 9020,
+      "circleCount": 90,
+      "lengthKm": 1286.1,
+      "bbox": [
+        19.70737,
+        21.97696,
+        -159.36877,
+        -155.08158
+      ],
+      "sha256": "c57a49139823c0ac003a22fd85a324e442dbd888a06a192b753e638f7f9eb520"
+    },
+    {
+      "id": "mexiko-pazifik",
+      "name": {
+        "de": "Mexikanische Riviera (Pazifik)",
+        "en": "Mexican Riviera (Pacific Coast)"
+      },
+      "region": "north-america",
+      "kind": "sea",
+      "file": "mexiko-pazifik.json",
+      "bytes": 14088,
+      "circleCount": 150,
+      "lengthKm": 2339.6,
+      "bbox": [
+        20.64072,
+        34.05369,
+        -118.24277,
+        -105.22031
+      ],
+      "sha256": "46171a6bada47fa86845984c881768c6697e4f7631b95642f8672dbcd295e5a9"
+    },
+    {
+      "id": "panama-kanal",
+      "name": {
+        "de": "Panama-Kanal & Westkaribik",
+        "en": "Panama Canal & Western Caribbean"
+      },
+      "region": "central-america",
+      "kind": "sea",
+      "file": "panama-kanal.json",
+      "bytes": 13878,
+      "circleCount": 150,
+      "lengthKm": 4659.4,
+      "bbox": [
+        9.3553,
+        26.12231,
+        -86.94359,
+        -75.54417
+      ],
+      "sha256": "6b1941f65424a39481d66df9573030573d0c445861eb8ccc8acbf0079194356d"
+    },
+    {
+      "id": "neuengland-kanada",
+      "name": {
+        "de": "Neuengland & Kanada",
+        "en": "New England & Canada"
+      },
+      "region": "north-america",
+      "kind": "sea",
+      "file": "neuengland-kanada.json",
+      "bytes": 12115,
+      "circleCount": 128,
+      "lengthKm": 1831.4,
+      "bbox": [
+        40.71273,
+        46.81374,
+        -74.00602,
+        -63.58595
+      ],
+      "sha256": "c965d5ba910b36703e2f030785d6a7477956bc6c633e1640a322746e539464ee"
+    },
+    {
+      "id": "chile-fjorde",
+      "name": {
+        "de": "Chilenische Fjorde & Patagonien",
+        "en": "Chilean Fjords & Patagonia"
+      },
+      "region": "south-america",
+      "kind": "sea",
+      "file": "chile-fjorde.json",
+      "bytes": 9205,
+      "circleCount": 93,
+      "lengthKm": 1333.7,
+      "bbox": [
+        -53.16257,
+        -41.4718,
+        -72.93959,
+        -70.90782
+      ],
+      "sha256": "a5ed214d5b55b4e92670c5a4e28035d5634c1c2214c696c22196824a9ec9b183"
+    },
+    {
+      "id": "suedamerika-ostkueste",
+      "name": {
+        "de": "Südamerika-Ostküste",
+        "en": "South America East Coast"
+      },
+      "region": "south-america",
+      "kind": "sea",
+      "file": "suedamerika-ostkueste.json",
+      "bytes": 14040,
+      "circleCount": 150,
+      "lengthKm": 3803.8,
+      "bbox": [
+        -34.90589,
+        -12.98225,
+        -58.38879,
+        -38.48128
+      ],
+      "sha256": "02670e3eb6b030dd84a53b88cd0fdd58b1d5504064a6a2b556b23b69fdd76f01"
+    },
+    {
+      "id": "galapagos",
+      "name": {
+        "de": "Galápagos-Inseln",
+        "en": "Galápagos Islands"
+      },
+      "region": "south-america",
+      "kind": "sea",
+      "file": "galapagos.json",
+      "bytes": 3134,
+      "circleCount": 21,
+      "lengthKm": 245.7,
+      "bbox": [
+        -0.95611,
+        -0.6518,
+        -90.96559,
+        -89.61019
+      ],
+      "sha256": "5b866306585956572472e91688a45875c96d10bc488c9740ea194d8e89897ce9"
+    },
+    {
+      "id": "british-isles",
+      "name": {
+        "de": "Britische Inseln",
+        "en": "British Isles"
+      },
+      "region": "northern-europe",
+      "kind": "sea",
+      "file": "british-isles.json",
+      "bytes": 11390,
+      "circleCount": 119,
+      "lengthKm": 1705.5,
+      "bbox": [
+        50.90253,
+        57.6884,
+        -6.26056,
+        -1.40419
+      ],
+      "sha256": "e6f6b69857c55230b9e7b86b994ad00c01247f70e9ade7697e141879c36a4991"
+    },
+    {
+      "id": "island-umrundung",
+      "name": {
+        "de": "Island-Umrundung",
+        "en": "Iceland Circumnavigation"
+      },
+      "region": "northern-europe",
+      "kind": "sea",
+      "file": "island-umrundung.json",
+      "bytes": 6736,
+      "circleCount": 64,
+      "lengthKm": 895.2,
+      "bbox": [
+        64.14598,
+        65.68264,
+        -21.94224,
+        -14.0049
+      ],
+      "sha256": "d173d3f00496a4065ffcc40b619098dfdd3bb6e33208c75608523e897478a9d6"
+    },
+    {
+      "id": "spanien-portugal-atlantik",
+      "name": {
+        "de": "Spanien, Portugal & Atlantikküste",
+        "en": "Spain, Portugal & Atlantic Coast"
+      },
+      "region": "western-europe",
+      "kind": "sea",
+      "file": "spanien-portugal-atlantik.json",
+      "bytes": 8541,
+      "circleCount": 87,
+      "lengthKm": 1220.4,
+      "bbox": [
+        38.70775,
+        44.84123,
+        -9.13659,
+        -0.58004
+      ],
+      "sha256": "cb21798a26e786574f3a05df521a04f111cda7508ae4d12d539177aff61f0e73"
+    },
+    {
+      "id": "kanaren-madeira-atlantik",
+      "name": {
+        "de": "Kanaren, Madeira & Lissabon",
+        "en": "Canary Islands, Madeira & Lisbon"
+      },
+      "region": "atlantic",
+      "kind": "sea",
+      "file": "kanaren-madeira-atlantik.json",
+      "bytes": 9974,
+      "circleCount": 106,
+      "lengthKm": 1529.8,
+      "bbox": [
+        28.12887,
+        38.70775,
+        -16.90868,
+        -9.13659
+      ],
+      "sha256": "0b3247f1d65cb2134c0eb3eeb67d1b02fc77565434c0ab86ed62452fbf5e35ed"
+    },
+    {
+      "id": "mittelmeer-ost",
+      "name": {
+        "de": "Östliches Mittelmeer",
+        "en": "Eastern Mediterranean Cruise"
+      },
+      "region": "mediterranean",
+      "kind": "sea",
+      "file": "mittelmeer-ost.json",
+      "bytes": 14166,
+      "circleCount": 150,
+      "lengthKm": 2397.7,
+      "bbox": [
+        36.44372,
+        45.43719,
+        12.33459,
+        28.97587
+      ],
+      "sha256": "d3f3d2a23fcd06e6c6d01cf6bc6a6b2fbffd77b715b8f2dc950defbab8ce857d"
+    },
+    {
+      "id": "zypern-levante",
+      "name": {
+        "de": "Zypern & Levante",
+        "en": "Cyprus & Levant"
+      },
+      "region": "mediterranean",
+      "kind": "sea",
+      "file": "zypern-levante.json",
+      "bytes": 7338,
+      "circleCount": 72,
+      "lengthKm": 1010.6,
+      "bbox": [
+        31.26324,
+        34.68529,
+        32.3055,
+        34.99839
+      ],
+      "sha256": "2bece74c1f324d72a27f44d044cb10a2b91c18b4e5e14b01cf63e47b67449836"
+    },
+    {
+      "id": "rotes-meer-aegypten",
+      "name": {
+        "de": "Rotes Meer (Ägypten & Jordanien)",
+        "en": "Red Sea (Egypt & Jordan)"
+      },
+      "region": "middle-east",
+      "kind": "sea",
+      "file": "rotes-meer-aegypten.json",
+      "bytes": 5126,
+      "circleCount": 48,
+      "lengthKm": 656.1,
+      "bbox": [
+        27.22256,
+        29.9745,
+        32.53709,
+        35.00754
+      ],
+      "sha256": "5439a5496854348aca183b38d1a2741fe1b40e695b7958b66621949c63b91a9b"
+    },
+    {
+      "id": "dubai-indischer-ozean",
+      "name": {
+        "de": "Dubai, Oman & Indischer Ozean",
+        "en": "Dubai, Oman & Indian Ocean"
+      },
+      "region": "indian-ocean",
+      "kind": "sea",
+      "file": "dubai-indischer-ozean.json",
+      "bytes": 13696,
+      "circleCount": 150,
+      "lengthKm": 3893.1,
+      "bbox": [
+        9.9679,
+        25.26472,
+        54.3774,
+        76.24444
+      ],
+      "sha256": "c255e8e0324d0c4a40bb24de52cf9c1d5464e6e3a6793f874be86ce3e38a9dad"
+    },
+    {
+      "id": "vietnam-halong",
+      "name": {
+        "de": "Vietnam-Küstenroute & Halong-Bucht",
+        "en": "Vietnam Coast & Ha Long Bay"
+      },
+      "region": "southeast-asia",
+      "kind": "sea",
+      "file": "vietnam-halong.json",
+      "bytes": 7406,
+      "circleCount": 75,
+      "lengthKm": 1059.2,
+      "bbox": [
+        12.24719,
+        21.00962,
+        106.67904,
+        109.18921
+      ],
+      "sha256": "4623879ee47ce3c5816aef3153a7fc5ef65c3ae3ede17ad3ba6ec0380c731ce5"
+    },
+    {
+      "id": "suedchina-hongkong",
+      "name": {
+        "de": "Südchina, Hongkong & Südkorea",
+        "en": "South China, Hong Kong & South Korea"
+      },
+      "region": "east-asia",
+      "kind": "sea",
+      "file": "suedchina-hongkong.json",
+      "bytes": 13580,
+      "circleCount": 150,
+      "lengthKm": 2569.9,
+      "bbox": [
+        22.28183,
+        36.06632,
+        114.15828,
+        129.07524
+      ],
+      "sha256": "dbede28bf5ab90252d43bb737f3346b3d2b580cb473e257ed1296ed5c01f39f9"
+    },
+    {
+      "id": "suedostasien-inseln",
+      "name": {
+        "de": "Südostasien-Inseln (Singapur–Andamanensee)",
+        "en": "Southeast Asia Islands (Singapore–Andaman Sea)"
+      },
+      "region": "southeast-asia",
+      "kind": "sea",
+      "file": "suedostasien-inseln.json",
+      "bytes": 7455,
+      "circleCount": 73,
+      "lengthKm": 1014.4,
+      "bbox": [
+        1.28992,
+        8.05924,
+        98.38915,
+        103.85191
+      ],
+      "sha256": "0c61a1d8eb3c0696280684f79b860c2b4325f77aee2851dbda38d71bbe487ba6"
+    },
+    {
+      "id": "indonesien-komodo",
+      "name": {
+        "de": "Indonesien (Bali, Komodo & Lombok)",
+        "en": "Indonesia (Bali, Komodo & Lombok)"
+      },
+      "region": "southeast-asia",
+      "kind": "sea",
+      "file": "indonesien-komodo.json",
+      "bytes": 7531,
+      "circleCount": 73,
+      "lengthKm": 1033.4,
+      "bbox": [
+        -8.695,
+        -8.49595,
+        115.21762,
+        119.89356
+      ],
+      "sha256": "663274797a62793bfad2b2b12e909dc23d354943c5e6b138286c3ee18f5cc1f9"
+    },
+    {
+      "id": "ganges-indien",
+      "name": {
+        "de": "Ganges (Varanasi–Kolkata)",
+        "en": "Ganges River (Varanasi–Kolkata)"
+      },
+      "region": "south-asia",
+      "kind": "river",
+      "file": "ganges-indien.json",
+      "bytes": 13112,
+      "circleCount": 150,
+      "lengthKm": 683.1,
+      "bbox": [
+        22.57363,
+        25.60932,
+        83.00763,
+        88.3251
+      ],
+      "sha256": "70d5e573891142e26a73b0b4f016c51d9f4c5b575126c4d3af2a83efe106f7ab"
+    },
+    {
+      "id": "australien-ostkueste",
+      "name": {
+        "de": "Australien-Ostküste & Great Barrier Reef",
+        "en": "Australia East Coast & Great Barrier Reef"
+      },
+      "region": "oceania",
+      "kind": "sea",
+      "file": "australien-ostkueste.json",
+      "bytes": 14003,
+      "circleCount": 150,
+      "lengthKm": 4138.9,
+      "bbox": [
+        -33.86984,
+        -16.92067,
+        145.77219,
+        153.0235
+      ],
+      "sha256": "ce18cbbbcf9ce5e4a9a85438d2d47a58dcf41f9f71d1299e6894349fa9db521d"
+    },
+    {
+      "id": "neuseeland-nordinsel",
+      "name": {
+        "de": "Neuseeland (Nordinsel & Cookstraße)",
+        "en": "New Zealand (North Island & Cook Strait)"
+      },
+      "region": "oceania",
+      "kind": "sea",
+      "file": "neuseeland-nordinsel.json",
+      "bytes": 8217,
+      "circleCount": 80,
+      "lengthKm": 1135.4,
+      "bbox": [
+        -41.29093,
+        -36.85209,
+        174.00691,
+        176.16806
+      ],
+      "sha256": "d6b86c35fed8d32f7c773a2fad4ca7f1d013450e77de8e0af9ac715c9866f6d2"
+    },
+    {
+      "id": "suedsee-tahiti",
+      "name": {
+        "de": "Südsee & Tahiti (Französisch-Polynesien)",
+        "en": "South Pacific & Tahiti (French Polynesia)"
+      },
+      "region": "pacific",
+      "kind": "sea",
+      "file": "suedsee-tahiti.json",
+      "bytes": 4870,
+      "circleCount": 39,
+      "lengthKm": 522.1,
+      "bbox": [
+        -17.53738,
+        -16.50652,
+        -151.75143,
+        -149.566
+      ],
+      "sha256": "62a3f9fbe4830c4b279e5c2653eacbc405687619b3113691d45beeb1ba6c7bf9"
+    },
+    {
+      "id": "fidschi-inseln",
+      "name": {
+        "de": "Fidschi-Inseln",
+        "en": "Fiji Islands"
+      },
+      "region": "pacific",
+      "kind": "sea",
+      "file": "fidschi-inseln.json",
+      "bytes": 4293,
+      "circleCount": 38,
+      "lengthKm": 519.6,
+      "bbox": [
+        -18.14159,
+        -16.78022,
+        177.44828,
+        179.3329
+      ],
+      "sha256": "f67441ab56553b2641ba4b052339bc1e295c5193df599f77825b9a58a15333fc"
+    },
+    {
+      "id": "afrika-westkueste",
+      "name": {
+        "de": "Afrika-Westküste (Kanaren–Namibia)",
+        "en": "West Africa Coast (Canary Islands–Namibia)"
+      },
+      "region": "west-africa",
+      "kind": "sea",
+      "file": "afrika-westkueste.json",
+      "bytes": 13685,
+      "circleCount": 150,
+      "lengthKm": 7478.7,
+      "bbox": [
+        -22.95576,
+        28.12887,
+        -17.44794,
+        14.50711
+      ],
+      "sha256": "57e1a61b3f15ebc66e1b19f58f773a298ddc3bfe695f19bf5522ece02abf20b6"
+    },
+    {
+      "id": "suedafrika-kueste",
+      "name": {
+        "de": "Südafrika-Küste & Mosambik",
+        "en": "South Africa Coast & Mozambique"
+      },
+      "region": "southern-africa",
+      "kind": "sea",
+      "file": "suedafrika-kueste.json",
+      "bytes": 11649,
+      "circleCount": 125,
+      "lengthKm": 1806.6,
+      "bbox": [
+        -33.99911,
+        -25.96621,
+        18.41722,
+        32.56745
+      ],
+      "sha256": "ec3f8a63e84f9bcc5a1d9c96483c976253ab584123518f537d3c53e5973f067e"
+    },
+    {
+      "id": "madagaskar-ostafrika",
+      "name": {
+        "de": "Ostafrika, Madagaskar & Seychellen",
+        "en": "East Africa, Madagascar & Seychelles"
+      },
+      "region": "east-africa",
+      "kind": "sea",
+      "file": "madagaskar-ostafrika.json",
+      "bytes": 13619,
+      "circleCount": 150,
+      "lengthKm": 2773.3,
+      "bbox": [
+        -13.40541,
+        -4.05052,
+        39.20743,
+        55.45236
+      ],
+      "sha256": "804cad2ac2c78e003ef06f95f259743956b05551a2e4cca41090ad113152fe33"
+    },
+    {
+      "id": "douro-portugal",
+      "name": {
+        "de": "Douro (Porto–Pocinho)",
+        "en": "Douro River (Porto–Pocinho)"
+      },
+      "region": "western-europe",
+      "kind": "river",
+      "file": "douro-portugal.json",
+      "bytes": 4083,
+      "circleCount": 36,
+      "lengthKm": 125.3,
+      "bbox": [
+        41.08184,
+        41.19105,
+        -8.61035,
+        -7.14241
+      ],
+      "sha256": "209e170cbbdc6197fe2ec9a7144c69a203c4c7534667150f5cce919fb7eb2331"
+    },
+    {
+      "id": "rhone-frankreich",
+      "name": {
+        "de": "Rhône (Lyon–Arles)",
+        "en": "Rhône River (Lyon–Arles)"
+      },
+      "region": "western-europe",
+      "kind": "river",
+      "file": "rhone-frankreich.json",
+      "bytes": 6364,
+      "circleCount": 63,
+      "lengthKm": 234.7,
+      "bbox": [
+        43.67762,
+        45.75781,
+        4.63097,
+        4.87477
+      ],
+      "sha256": "bc9a4d95ae6483a3ecdf3c1b48cd9dce5cc47d714a5ed403b17af832336d143b"
+    },
+    {
+      "id": "seine-normandie",
+      "name": {
+        "de": "Seine & Normandie (Paris–Honfleur)",
+        "en": "Seine & Normandy (Paris–Honfleur)"
+      },
+      "region": "western-europe",
+      "kind": "river",
+      "file": "seine-normandie.json",
+      "bytes": 5190,
+      "circleCount": 49,
+      "lengthKm": 178.6,
+      "bbox": [
+        48.8535,
+        49.44046,
+        0.23389,
+        2.34839
+      ],
+      "sha256": "fa4a00f26aedc6f866b16c11f16f716844e3aed457671e9437ada151394ea090"
+    },
+    {
+      "id": "mosel-deutschland",
+      "name": {
+        "de": "Mosel (Trier–Koblenz)",
+        "en": "Moselle River (Trier–Koblenz)"
+      },
+      "region": "central-europe",
+      "kind": "river",
+      "file": "mosel-deutschland.json",
+      "bytes": 3576,
+      "circleCount": 29,
+      "lengthKm": 100,
+      "bbox": [
+        49.75962,
+        50.35333,
+        6.64419,
+        7.5944
+      ],
+      "sha256": "eedb98ad2854761a0419c23c55693fb1630147877dad8290f0efc748dd4f0796"
+    },
+    {
+      "id": "wolga-russland",
+      "name": {
+        "de": "Wolga (Moskau–Samara)",
+        "en": "Volga River (Moscow–Samara)"
+      },
+      "region": "eastern-europe",
+      "kind": "river",
+      "file": "wolga-russland.json",
+      "bytes": 13922,
+      "circleCount": 150,
+      "lengthKm": 1178.2,
+      "bbox": [
+        53.19563,
+        57.76792,
+        37.61748,
+        50.10149
+      ],
+      "sha256": "dd33bed36e5feabc05a3de4d0a9f2a74084387ed1bacdc4873dfd3d4c753f84e"
+    },
+    {
+      "id": "nordkap-hurtigruten",
+      "name": {
+        "de": "Nordkap & Hurtigruten (Bergen–Kirkenes)",
+        "en": "North Cape & Hurtigruten (Bergen–Kirkenes)"
+      },
+      "region": "northern-europe",
+      "kind": "sea",
+      "file": "nordkap-hurtigruten.json",
+      "bytes": 11569,
+      "circleCount": 122,
+      "lengthKm": 1725.7,
+      "bbox": [
+        60.39431,
+        70.98026,
+        5.32592,
+        30.0449
+      ],
+      "sha256": "db794961af12926f4a01dd1d84e48a8221c6ea917089f2e7b0d42044aadf4efc"
     }
   ]
 }

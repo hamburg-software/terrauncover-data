@@ -26,7 +26,7 @@ test('tours: catalog header has required metadata and non-empty tours[]', () => 
   assert.equal(index.license, 'ODbL-1.0');
   assert.equal(typeof index.generatedAt, 'string');
   assert.ok(!Number.isNaN(Date.parse(index.generatedAt)), 'generatedAt must be valid ISO date');
-  assert.ok(Array.isArray(index.tours) && index.tours.length >= 17, 'tours[] must contain all 17 template tours');
+  assert.ok(Array.isArray(index.tours) && index.tours.length >= 52, 'tours[] must contain all 52 template tours');
 });
 
 test('tours: every catalog entry matches its payload (id, file, circleCount, bbox, sha256) with no stray files', () => {

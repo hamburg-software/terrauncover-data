@@ -1,0 +1,241 @@
+{
+  "v": 1,
+  "id": "fidschi-inseln",
+  "name": {
+    "de": "Fidschi-Inseln",
+    "en": "Fiji Islands"
+  },
+  "kind": "sea",
+  "waypoints": [
+    {
+      "name": "Suva",
+      "lat": -18.14159,
+      "lng": 178.44217,
+      "countryCode": "FJ",
+      "osmType": "node",
+      "osmId": 2289652909,
+      "displayName": "Suva, Rewa, Central, Fiji"
+    },
+    {
+      "name": "Lautoka",
+      "lat": -17.60461,
+      "lng": 177.44828,
+      "countryCode": "FJ",
+      "osmType": "node",
+      "osmId": 259289305,
+      "displayName": "Lautoka, Ba, Western, Fiji"
+    },
+    {
+      "name": "Savusavu",
+      "lat": -16.78022,
+      "lng": 179.3329,
+      "countryCode": "FJ",
+      "osmType": "node",
+      "osmId": 511971991,
+      "displayName": "Savusavu, Cakaudrove, Northern, Fiji"
+    },
+    {
+      "name": "Suva",
+      "lat": -18.14159,
+      "lng": 178.44217,
+      "countryCode": "FJ",
+      "osmType": "node",
+      "osmId": 2289652909,
+      "displayName": "Suva, Rewa, Central, Fiji"
+    }
+  ],
+  "circles": [
+    {
+      "lat": -18.10878,
+      "lng": 178.381,
+      "radiusM": 10000
+    },
+    {
+      "lat": -18.04311,
+      "lng": 178.25874,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.97736,
+      "lng": 178.13656,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.91153,
+      "lng": 178.01447,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.84563,
+      "lng": 177.89248,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.77965,
+      "lng": 177.77058,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.71359,
+      "lng": 177.64876,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.64746,
+      "lng": 177.52704,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.58522,
+      "lng": 177.49328,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.53016,
+      "lng": 177.62084,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.47503,
+      "lng": 177.74833,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.41981,
+      "lng": 177.87574,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.36451,
+      "lng": 178.00307,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.30913,
+      "lng": 178.13033,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.25367,
+      "lng": 178.25751,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.19813,
+      "lng": 178.38462,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.14252,
+      "lng": 178.51164,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.08682,
+      "lng": 178.63859,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.03104,
+      "lng": 178.76547,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.97519,
+      "lng": 178.89227,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.91925,
+      "lng": 179.01899,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.86324,
+      "lng": 179.14564,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.80715,
+      "lng": 179.27222,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.83923,
+      "lng": 179.29461,
+      "radiusM": 10000
+    },
+    {
+      "lat": -16.95263,
+      "lng": 179.22097,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.06599,
+      "lng": 179.14723,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.17933,
+      "lng": 179.0734,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.29264,
+      "lng": 178.99949,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.40592,
+      "lng": 178.92548,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.51918,
+      "lng": 178.85138,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.63241,
+      "lng": 178.77719,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.74561,
+      "lng": 178.70291,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.85878,
+      "lng": 178.62853,
+      "radiusM": 10000
+    },
+    {
+      "lat": -17.97193,
+      "lng": 178.55406,
+      "radiusM": 10000
+    },
+    {
+      "lat": -18.08504,
+      "lng": 178.47949,
+      "radiusM": 10000
+    },
+    {
+      "lat": -18.14159,
+      "lng": 178.44217,
+      "radiusM": 3000
+    },
+    {
+      "lat": -17.60461,
+      "lng": 177.44828,
+      "radiusM": 3000
+    },
+    {
+      "lat": -16.78022,
+      "lng": 179.3329,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}

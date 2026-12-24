@@ -1,0 +1,156 @@
+{
+  "v": 1,
+  "id": "galapagos",
+  "name": {
+    "de": "Galápagos-Inseln",
+    "en": "Galápagos Islands"
+  },
+  "kind": "sea",
+  "waypoints": [
+    {
+      "name": "Santa Rosa (nahe Baltra)",
+      "lat": -0.6518,
+      "lng": -90.40689,
+      "countryCode": "EC",
+      "osmType": "node",
+      "osmId": 677560883,
+      "displayName": "Santa Rosa, Parroquia Santa Rosa, Cantón Santa Cruz, Galápagos, 200106, Ecuador"
+    },
+    {
+      "name": "Puerto Ayora (Santa Cruz)",
+      "lat": -0.74717,
+      "lng": -90.31342,
+      "countryCode": "EC",
+      "osmType": "way",
+      "osmId": 24821672,
+      "displayName": "Puerto Ayora, Parroquia Bella Vista, Cantón Santa Cruz, Galápagos, Ecuador"
+    },
+    {
+      "name": "Puerto Baquerizo Moreno (San Cristóbal)",
+      "lat": -0.9026,
+      "lng": -89.61019,
+      "countryCode": "EC",
+      "osmType": "relation",
+      "osmId": 2677055,
+      "displayName": "Parroquia Puerto Baquerizo Moreno, Cantón San Cristóbal, Galápagos, Ecuador"
+    },
+    {
+      "name": "Puerto Villamil (Isabela)",
+      "lat": -0.95611,
+      "lng": -90.96559,
+      "countryCode": "EC",
+      "osmType": "node",
+      "osmId": 249596997,
+      "displayName": "Puerto Villamil, Parroquia Puerto Villamil, Cantón Isabela, Galápagos, Ecuador"
+    }
+  ],
+  "circles": [
+    {
+      "lat": -0.69822,
+      "lng": -90.36139,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.76044,
+      "lng": -90.2534,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.78851,
+      "lng": -90.12646,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.81657,
+      "lng": -89.99952,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.84462,
+      "lng": -89.87257,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.87268,
+      "lng": -89.74562,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.90073,
+      "lng": -89.61867,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.90741,
+      "lng": -89.73142,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.91255,
+      "lng": -89.86133,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.9177,
+      "lng": -89.99124,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.92283,
+      "lng": -90.12115,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.92797,
+      "lng": -90.25107,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.93309,
+      "lng": -90.38098,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.93822,
+      "lng": -90.51089,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.94334,
+      "lng": -90.64081,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.94845,
+      "lng": -90.77072,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.95356,
+      "lng": -90.90063,
+      "radiusM": 10000
+    },
+    {
+      "lat": -0.6518,
+      "lng": -90.40689,
+      "radiusM": 3000
+    },
+    {
+      "lat": -0.74717,
+      "lng": -90.31342,
+      "radiusM": 3000
+    },
+    {
+      "lat": -0.9026,
+      "lng": -89.61019,
+      "radiusM": 3000
+    },
+    {
+      "lat": -0.95611,
+      "lng": -90.96559,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}
