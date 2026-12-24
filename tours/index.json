@@ -2,7 +2,7 @@
   "v": 1,
   "attribution": "© OpenStreetMap contributors (ODbL)",
   "license": "ODbL-1.0",
-  "generatedAt": "2026-12-24T15:26:49Z",
+  "generatedAt": "2026-12-24T17:36:18Z",
   "tours": [
     {
       "id": "nil-luxor-assuan",
@@ -143,6 +143,206 @@
         18.95586
       ],
       "sha256": "464917851439e20d12872b4c26bee87f8b9efcb30546166d0f329b4fd9ae7c6a"
+    },
+    {
+      "id": "nil-kairo-assuan",
+      "name": {
+        "de": "Nilkreuzfahrt (Kairo–Assuan)",
+        "en": "Nile Cruise (Cairo–Aswan)"
+      },
+      "region": "north-africa",
+      "kind": "river",
+      "file": "nil-kairo-assuan.json",
+      "bytes": 14472,
+      "circleCount": 150,
+      "lengthKm": 746.6,
+      "bbox": [
+        24.09107,
+        30.04439,
+        30.75706,
+        32.94952
+      ],
+      "sha256": "9300792b509a0c78dcc45689e6a2fb44b220c5ba32e225e803ee5a257f7b4d8e"
+    },
+    {
+      "id": "nil-assuan-abu-simbel",
+      "name": {
+        "de": "Nasser-See (Assuan–Abu Simbel)",
+        "en": "Lake Nasser (Aswan–Abu Simbel)"
+      },
+      "region": "north-africa",
+      "kind": "river",
+      "file": "nil-assuan-abu-simbel.json",
+      "bytes": 5651,
+      "circleCount": 61,
+      "lengthKm": 232.6,
+      "bbox": [
+        22.36096,
+        24.09107,
+        31.61791,
+        32.89731
+      ],
+      "sha256": "d8791ddcc5d851f1a923fe59f47167a4df2ed753a0b31f52fffae5acf8bd8c51"
+    },
+    {
+      "id": "karibik-ostkaribik",
+      "name": {
+        "de": "Karibik-Kreuzfahrt (Ostkaribik)",
+        "en": "Caribbean Cruise (Eastern Caribbean)"
+      },
+      "region": "caribbean",
+      "kind": "sea",
+      "file": "karibik-ostkaribik.json",
+      "bytes": 14404,
+      "circleCount": 150,
+      "lengthKm": 5521.6,
+      "bbox": [
+        18.34146,
+        25.77416,
+        -86.94359,
+        -64.93352
+      ],
+      "sha256": "7996fe9c4ad9cc6bea158a2060f74b72860497ae21a4c4a31ed489b8e8e7fd40"
+    },
+    {
+      "id": "griechenland-aegaeis",
+      "name": {
+        "de": "Griechenland & Ägäis",
+        "en": "Greece & Aegean Sea"
+      },
+      "region": "mediterranean",
+      "kind": "sea",
+      "file": "griechenland-aegaeis.json",
+      "bytes": 10833,
+      "circleCount": 105,
+      "lengthKm": 1484.2,
+      "bbox": [
+        35.33908,
+        37.94316,
+        23.64706,
+        28.22737
+      ],
+      "sha256": "ee7199c024517439368cd4284cd00dfe4a4c81719b51afcd710c72ed0d300240"
+    },
+    {
+      "id": "adria-dalmatien",
+      "name": {
+        "de": "Adria & Dalmatien",
+        "en": "Adriatic & Dalmatia"
+      },
+      "region": "mediterranean",
+      "kind": "sea",
+      "file": "adria-dalmatien.json",
+      "bytes": 12224,
+      "circleCount": 128,
+      "lengthKm": 1837.9,
+      "bbox": [
+        39.62173,
+        45.43719,
+        12.33459,
+        19.91809
+      ],
+      "sha256": "a389112923297ec19a6552ff2ff273ffc3232b2c7556751c13a361d35a882c39"
+    },
+    {
+      "id": "alaska-inside-passage",
+      "name": {
+        "de": "Alaska (Inside Passage)",
+        "en": "Alaska (Inside Passage)"
+      },
+      "region": "north-america",
+      "kind": "sea",
+      "file": "alaska-inside-passage.json",
+      "bytes": 14039,
+      "circleCount": 150,
+      "lengthKm": 2958.9,
+      "bbox": [
+        47.60383,
+        59.45539,
+        -135.31533,
+        -122.33006
+      ],
+      "sha256": "b104474a1e03260d9156e08eb37ff57d1584f6a5c827deee304cc207e4ec66e0"
+    },
+    {
+      "id": "rhein-basel-arnheim",
+      "name": {
+        "de": "Rhein (Basel–Arnheim)",
+        "en": "Rhine (Basel–Arnhem)"
+      },
+      "region": "central-europe",
+      "kind": "river",
+      "file": "rhein-basel-arnheim.json",
+      "bytes": 13739,
+      "circleCount": 149,
+      "lengthKm": 565.5,
+      "bbox": [
+        47.55811,
+        51.98426,
+        5.91086,
+        8.43362
+      ],
+      "sha256": "49fddf9798446b5162b85f9add9fe73d6c7102e782abf88e238f9020c4d44f35"
+    },
+    {
+      "id": "mekong-siem-reap-saigon",
+      "name": {
+        "de": "Mekong (Siem Reap–Ho-Chi-Minh-Stadt)",
+        "en": "Mekong (Siem Reap–Ho Chi Minh City)"
+      },
+      "region": "southeast-asia",
+      "kind": "river",
+      "file": "mekong-siem-reap-saigon.json",
+      "bytes": 13364,
+      "circleCount": 146,
+      "lengthKm": 563.6,
+      "bbox": [
+        10.0362,
+        13.36176,
+        103.85903,
+        106.7166
+      ],
+      "sha256": "a321e8f43ffd3eb5afcc0fd23d6015561a1b4e17a1ea65d916c51ebb8f0528b5"
+    },
+    {
+      "id": "amazonas-manaus-santarem",
+      "name": {
+        "de": "Amazonas (Manaus–Santarém)",
+        "en": "Amazon (Manaus–Santarém)"
+      },
+      "region": "south-america",
+      "kind": "river",
+      "file": "amazonas-manaus-santarem.json",
+      "bytes": 13240,
+      "circleCount": 150,
+      "lengthKm": 592,
+      "bbox": [
+        -3.13163,
+        -2.43849,
+        -59.9825,
+        -54.69961
+      ],
+      "sha256": "11b37db22753e1d9919a73e2bf854e3f1590e69cf31e8bec361d3c1f1943ac13"
+    },
+    {
+      "id": "japan-kuestenroute",
+      "name": {
+        "de": "Japan-Küstenroute",
+        "en": "Japan Coastal Cruise"
+      },
+      "region": "east-asia",
+      "kind": "sea",
+      "file": "japan-kuestenroute.json",
+      "bytes": 8276,
+      "circleCount": 86,
+      "lengthKm": 1229.8,
+      "bbox": [
+        32.75016,
+        35.45034,
+        129.07524,
+        139.63438
+      ],
+      "sha256": "0d1d4f0d9f33e3c5cd0845378ccbf469fe9b01ef1aa8951c5d1ed7eb43a468ca"
     }
   ]
 }
