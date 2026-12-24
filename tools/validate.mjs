@@ -1001,6 +1001,236 @@ if (existsSync(abs(regionsRel))) {
   }
 }
 
+// ---- tours (optional until tours/index.json exists) ----
+const MAX_TOUR_PAYLOAD_BYTES = 512 * 1024;
+const MAX_TOUR_CIRCLES = 150;
+const VALID_TOUR_KINDS = new Set(['river', 'ferry', 'sea', 'ocean']);
+const VALID_OSM_TYPES = new Set(['node', 'way', 'relation']);
+const toursRel = 'tours/index.json';
+let toursCat = null;
+if (existsSync(abs(toursRel))) {
+  toursCat = loadCatalog(toursRel, MAX_CATALOG_BYTES);
+  if (toursCat) {
+    if (toursCat.v !== 1) fail(`${toursRel}: v must be 1, got ${toursCat.v}`);
+    if (
+      typeof toursCat.attribution !== 'string' ||
+      !toursCat.attribution.includes('OpenStreetMap') ||
+      !toursCat.attribution.includes('ODbL')
+    ) {
+      fail(`${toursRel}: missing ODbL OpenStreetMap attribution`);
+    }
+    if (toursCat.license !== 'ODbL-1.0') {
+      fail(`${toursRel}: license must be "ODbL-1.0", got ${toursCat.license}`);
+    }
+    if (typeof toursCat.generatedAt !== 'string' || Number.isNaN(Date.parse(toursCat.generatedAt))) {
+      fail(`${toursRel}: invalid generatedAt "${toursCat.generatedAt}"`);
+    }
+    if (!Array.isArray(toursCat.tours) || toursCat.tours.length === 0) {
+      fail(`${toursRel}: tours[] empty`);
+    }
+    const tourIds = new Set();
+    const tourFiles = new Set();
+    for (const t of toursCat.tours ?? []) {
+      if (!t || typeof t !== 'object' || Array.isArray(t)) {
+        fail(`${toursRel}: invalid tour entry`);
+        continue;
+      }
+      if (typeof t.id !== 'string' || !/^[a-z0-9][a-z0-9-]{0,63}$/.test(t.id)) {
+        fail(`${toursRel}: invalid tour id "${t.id}"`);
+        continue;
+      }
+      if (tourIds.has(t.id)) fail(`${toursRel}: duplicate tour id "${t.id}"`);
+      tourIds.add(t.id);
+
+      const expectedFile = `${t.id}.json`;
+      if (t.file !== expectedFile) {
+        fail(`${toursRel}: ${t.id} file "${t.file}" must be "${expectedFile}"`);
+        continue;
+      }
+      if (tourFiles.has(t.file)) fail(`${toursRel}: duplicate tour file "${t.file}"`);
+      tourFiles.add(t.file);
+
+      if (
+        !t.name ||
+        typeof t.name !== 'object' ||
+        typeof t.name.de !== 'string' ||
+        !t.name.de.trim() ||
+        typeof t.name.en !== 'string' ||
+        !t.name.en.trim()
+      ) {
+        fail(`${toursRel}: ${t.id} missing localized name {de, en}`);
+      }
+      if (typeof t.region !== 'string' || !t.region.trim()) {
+        fail(`${toursRel}: ${t.id} missing region`);
+      }
+      if (!VALID_TOUR_KINDS.has(t.kind)) {
+        fail(`${toursRel}: ${t.id} invalid kind "${t.kind}"`);
+      }
+      if (!Number.isInteger(t.circleCount) || t.circleCount < 1 || t.circleCount > MAX_TOUR_CIRCLES) {
+        fail(`${toursRel}: ${t.id} circleCount=${t.circleCount} must be integer in [1, ${MAX_TOUR_CIRCLES}]`);
+      }
+      if (typeof t.lengthKm !== 'number' || !Number.isFinite(t.lengthKm) || t.lengthKm <= 0) {
+        fail(`${toursRel}: ${t.id} invalid lengthKm=${t.lengthKm}`);
+      }
+      const bboxOk =
+        Array.isArray(t.bbox) &&
+        t.bbox.length === 4 &&
+        t.bbox.every((n) => typeof n === 'number' && Number.isFinite(n)) &&
+        t.bbox[0] >= -85 &&
+        t.bbox[1] <= 85 &&
+        t.bbox[0] <= t.bbox[1] &&
+        t.bbox[2] >= -180 &&
+        t.bbox[3] <= 180 &&
+        t.bbox[2] <= t.bbox[3];
+      if (!bboxOk) {
+        fail(`${toursRel}: ${t.id} has invalid bbox [s,n,w,e]`);
+      }
+
+      const rel = `tours/${t.file}`;
+      const p = abs(rel);
+      if (!existsSync(p)) {
+        fail(`${rel}: missing payload`);
+        continue;
+      }
+      const buf = readFileSync(p);
+      if (buf.length > MAX_TOUR_PAYLOAD_BYTES) {
+        fail(`${rel}: ${buf.length} bytes exceeds tour payload guard ${MAX_TOUR_PAYLOAD_BYTES}`);
+      }
+      if (t.bytes !== undefined && (typeof t.bytes !== 'number' || t.bytes !== buf.length)) {
+        fail(`${rel}: catalog bytes=${t.bytes} but file is ${buf.length}`);
+      }
+      if (typeof t.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(t.sha256)) {
+        fail(`${rel}: missing or invalid sha256 in catalog`);
+      } else {
+        const sha = createHash('sha256').update(buf).digest('hex');
+        if (sha !== t.sha256) {
+          fail(`${rel}: sha256 mismatch (catalog ${t.sha256.slice(0, 12)}…, file ${sha.slice(0, 12)}…)`);
+        }
+      }
+
+      let data;
+      try {
+        data = JSON.parse(buf.toString('utf8'));
+      } catch (e) {
+        fail(`${rel}: invalid JSON (${e.message})`);
+        continue;
+      }
+      if (!data || typeof data !== 'object' || Array.isArray(data)) {
+        fail(`${rel}: payload is not an object`);
+        continue;
+      }
+      if (data.v !== 1) fail(`${rel}: v must be 1, got ${data.v}`);
+      if (data.id !== t.id) fail(`${rel}: payload id "${data.id}" != catalog id "${t.id}"`);
+      if (data.kind !== t.kind) fail(`${rel}: payload kind "${data.kind}" != catalog kind "${t.kind}"`);
+      if (data.name?.de !== t.name?.de || data.name?.en !== t.name?.en) {
+        fail(`${rel}: payload name != catalog name`);
+      }
+      if (
+        typeof data.attribution !== 'string' ||
+        !data.attribution.includes('OpenStreetMap') ||
+        !data.attribution.includes('ODbL')
+      ) {
+        fail(`${rel}: missing ODbL OpenStreetMap attribution`);
+      }
+      if (data.license !== 'ODbL-1.0') {
+        fail(`${rel}: license must be "ODbL-1.0", got ${data.license}`);
+      }
+
+      let minLat = Infinity;
+      let maxLat = -Infinity;
+      let minLng = Infinity;
+      let maxLng = -Infinity;
+
+      if (!Array.isArray(data.waypoints) || data.waypoints.length === 0) {
+        fail(`${rel}: waypoints[] must contain at least one waypoint`);
+      } else {
+        for (let i = 0; i < data.waypoints.length; i++) {
+          const wp = data.waypoints[i];
+          if (
+            !wp ||
+            typeof wp !== 'object' ||
+            typeof wp.name !== 'string' ||
+            !wp.name.trim() ||
+            typeof wp.lat !== 'number' ||
+            !Number.isFinite(wp.lat) ||
+            wp.lat < -85 ||
+            wp.lat > 85 ||
+            typeof wp.lng !== 'number' ||
+            !Number.isFinite(wp.lng) ||
+            wp.lng < -180 ||
+            wp.lng > 180 ||
+            typeof wp.countryCode !== 'string' ||
+            !/^[A-Z]{2}$/.test(wp.countryCode) ||
+            !VALID_OSM_TYPES.has(wp.osmType) ||
+            !Number.isInteger(wp.osmId) ||
+            wp.osmId <= 0 ||
+            typeof wp.displayName !== 'string' ||
+            !wp.displayName.trim()
+          ) {
+            fail(`${rel}: invalid waypoint at index ${i}`);
+            break;
+          }
+          if (bboxOk && (wp.lat < t.bbox[0] || wp.lat > t.bbox[1] || wp.lng < t.bbox[2] || wp.lng > t.bbox[3])) {
+            fail(`${rel}: waypoint "${wp.name}" (${wp.lat}, ${wp.lng}) lies outside catalog bbox`);
+          }
+          if (wp.lat < minLat) minLat = wp.lat;
+          if (wp.lat > maxLat) maxLat = wp.lat;
+          if (wp.lng < minLng) minLng = wp.lng;
+          if (wp.lng > maxLng) maxLng = wp.lng;
+        }
+      }
+
+      if (!Array.isArray(data.circles) || data.circles.length === 0) {
+        fail(`${rel}: circles[] missing or empty`);
+      } else {
+        if (data.circles.length > MAX_TOUR_CIRCLES) {
+          fail(`${rel}: circles.length=${data.circles.length} exceeds ${MAX_TOUR_CIRCLES}`);
+        }
+        if (data.circles.length !== t.circleCount) {
+          fail(`${rel}: catalog circleCount=${t.circleCount} but payload has ${data.circles.length}`);
+        }
+        for (let i = 0; i < data.circles.length; i++) {
+          const c = data.circles[i];
+          if (
+            !c ||
+            typeof c !== 'object' ||
+            typeof c.lat !== 'number' ||
+            !Number.isFinite(c.lat) ||
+            c.lat < -85 ||
+            c.lat > 85 ||
+            typeof c.lng !== 'number' ||
+            !Number.isFinite(c.lng) ||
+            c.lng < -180 ||
+            c.lng > 180 ||
+            typeof c.radiusM !== 'number' ||
+            !Number.isFinite(c.radiusM) ||
+            c.radiusM < 100 ||
+            c.radiusM > 25000
+          ) {
+            fail(`${rel}: invalid circle at index ${i}`);
+            break;
+          }
+          if (bboxOk && (c.lat < t.bbox[0] || c.lat > t.bbox[1] || c.lng < t.bbox[2] || c.lng > t.bbox[3])) {
+            fail(`${rel}: circle[${i}] (${c.lat}, ${c.lng}) lies outside catalog bbox`);
+            break;
+          }
+          if (c.lat < minLat) minLat = c.lat;
+          if (c.lat > maxLat) maxLat = c.lat;
+          if (c.lng < minLng) minLng = c.lng;
+          if (c.lng > maxLng) maxLng = c.lng;
+        }
+      }
+
+      if (bboxOk && Number.isFinite(minLat)) {
+        const expectedBbox = [minLat, maxLat, minLng, maxLng];
+        if (expectedBbox.some((n, i) => Math.abs(n - t.bbox[i]) > 1e-4)) {
+          fail(`${rel}: catalog bbox [${t.bbox.join(', ')}] does not match payload bounds [${expectedBbox.join(', ')}]`);
+        }
+      }
+    }
+  }
+}
+
 if (errors.length) {
   console.error(`✗ ${errors.length} problem(s):`);
   for (const e of errors) console.error('  - ' + e);
@@ -1008,7 +1238,8 @@ if (errors.length) {
 }
 const railSuffix = rail ? `, ${rail.regions?.length ?? 0} rail regions` : '';
 const regionsSuffix = regionsCat ? `, ${regionsCat.countries?.length ?? 0} admin-region countries` : '';
+const toursSuffix = toursCat ? `, ${toursCat.tours?.length ?? 0} tours` : '';
 const draftSuffix = draftCount > 0 ? `, ${draftCount} festival draft(s)` : '';
 const geoSuffix = geoSummary ? `, ${geoSummary.countryCodes.size} geo countries` : '';
 const relaysSuffix = relaysSummary ? `, ${relaysSummary.count} relays` : '';
-console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${relaysSuffix}${draftSuffix}${railSuffix}${regionsSuffix}`);
+console.log(`✓ catalogs valid: ${tun?.regions.length ?? 0} tunnel regions, ${fest?.festivals.length ?? 0} festivals${geoSuffix}${relaysSuffix}${draftSuffix}${railSuffix}${regionsSuffix}${toursSuffix}`);

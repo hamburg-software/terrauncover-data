@@ -1,0 +1,684 @@
+{
+  "v": 1,
+  "id": "norwegen-fjorde",
+  "name": {
+    "de": "Norwegen-Fjorde",
+    "en": "Norwegian Fjords"
+  },
+  "kind": "sea",
+  "waypoints": [
+    {
+      "name": "Stavanger",
+      "lat": 58.96997,
+      "lng": 5.73181,
+      "countryCode": "NO",
+      "osmType": "relation",
+      "osmId": 10150658,
+      "displayName": "Stavanger, Rogaland, Norway"
+    },
+    {
+      "name": "Bergen",
+      "lat": 60.39431,
+      "lng": 5.32592,
+      "countryCode": "NO",
+      "osmType": "relation",
+      "osmId": 404159,
+      "displayName": "Bergen, Vestland, Norway"
+    },
+    {
+      "name": "Florø",
+      "lat": 61.60026,
+      "lng": 5.03496,
+      "countryCode": "NO",
+      "osmType": "node",
+      "osmId": 258770049,
+      "displayName": "Florø, Kinn, Vestland, 6906, Norway"
+    },
+    {
+      "name": "Ålesund",
+      "lat": 62.47114,
+      "lng": 6.15518,
+      "countryCode": "NO",
+      "osmType": "node",
+      "osmId": 31264149,
+      "displayName": "Ålesund, Møre og Romsdal, 6004, Norway"
+    },
+    {
+      "name": "Geiranger",
+      "lat": 62.10063,
+      "lng": 7.2059,
+      "countryCode": "NO",
+      "osmType": "node",
+      "osmId": 85999901,
+      "displayName": "Geiranger, Stranda, Møre og Romsdal, 6216, Norway"
+    },
+    {
+      "name": "Kristiansund",
+      "lat": 63.11185,
+      "lng": 7.73239,
+      "countryCode": "NO",
+      "osmType": "node",
+      "osmId": 31264101,
+      "displayName": "Kristiansund, Møre og Romsdal, 6509, Norway"
+    },
+    {
+      "name": "Trondheim",
+      "lat": 63.43045,
+      "lng": 10.39521,
+      "countryCode": "NO",
+      "osmType": "relation",
+      "osmId": 10143487,
+      "displayName": "Trondheim, Trøndelag, Norway"
+    },
+    {
+      "name": "Rørvik",
+      "lat": 64.86157,
+      "lng": 11.23791,
+      "countryCode": "NO",
+      "osmType": "node",
+      "osmId": 274068416,
+      "displayName": "Rørvik, Nærøysund, Trøndelag, 7900, Norway"
+    },
+    {
+      "name": "Bodø",
+      "lat": 67.28443,
+      "lng": 14.38175,
+      "countryCode": "NO",
+      "osmType": "relation",
+      "osmId": 409037,
+      "displayName": "Bodø, Nordland, Norway"
+    },
+    {
+      "name": "Svolvær (Lofoten)",
+      "lat": 68.23217,
+      "lng": 14.5646,
+      "countryCode": "NO",
+      "osmType": "node",
+      "osmId": 31264147,
+      "displayName": "Svolvær, Vågan, Nordland, 8300, Norway"
+    },
+    {
+      "name": "Tromsø",
+      "lat": 69.65163,
+      "lng": 18.95586,
+      "countryCode": "NO",
+      "osmType": "relation",
+      "osmId": 407754,
+      "displayName": "Tromsø, Troms, Norway"
+    }
+  ],
+  "circles": [
+    {
+      "lat": 59.03654,
+      "lng": 5.7136,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.16967,
+      "lng": 5.67697,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.30279,
+      "lng": 5.64005,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.4359,
+      "lng": 5.60284,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.569,
+      "lng": 5.56534,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.70209,
+      "lng": 5.52754,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.83517,
+      "lng": 5.48943,
+      "radiusM": 10000
+    },
+    {
+      "lat": 59.96824,
+      "lng": 5.45103,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.1013,
+      "lng": 5.41231,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.23434,
+      "lng": 5.37328,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.36737,
+      "lng": 5.33393,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.50084,
+      "lng": 5.3011,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.63441,
+      "lng": 5.26974,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.76797,
+      "lng": 5.23813,
+      "radiusM": 10000
+    },
+    {
+      "lat": 60.90152,
+      "lng": 5.20625,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.03507,
+      "lng": 5.1741,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.1686,
+      "lng": 5.14168,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.30214,
+      "lng": 5.10898,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.43566,
+      "lng": 5.076,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.56917,
+      "lng": 5.04275,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.68899,
+      "lng": 5.14569,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.80453,
+      "lng": 5.29098,
+      "radiusM": 10000
+    },
+    {
+      "lat": 61.9199,
+      "lng": 5.43736,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.03513,
+      "lng": 5.58486,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.15019,
+      "lng": 5.73347,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.26509,
+      "lng": 5.88322,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.37983,
+      "lng": 6.03412,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.4548,
+      "lng": 6.20254,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.37417,
+      "lng": 6.43489,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.29315,
+      "lng": 6.66598,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.21175,
+      "lng": 6.89583,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.12997,
+      "lng": 7.12444,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.1847,
+      "lng": 7.24829,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.31554,
+      "lng": 7.31474,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.44636,
+      "lng": 7.38178,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.57714,
+      "lng": 7.4494,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.70789,
+      "lng": 7.51763,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.8386,
+      "lng": 7.58646,
+      "radiusM": 10000
+    },
+    {
+      "lat": 62.96928,
+      "lng": 7.6559,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.09993,
+      "lng": 7.72597,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.14546,
+      "lng": 7.99229,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.1819,
+      "lng": 8.27897,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.21776,
+      "lng": 8.56638,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.25303,
+      "lng": 8.85449,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.28773,
+      "lng": 9.1433,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.32183,
+      "lng": 9.4328,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.35535,
+      "lng": 9.72298,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.38828,
+      "lng": 10.01383,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.42062,
+      "lng": 10.30535,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.52074,
+      "lng": 10.44579,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.65114,
+      "lng": 10.51942,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.7815,
+      "lng": 10.59374,
+      "radiusM": 10000
+    },
+    {
+      "lat": 63.91183,
+      "lng": 10.66874,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.04212,
+      "lng": 10.74445,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.17236,
+      "lng": 10.82086,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.30257,
+      "lng": 10.898,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.43274,
+      "lng": 10.97587,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.56286,
+      "lng": 11.05448,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.69294,
+      "lng": 11.13385,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.82298,
+      "lng": 11.21398,
+      "radiusM": 10000
+    },
+    {
+      "lat": 64.94628,
+      "lng": 11.33693,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.06663,
+      "lng": 11.47882,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.18684,
+      "lng": 11.622,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.30691,
+      "lng": 11.76649,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.42685,
+      "lng": 11.9123,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.54664,
+      "lng": 12.05944,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.66629,
+      "lng": 12.20795,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.7858,
+      "lng": 12.35783,
+      "radiusM": 10000
+    },
+    {
+      "lat": 65.90515,
+      "lng": 12.50911,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.02436,
+      "lng": 12.66181,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.14341,
+      "lng": 12.81594,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.26231,
+      "lng": 12.97152,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.38105,
+      "lng": 13.12858,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.49964,
+      "lng": 13.28713,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.61806,
+      "lng": 13.4472,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.73631,
+      "lng": 13.6088,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.8544,
+      "lng": 13.77197,
+      "radiusM": 10000
+    },
+    {
+      "lat": 66.97232,
+      "lng": 13.9367,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.09007,
+      "lng": 14.10305,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.20764,
+      "lng": 14.27102,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.33084,
+      "lng": 14.39037,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.46495,
+      "lng": 14.41545,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.59905,
+      "lng": 14.44082,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.73315,
+      "lng": 14.46648,
+      "radiusM": 10000
+    },
+    {
+      "lat": 67.86725,
+      "lng": 14.49243,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.00134,
+      "lng": 14.51868,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.13543,
+      "lng": 14.54524,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.25817,
+      "lng": 14.6373,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.35126,
+      "lng": 14.89973,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.44395,
+      "lng": 15.1643,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.53621,
+      "lng": 15.43106,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.62804,
+      "lng": 15.69999,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.71944,
+      "lng": 15.97114,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.8104,
+      "lng": 16.2445,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.90092,
+      "lng": 16.52012,
+      "radiusM": 10000
+    },
+    {
+      "lat": 68.991,
+      "lng": 16.79799,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.08061,
+      "lng": 17.07814,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.16977,
+      "lng": 17.36058,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.25846,
+      "lng": 17.64535,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.34668,
+      "lng": 17.93244,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.43442,
+      "lng": 18.22188,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.52167,
+      "lng": 18.51368,
+      "radiusM": 10000
+    },
+    {
+      "lat": 69.60843,
+      "lng": 18.80787,
+      "radiusM": 10000
+    },
+    {
+      "lat": 58.96997,
+      "lng": 5.73181,
+      "radiusM": 3000
+    },
+    {
+      "lat": 60.39431,
+      "lng": 5.32592,
+      "radiusM": 3000
+    },
+    {
+      "lat": 61.60026,
+      "lng": 5.03496,
+      "radiusM": 3000
+    },
+    {
+      "lat": 62.47114,
+      "lng": 6.15518,
+      "radiusM": 3000
+    },
+    {
+      "lat": 62.10063,
+      "lng": 7.2059,
+      "radiusM": 3000
+    },
+    {
+      "lat": 63.11185,
+      "lng": 7.73239,
+      "radiusM": 3000
+    },
+    {
+      "lat": 63.43045,
+      "lng": 10.39521,
+      "radiusM": 3000
+    },
+    {
+      "lat": 64.86157,
+      "lng": 11.23791,
+      "radiusM": 3000
+    },
+    {
+      "lat": 67.28443,
+      "lng": 14.38175,
+      "radiusM": 3000
+    },
+    {
+      "lat": 68.23217,
+      "lng": 14.5646,
+      "radiusM": 3000
+    },
+    {
+      "lat": 69.65163,
+      "lng": 18.95586,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}

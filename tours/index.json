@@ -1,0 +1,148 @@
+{
+  "v": 1,
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0",
+  "generatedAt": "2026-12-24T15:26:49Z",
+  "tours": [
+    {
+      "id": "nil-luxor-assuan",
+      "name": {
+        "de": "Nilkreuzfahrt (Luxor–Assuan)",
+        "en": "Nile Cruise (Luxor–Aswan)"
+      },
+      "region": "north-africa",
+      "kind": "river",
+      "file": "nil-luxor-assuan.json",
+      "bytes": 5680,
+      "circleCount": 54,
+      "lengthKm": 193.7,
+      "bbox": [
+        24.09107,
+        25.7021,
+        32.5532,
+        32.94952
+      ],
+      "sha256": "b7531d274a6236d7bd61444d3bafcea7732164309ca6e7cb8f32f29d736346ad"
+    },
+    {
+      "id": "kanaren-inselhopping",
+      "name": {
+        "de": "Kanaren (Inselhopping)",
+        "en": "Canary Islands (Island Hopping)"
+      },
+      "region": "atlantic",
+      "kind": "ferry",
+      "file": "kanaren-inselhopping.json",
+      "bytes": 6863,
+      "circleCount": 58,
+      "lengthKm": 503.3,
+      "bbox": [
+        28.05263,
+        28.96397,
+        -17.76634,
+        -13.5499
+      ],
+      "sha256": "46af69b7acb29f3e9e8f16845195c221634e1db99676c2c272b7f1aacc6851f1"
+    },
+    {
+      "id": "transatlantik-southampton-new-york",
+      "name": {
+        "de": "Transatlantik (Southampton–New York)",
+        "en": "Transatlantic (Southampton–New York)"
+      },
+      "region": "atlantic",
+      "kind": "ocean",
+      "file": "transatlantik-southampton-new-york.json",
+      "bytes": 13688,
+      "circleCount": 150,
+      "lengthKm": 5682.2,
+      "bbox": [
+        40.71273,
+        51.90622,
+        -74.00602,
+        -1.40419
+      ],
+      "sha256": "d76b4ba020bf7523414d8b987a18c225f16af816a2688f4cbf952bca3a3bc546"
+    },
+    {
+      "id": "ostsee",
+      "name": {
+        "de": "Ostsee-Kreuzfahrt",
+        "en": "Baltic Sea Cruise"
+      },
+      "region": "northern-europe",
+      "kind": "sea",
+      "file": "ostsee.json",
+      "bytes": 11748,
+      "circleCount": 117,
+      "lengthKm": 1632,
+      "bbox": [
+        54.08867,
+        60.16662,
+        10.13556,
+        24.94354
+      ],
+      "sha256": "b1855a628c6c0943d341a5ab6402d91c307a6be0c1c2ee98f3c2d1b5024d4b13"
+    },
+    {
+      "id": "mittelmeer-west",
+      "name": {
+        "de": "Mittelmeer-Westroute",
+        "en": "Western Mediterranean Cruise"
+      },
+      "region": "mediterranean",
+      "kind": "sea",
+      "file": "mittelmeer-west.json",
+      "bytes": 12306,
+      "circleCount": 126,
+      "lengthKm": 1762.8,
+      "bbox": [
+        38.11123,
+        44.40726,
+        2.17707,
+        14.24877
+      ],
+      "sha256": "6c1c62658f6942daff87714184d50c151865ee59f197542f6f8b2e452d7bb8f0"
+    },
+    {
+      "id": "donau-passau-budapest",
+      "name": {
+        "de": "Donau (Passau–Budapest)",
+        "en": "Danube (Passau–Budapest)"
+      },
+      "region": "central-europe",
+      "kind": "river",
+      "file": "donau-passau-budapest.json",
+      "bytes": 12001,
+      "circleCount": 123,
+      "lengthKm": 457.7,
+      "bbox": [
+        47.49788,
+        48.57482,
+        13.46097,
+        19.04024
+      ],
+      "sha256": "72d28c77d12a5b82fe558558b98e928bbb9753aaa1745a41116a46559eebabf4"
+    },
+    {
+      "id": "norwegen-fjorde",
+      "name": {
+        "de": "Norwegen-Fjorde",
+        "en": "Norwegian Fjords"
+      },
+      "region": "northern-europe",
+      "kind": "sea",
+      "file": "norwegen-fjorde.json",
+      "bytes": 11943,
+      "circleCount": 114,
+      "lengthKm": 1539.9,
+      "bbox": [
+        58.96997,
+        69.65163,
+        5.03496,
+        18.95586
+      ],
+      "sha256": "464917851439e20d12872b4c26bee87f8b9efcb30546166d0f329b4fd9ae7c6a"
+    }
+  ]
+}

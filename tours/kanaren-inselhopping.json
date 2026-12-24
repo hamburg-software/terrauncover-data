@@ -1,0 +1,368 @@
+{
+  "v": 1,
+  "id": "kanaren-inselhopping",
+  "name": {
+    "de": "Kanaren (Inselhopping)",
+    "en": "Canary Islands (Island Hopping)"
+  },
+  "kind": "ferry",
+  "waypoints": [
+    {
+      "name": "Arrecife (Lanzarote)",
+      "lat": 28.96397,
+      "lng": -13.5499,
+      "countryCode": "ES",
+      "osmType": "relation",
+      "osmId": 345129,
+      "displayName": "Arrecife, Las Palmas, Canary Islands, Spain"
+    },
+    {
+      "name": "Puerto del Rosario (Fuerteventura)",
+      "lat": 28.49934,
+      "lng": -13.85991,
+      "countryCode": "ES",
+      "osmType": "relation",
+      "osmId": 340784,
+      "displayName": "Puerto del Rosario, Las Palmas, Canary Islands, Spain"
+    },
+    {
+      "name": "Las Palmas de Gran Canaria",
+      "lat": 28.12887,
+      "lng": -15.4349,
+      "countryCode": "ES",
+      "osmType": "relation",
+      "osmId": 340783,
+      "displayName": "Las Palmas, Canary Islands, Spain"
+    },
+    {
+      "name": "Santa Cruz de Tenerife",
+      "lat": 28.46718,
+      "lng": -16.25078,
+      "countryCode": "ES",
+      "osmType": "relation",
+      "osmId": 340727,
+      "displayName": "Santa Cruz de Tenerife, Canary Islands, Spain"
+    },
+    {
+      "name": "Los Cristianos (Teneriffa)",
+      "lat": 28.05263,
+      "lng": -16.717,
+      "countryCode": "ES",
+      "osmType": "node",
+      "osmId": 32317282,
+      "displayName": "Los Cristianos, Arona, Santa Cruz de Tenerife, Canary Islands, 38650, Spain"
+    },
+    {
+      "name": "San Sebastián de La Gomera",
+      "lat": 28.09104,
+      "lng": -17.11101,
+      "countryCode": "ES",
+      "osmType": "relation",
+      "osmId": 340733,
+      "displayName": "San Sebastián de la Gomera, Santa Cruz de Tenerife, Canary Islands, Spain"
+    },
+    {
+      "name": "Santa Cruz de La Palma",
+      "lat": 28.68189,
+      "lng": -17.76634,
+      "countryCode": "ES",
+      "osmType": "relation",
+      "osmId": 340732,
+      "displayName": "Santa Cruz de La Palma, Santa Cruz de Tenerife, Canary Islands, 38700, Spain"
+    }
+  ],
+  "circles": [
+    {
+      "lat": 28.92565,
+      "lng": -13.57547,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.84901,
+      "lng": -13.6266,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.7724,
+      "lng": -13.67772,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.69579,
+      "lng": -13.72883,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.6192,
+      "lng": -13.77994,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.54262,
+      "lng": -13.83103,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.48937,
+      "lng": -13.90231,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.46642,
+      "lng": -13.99985,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.44348,
+      "lng": -14.09737,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.42055,
+      "lng": -14.19487,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.39762,
+      "lng": -14.29235,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.3747,
+      "lng": -14.3898,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.35178,
+      "lng": -14.48724,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.32886,
+      "lng": -14.58466,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.30595,
+      "lng": -14.68206,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.28305,
+      "lng": -14.77944,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.26015,
+      "lng": -14.8768,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.23725,
+      "lng": -14.97415,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.21436,
+      "lng": -15.07147,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.19147,
+      "lng": -15.16877,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.16859,
+      "lng": -15.26605,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.14571,
+      "lng": -15.36332,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.13884,
+      "lng": -15.45893,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.17661,
+      "lng": -15.55003,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.21439,
+      "lng": -15.64115,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.25219,
+      "lng": -15.73229,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.28999,
+      "lng": -15.82347,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.32781,
+      "lng": -15.91467,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.36564,
+      "lng": -16.00589,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.40347,
+      "lng": -16.09715,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.44132,
+      "lng": -16.18843,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.44717,
+      "lng": -16.27328,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.38407,
+      "lng": -16.34425,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.32099,
+      "lng": -16.41519,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.25793,
+      "lng": -16.48611,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.19489,
+      "lng": -16.55701,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.13186,
+      "lng": -16.62789,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.06885,
+      "lng": -16.69875,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.05987,
+      "lng": -16.79122,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.06961,
+      "lng": -16.89119,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.07936,
+      "lng": -16.99117,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.0891,
+      "lng": -17.09116,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.14189,
+      "lng": -17.16741,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.20535,
+      "lng": -17.23779,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.26883,
+      "lng": -17.3082,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.33232,
+      "lng": -17.37862,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.39584,
+      "lng": -17.44907,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.45937,
+      "lng": -17.51954,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.52293,
+      "lng": -17.59003,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.5865,
+      "lng": -17.66054,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.65009,
+      "lng": -17.73107,
+      "radiusM": 6000
+    },
+    {
+      "lat": 28.96397,
+      "lng": -13.5499,
+      "radiusM": 3000
+    },
+    {
+      "lat": 28.49934,
+      "lng": -13.85991,
+      "radiusM": 3000
+    },
+    {
+      "lat": 28.12887,
+      "lng": -15.4349,
+      "radiusM": 3000
+    },
+    {
+      "lat": 28.46718,
+      "lng": -16.25078,
+      "radiusM": 3000
+    },
+    {
+      "lat": 28.05263,
+      "lng": -16.717,
+      "radiusM": 3000
+    },
+    {
+      "lat": 28.09104,
+      "lng": -17.11101,
+      "radiusM": 3000
+    },
+    {
+      "lat": 28.68189,
+      "lng": -17.76634,
+      "radiusM": 3000
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0"
+}
