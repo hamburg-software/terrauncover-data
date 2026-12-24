@@ -430,7 +430,7 @@
         "de": "Panama-Kanal & Westkaribik",
         "en": "Panama Canal & Western Caribbean"
       },
-      "region": "central-america",
+      "region": "caribbean",
       "kind": "sea",
       "file": "panama-kanal.json",
       "bytes": 13878,
@@ -670,7 +670,7 @@
         "de": "Dubai, Oman & Indischer Ozean",
         "en": "Dubai, Oman & Indian Ocean"
       },
-      "region": "indian-ocean",
+      "region": "middle-east",
       "kind": "sea",
       "file": "dubai-indischer-ozean.json",
       "bytes": 13696,
