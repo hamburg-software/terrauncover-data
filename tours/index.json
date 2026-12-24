@@ -13,16 +13,16 @@
       "region": "north-africa",
       "kind": "river",
       "file": "nil-luxor-assuan.json",
-      "bytes": 5680,
+      "bytes": 7839,
       "circleCount": 54,
-      "lengthKm": 193.7,
+      "lengthKm": 218.3,
       "bbox": [
         24.09107,
         25.7021,
         32.5532,
         32.94952
       ],
-      "sha256": "b7531d274a6236d7bd61444d3bafcea7732164309ca6e7cb8f32f29d736346ad"
+      "sha256": "fe72f9b929ff4c20733da312d2c00873e387ae3d3a6ac091e0a3558851efa20f"
     },
     {
       "id": "kanaren-inselhopping",
@@ -153,16 +153,16 @@
       "region": "north-africa",
       "kind": "river",
       "file": "nil-kairo-assuan.json",
-      "bytes": 14472,
+      "bytes": 27846,
       "circleCount": 150,
-      "lengthKm": 746.6,
+      "lengthKm": 899.3,
       "bbox": [
         24.09107,
         30.04439,
         30.75706,
         32.94952
       ],
-      "sha256": "9300792b509a0c78dcc45689e6a2fb44b220c5ba32e225e803ee5a257f7b4d8e"
+      "sha256": "34cb1781c747dc9eca39fc1fa207ae937803c9b90e0a5df08ff5c1981c6c456c"
     },
     {
       "id": "nil-assuan-abu-simbel",
