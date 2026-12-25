@@ -13,16 +13,16 @@
       "region": "north-africa",
       "kind": "river",
       "file": "nil-luxor-assuan.json",
-      "bytes": 7839,
+      "bytes": 7996,
       "circleCount": 54,
-      "lengthKm": 218.3,
+      "lengthKm": 211.2,
       "bbox": [
         24.09107,
         25.7021,
         32.5532,
         32.94952
       ],
-      "sha256": "fe72f9b929ff4c20733da312d2c00873e387ae3d3a6ac091e0a3558851efa20f"
+      "sha256": "71f18eb274a6c744fd3305a9afbd82162cdef1361f2b717ef9409cb3709684c7"
     },
     {
       "id": "kanaren-inselhopping",
@@ -33,16 +33,16 @@
       "region": "atlantic",
       "kind": "ferry",
       "file": "kanaren-inselhopping.json",
-      "bytes": 6863,
+      "bytes": 8931,
       "circleCount": 58,
-      "lengthKm": 503.3,
+      "lengthKm": 551.8,
       "bbox": [
         28.05263,
         28.96397,
         -17.76634,
         -13.5499
       ],
-      "sha256": "46af69b7acb29f3e9e8f16845195c221634e1db99676c2c272b7f1aacc6851f1"
+      "sha256": "84f6732fa9fe53ab824d518760cc13be6ef2f742cf843a63df04d30dd7aa0585"
     },
     {
       "id": "transatlantik-southampton-new-york",
@@ -53,16 +53,16 @@
       "region": "atlantic",
       "kind": "ocean",
       "file": "transatlantik-southampton-new-york.json",
-      "bytes": 13688,
+      "bytes": 28638,
       "circleCount": 150,
-      "lengthKm": 5682.2,
+      "lengthKm": 5877.4,
       "bbox": [
         40.71273,
         51.90622,
         -74.00602,
         -1.40419
       ],
-      "sha256": "d76b4ba020bf7523414d8b987a18c225f16af816a2688f4cbf952bca3a3bc546"
+      "sha256": "a1e5a3c4520da466cad0efc10ce728cc0beb2bc88fd47157fff5018efd203358"
     },
     {
       "id": "ostsee",
@@ -73,16 +73,16 @@
       "region": "northern-europe",
       "kind": "sea",
       "file": "ostsee.json",
-      "bytes": 11748,
+      "bytes": 17581,
       "circleCount": 117,
-      "lengthKm": 1632,
+      "lengthKm": 1775.7,
       "bbox": [
         54.08867,
         60.16662,
         10.13556,
         24.94354
       ],
-      "sha256": "b1855a628c6c0943d341a5ab6402d91c307a6be0c1c2ee98f3c2d1b5024d4b13"
+      "sha256": "ac5c9b1cc946c5d2800b5ae91035009795111336b1ce75fb6edc693432ae340c"
     },
     {
       "id": "mittelmeer-west",
@@ -93,16 +93,16 @@
       "region": "mediterranean",
       "kind": "sea",
       "file": "mittelmeer-west.json",
-      "bytes": 12306,
+      "bytes": 17616,
       "circleCount": 126,
-      "lengthKm": 1762.8,
+      "lengthKm": 1863.1,
       "bbox": [
         38.11123,
         44.40726,
         2.17707,
         14.24877
       ],
-      "sha256": "6c1c62658f6942daff87714184d50c151865ee59f197542f6f8b2e452d7bb8f0"
+      "sha256": "373a94eb26e04bc4720feea6119bf4aa282b67f644eaeca4872b14a2b15108fb"
     },
     {
       "id": "donau-passau-budapest",
@@ -113,16 +113,16 @@
       "region": "central-europe",
       "kind": "river",
       "file": "donau-passau-budapest.json",
-      "bytes": 12001,
+      "bytes": 19905,
       "circleCount": 123,
-      "lengthKm": 457.7,
+      "lengthKm": 543.1,
       "bbox": [
         47.49788,
         48.57482,
         13.46097,
         19.04024
       ],
-      "sha256": "72d28c77d12a5b82fe558558b98e928bbb9753aaa1745a41116a46559eebabf4"
+      "sha256": "949c9af7fd43faa2674453fc20b1c86e12adcf6232aa681171379a8ab63272a2"
     },
     {
       "id": "norwegen-fjorde",
@@ -133,16 +133,16 @@
       "region": "northern-europe",
       "kind": "sea",
       "file": "norwegen-fjorde.json",
-      "bytes": 11943,
+      "bytes": 19128,
       "circleCount": 114,
-      "lengthKm": 1539.9,
+      "lengthKm": 1833.5,
       "bbox": [
         58.96997,
         69.65163,
         5.03496,
         18.95586
       ],
-      "sha256": "464917851439e20d12872b4c26bee87f8b9efcb30546166d0f329b4fd9ae7c6a"
+      "sha256": "d614d1b7d7a867105f0a0aa499ab33215447d3967de970a3154773b1a87f194a"
     },
     {
       "id": "nil-kairo-assuan",
@@ -153,16 +153,16 @@
       "region": "north-africa",
       "kind": "river",
       "file": "nil-kairo-assuan.json",
-      "bytes": 27846,
+      "bytes": 28482,
       "circleCount": 150,
-      "lengthKm": 899.3,
+      "lengthKm": 902.7,
       "bbox": [
         24.09107,
         30.04439,
         30.75706,
         32.94952
       ],
-      "sha256": "34cb1781c747dc9eca39fc1fa207ae937803c9b90e0a5df08ff5c1981c6c456c"
+      "sha256": "b4d6b1d31a599b5b0de42b0905a3a814a6d47dc2a1839ae0757f0b6aeefcd1d3"
     },
     {
       "id": "nil-assuan-abu-simbel",
@@ -173,16 +173,16 @@
       "region": "north-africa",
       "kind": "river",
       "file": "nil-assuan-abu-simbel.json",
-      "bytes": 5651,
+      "bytes": 9366,
       "circleCount": 61,
-      "lengthKm": 232.6,
+      "lengthKm": 298.7,
       "bbox": [
         22.36096,
         24.09107,
         31.61791,
         32.89731
       ],
-      "sha256": "d8791ddcc5d851f1a923fe59f47167a4df2ed753a0b31f52fffae5acf8bd8c51"
+      "sha256": "4746547828d10631d6cd3b19da18e17756c342935cb90c3ed2af09b75a8f477e"
     },
     {
       "id": "karibik-ostkaribik",
@@ -193,16 +193,16 @@
       "region": "caribbean",
       "kind": "sea",
       "file": "karibik-ostkaribik.json",
-      "bytes": 14404,
+      "bytes": 29261,
       "circleCount": 150,
-      "lengthKm": 5521.6,
+      "lengthKm": 5754.1,
       "bbox": [
         18.34146,
         25.77416,
         -86.94359,
         -64.93352
       ],
-      "sha256": "7996fe9c4ad9cc6bea158a2060f74b72860497ae21a4c4a31ed489b8e8e7fd40"
+      "sha256": "5db871c175b2ced0e9a3574829fa488783da75fa83be2b7a96e50a471200573b"
     },
     {
       "id": "griechenland-aegaeis",
@@ -213,16 +213,16 @@
       "region": "mediterranean",
       "kind": "sea",
       "file": "griechenland-aegaeis.json",
-      "bytes": 10833,
+      "bytes": 15638,
       "circleCount": 105,
-      "lengthKm": 1484.2,
+      "lengthKm": 1544.2,
       "bbox": [
         35.33908,
         37.94316,
         23.64706,
         28.22737
       ],
-      "sha256": "ee7199c024517439368cd4284cd00dfe4a4c81719b51afcd710c72ed0d300240"
+      "sha256": "d2185c2a4da04ff39a7ac097abc54c65f56edfd5e68a662a31a60623a4ca015d"
     },
     {
       "id": "adria-dalmatien",
@@ -233,16 +233,16 @@
       "region": "mediterranean",
       "kind": "sea",
       "file": "adria-dalmatien.json",
-      "bytes": 12224,
+      "bytes": 18470,
       "circleCount": 128,
-      "lengthKm": 1837.9,
+      "lengthKm": 1947.7,
       "bbox": [
         39.62173,
         45.43719,
         12.33459,
         19.91809
       ],
-      "sha256": "a389112923297ec19a6552ff2ff273ffc3232b2c7556751c13a361d35a882c39"
+      "sha256": "f30bfd5757e2d31e12153350fb37881586741beffb5ed8fb14816a74d217507c"
     },
     {
       "id": "alaska-inside-passage",
@@ -253,16 +253,16 @@
       "region": "north-america",
       "kind": "sea",
       "file": "alaska-inside-passage.json",
-      "bytes": 14039,
+      "bytes": 23789,
       "circleCount": 150,
-      "lengthKm": 2958.9,
+      "lengthKm": 3227.7,
       "bbox": [
         47.60383,
         59.45539,
         -135.31533,
         -122.33006
       ],
-      "sha256": "b104474a1e03260d9156e08eb37ff57d1584f6a5c827deee304cc207e4ec66e0"
+      "sha256": "1169caca3a6cb1ef7b11dc851c4961159835fdeb6b20d30ef636b1a41795320b"
     },
     {
       "id": "rhein-basel-arnheim",
@@ -273,16 +273,16 @@
       "region": "central-europe",
       "kind": "river",
       "file": "rhein-basel-arnheim.json",
-      "bytes": 13739,
+      "bytes": 28812,
       "circleCount": 149,
-      "lengthKm": 565.5,
+      "lengthKm": 689.1,
       "bbox": [
         47.55811,
         51.98426,
         5.91086,
         8.43362
       ],
-      "sha256": "49fddf9798446b5162b85f9add9fe73d6c7102e782abf88e238f9020c4d44f35"
+      "sha256": "879761a8d3fbde1f51cf8bac4b06f370ed6f835795e59713e9b99a27799b93b8"
     },
     {
       "id": "mekong-siem-reap-saigon",
@@ -293,16 +293,16 @@
       "region": "southeast-asia",
       "kind": "river",
       "file": "mekong-siem-reap-saigon.json",
-      "bytes": 13364,
+      "bytes": 21762,
       "circleCount": 146,
-      "lengthKm": 563.6,
+      "lengthKm": 479.3,
       "bbox": [
         10.0362,
         13.36176,
         103.85903,
         106.7166
       ],
-      "sha256": "a321e8f43ffd3eb5afcc0fd23d6015561a1b4e17a1ea65d916c51ebb8f0528b5"
+      "sha256": "bcc2159637ced34883ef1d0c86da1067a7f71e0a56ee43ae9e56f8473caf6dc5"
     },
     {
       "id": "amazonas-manaus-santarem",
@@ -313,16 +313,16 @@
       "region": "south-america",
       "kind": "river",
       "file": "amazonas-manaus-santarem.json",
-      "bytes": 13240,
+      "bytes": 21060,
       "circleCount": 150,
-      "lengthKm": 592,
+      "lengthKm": 751.9,
       "bbox": [
         -3.13163,
         -2.43849,
         -59.9825,
         -54.69961
       ],
-      "sha256": "11b37db22753e1d9919a73e2bf854e3f1590e69cf31e8bec361d3c1f1943ac13"
+      "sha256": "50be1386a95395ec843b2eb30b1f9904ba5cf9daa93e209858b12cf0cc593a39"
     },
     {
       "id": "japan-kuestenroute",
@@ -333,16 +333,16 @@
       "region": "east-asia",
       "kind": "sea",
       "file": "japan-kuestenroute.json",
-      "bytes": 8276,
+      "bytes": 13319,
       "circleCount": 86,
-      "lengthKm": 1229.8,
+      "lengthKm": 1602.4,
       "bbox": [
         32.75016,
         35.45034,
         129.07524,
         139.63438
       ],
-      "sha256": "0d1d4f0d9f33e3c5cd0845378ccbf469fe9b01ef1aa8951c5d1ed7eb43a468ca"
+      "sha256": "a4d645a6a0d3c2d77ceaab1839e598e3e8531de71e6f3e005312b8be82bf04b3"
     },
     {
       "id": "karibik-westkaribik",
@@ -353,16 +353,16 @@
       "region": "caribbean",
       "kind": "sea",
       "file": "karibik-westkaribik.json",
-      "bytes": 13051,
+      "bytes": 18910,
       "circleCount": 140,
-      "lengthKm": 2031,
+      "lengthKm": 2141.7,
       "bbox": [
         16.31674,
         20.50143,
         -88.19887,
         -81.38078
       ],
-      "sha256": "be203a88932f94ffddeed49611efe772153fcbb9fe0b5ec3b555991ab1af0510"
+      "sha256": "1849c099da85e8f7ba5a2098a5969c58cdccab0a7d07c079359dfd98f868ff55"
     },
     {
       "id": "bahamas-nassau-freeport",
@@ -373,16 +373,16 @@
       "region": "caribbean",
       "kind": "sea",
       "file": "bahamas-nassau-freeport.json",
-      "bytes": 5237,
+      "bytes": 7609,
       "circleCount": 49,
-      "lengthKm": 680.3,
+      "lengthKm": 778,
       "bbox": [
         25.07823,
         26.53568,
         -80.1936,
         -77.33834
       ],
-      "sha256": "d2efd4cd0e167aa8b3c87d41641792da939bb74e84157becee0c9abefcbeafe8"
+      "sha256": "1f776bb702424c67184f7b73f55d1a0222c3c9069cd08924910814e87edf9764"
     },
     {
       "id": "hawaii-inselwelt",
@@ -393,16 +393,16 @@
       "region": "pacific",
       "kind": "sea",
       "file": "hawaii-inselwelt.json",
-      "bytes": 9020,
+      "bytes": 12888,
       "circleCount": 90,
-      "lengthKm": 1286.1,
+      "lengthKm": 1307.6,
       "bbox": [
         19.70737,
         21.97696,
         -159.36877,
         -155.08158
       ],
-      "sha256": "c57a49139823c0ac003a22fd85a324e442dbd888a06a192b753e638f7f9eb520"
+      "sha256": "f72ad7a9798e605859e6c2747f7a3a1ebd2e1eda913db96691f818c05e0baeba"
     },
     {
       "id": "mexiko-pazifik",
@@ -413,16 +413,16 @@
       "region": "north-america",
       "kind": "sea",
       "file": "mexiko-pazifik.json",
-      "bytes": 14088,
+      "bytes": 20862,
       "circleCount": 150,
-      "lengthKm": 2339.6,
+      "lengthKm": 2435.1,
       "bbox": [
         20.64072,
         34.05369,
         -118.24277,
         -105.22031
       ],
-      "sha256": "46171a6bada47fa86845984c881768c6697e4f7631b95642f8672dbcd295e5a9"
+      "sha256": "2fd01e0d70f3eb283deb1c82baded81e49174ce0fccb5962abc208f7bd11a24d"
     },
     {
       "id": "panama-kanal",
@@ -433,16 +433,16 @@
       "region": "caribbean",
       "kind": "sea",
       "file": "panama-kanal.json",
-      "bytes": 13878,
+      "bytes": 27028,
       "circleCount": 150,
-      "lengthKm": 4659.4,
+      "lengthKm": 5040.1,
       "bbox": [
         9.3553,
         26.12231,
         -86.94359,
         -75.54417
       ],
-      "sha256": "6b1941f65424a39481d66df9573030573d0c445861eb8ccc8acbf0079194356d"
+      "sha256": "144c3fb42f8838b3a69dcca5ed5c91ff8d187c76141d221ca8fad0a2a91e3748"
     },
     {
       "id": "neuengland-kanada",
@@ -453,16 +453,16 @@
       "region": "north-america",
       "kind": "sea",
       "file": "neuengland-kanada.json",
-      "bytes": 12115,
+      "bytes": 20589,
       "circleCount": 128,
-      "lengthKm": 1831.4,
+      "lengthKm": 2967.3,
       "bbox": [
         40.71273,
         46.81374,
         -74.00602,
         -63.58595
       ],
-      "sha256": "c965d5ba910b36703e2f030785d6a7477956bc6c633e1640a322746e539464ee"
+      "sha256": "d1fd9b9ad4745a5383bbe87186f5024933e8d616bd4cca4f40caaa255649410e"
     },
     {
       "id": "chile-fjorde",
@@ -473,16 +473,16 @@
       "region": "south-america",
       "kind": "sea",
       "file": "chile-fjorde.json",
-      "bytes": 9205,
+      "bytes": 15761,
       "circleCount": 93,
-      "lengthKm": 1333.7,
+      "lengthKm": 2064.1,
       "bbox": [
         -53.16257,
         -41.4718,
         -72.93959,
         -70.90782
       ],
-      "sha256": "a5ed214d5b55b4e92670c5a4e28035d5634c1c2214c696c22196824a9ec9b183"
+      "sha256": "cced700e1afbb0392baf05431098e59d40d45ecd7677de8bc444fb28ded08943"
     },
     {
       "id": "suedamerika-ostkueste",
@@ -493,16 +493,16 @@
       "region": "south-america",
       "kind": "sea",
       "file": "suedamerika-ostkueste.json",
-      "bytes": 14040,
+      "bytes": 25343,
       "circleCount": 150,
-      "lengthKm": 3803.8,
+      "lengthKm": 4177.8,
       "bbox": [
         -34.90589,
         -12.98225,
         -58.38879,
         -38.48128
       ],
-      "sha256": "02670e3eb6b030dd84a53b88cd0fdd58b1d5504064a6a2b556b23b69fdd76f01"
+      "sha256": "5514a05c40c06147e5ec8dc4a64b578d6baa395c581929a63354b4a2b061f542"
     },
     {
       "id": "galapagos",
@@ -513,16 +513,16 @@
       "region": "south-america",
       "kind": "sea",
       "file": "galapagos.json",
-      "bytes": 3134,
+      "bytes": 4161,
       "circleCount": 21,
-      "lengthKm": 245.7,
+      "lengthKm": 253.4,
       "bbox": [
         -0.95611,
         -0.6518,
         -90.96559,
         -89.61019
       ],
-      "sha256": "5b866306585956572472e91688a45875c96d10bc488c9740ea194d8e89897ce9"
+      "sha256": "e8a8189c8fe916911a8bb56fdf957c1a72b3271e50f32e589478ae8561612dfa"
     },
     {
       "id": "british-isles",
@@ -533,16 +533,16 @@
       "region": "northern-europe",
       "kind": "sea",
       "file": "british-isles.json",
-      "bytes": 11390,
+      "bytes": 19952,
       "circleCount": 119,
-      "lengthKm": 1705.5,
+      "lengthKm": 2958.8,
       "bbox": [
         50.90253,
         57.6884,
         -6.26056,
         -1.40419
       ],
-      "sha256": "e6f6b69857c55230b9e7b86b994ad00c01247f70e9ade7697e141879c36a4991"
+      "sha256": "70c2321be2d0c0f124e023647433fe5468a34ba2a63ae6b906c769d0a8dd9f2f"
     },
     {
       "id": "island-umrundung",
@@ -553,16 +553,16 @@
       "region": "northern-europe",
       "kind": "sea",
       "file": "island-umrundung.json",
-      "bytes": 6736,
+      "bytes": 12218,
       "circleCount": 64,
-      "lengthKm": 895.2,
+      "lengthKm": 1651.9,
       "bbox": [
         64.14598,
         65.68264,
         -21.94224,
         -14.0049
       ],
-      "sha256": "d173d3f00496a4065ffcc40b619098dfdd3bb6e33208c75608523e897478a9d6"
+      "sha256": "185425d99057c98f359b486246acbdde3be0b8bf84d170a55541c257d9d7a405"
     },
     {
       "id": "spanien-portugal-atlantik",
@@ -573,16 +573,16 @@
       "region": "western-europe",
       "kind": "sea",
       "file": "spanien-portugal-atlantik.json",
-      "bytes": 8541,
+      "bytes": 13203,
       "circleCount": 87,
-      "lengthKm": 1220.4,
+      "lengthKm": 1495.4,
       "bbox": [
         38.70775,
         44.84123,
         -9.13659,
         -0.58004
       ],
-      "sha256": "cb21798a26e786574f3a05df521a04f111cda7508ae4d12d539177aff61f0e73"
+      "sha256": "05d92f85c462dc850030d7eb7e05c264f9dcd472c225c10969db01a30ca11f49"
     },
     {
       "id": "kanaren-madeira-atlantik",
@@ -593,16 +593,16 @@
       "region": "atlantic",
       "kind": "sea",
       "file": "kanaren-madeira-atlantik.json",
-      "bytes": 9974,
+      "bytes": 14101,
       "circleCount": 106,
-      "lengthKm": 1529.8,
+      "lengthKm": 1550.9,
       "bbox": [
         28.12887,
         38.70775,
         -16.90868,
         -9.13659
       ],
-      "sha256": "0b3247f1d65cb2134c0eb3eeb67d1b02fc77565434c0ab86ed62452fbf5e35ed"
+      "sha256": "817d969c8400ff59bb09c5118a1e18bb058a2c414ed804ef6248ff9a08e838cb"
     },
     {
       "id": "mittelmeer-ost",
@@ -613,16 +613,16 @@
       "region": "mediterranean",
       "kind": "sea",
       "file": "mittelmeer-ost.json",
-      "bytes": 14166,
+      "bytes": 23122,
       "circleCount": 150,
-      "lengthKm": 2397.7,
+      "lengthKm": 3066.3,
       "bbox": [
         36.44372,
         45.43719,
         12.33459,
         28.97587
       ],
-      "sha256": "d3f3d2a23fcd06e6c6d01cf6bc6a6b2fbffd77b715b8f2dc950defbab8ce857d"
+      "sha256": "46cd3b1d98b9e43cb732a3413100fd87819199932ff3d8805b28a69972d6ea3b"
     },
     {
       "id": "zypern-levante",
@@ -633,16 +633,16 @@
       "region": "mediterranean",
       "kind": "sea",
       "file": "zypern-levante.json",
-      "bytes": 7338,
+      "bytes": 10399,
       "circleCount": 72,
-      "lengthKm": 1010.6,
+      "lengthKm": 1023.7,
       "bbox": [
         31.26324,
         34.68529,
         32.3055,
         34.99839
       ],
-      "sha256": "2bece74c1f324d72a27f44d044cb10a2b91c18b4e5e14b01cf63e47b67449836"
+      "sha256": "d47ab93f85df28bff7d05a23fafca2136c52f0e14da59b95d8d61098490e4017"
     },
     {
       "id": "rotes-meer-aegypten",
@@ -653,16 +653,16 @@
       "region": "middle-east",
       "kind": "sea",
       "file": "rotes-meer-aegypten.json",
-      "bytes": 5126,
+      "bytes": 7326,
       "circleCount": 48,
-      "lengthKm": 656.1,
+      "lengthKm": 694.1,
       "bbox": [
         27.22256,
         29.9745,
         32.53709,
         35.00754
       ],
-      "sha256": "5439a5496854348aca183b38d1a2741fe1b40e695b7958b66621949c63b91a9b"
+      "sha256": "fb6f1f81442b0ae3dd0538d41e81644037a277c6ab0a26faaf18e0f4a354016e"
     },
     {
       "id": "dubai-indischer-ozean",
@@ -673,16 +673,16 @@
       "region": "middle-east",
       "kind": "sea",
       "file": "dubai-indischer-ozean.json",
-      "bytes": 13696,
+      "bytes": 25899,
       "circleCount": 150,
-      "lengthKm": 3893.1,
+      "lengthKm": 4607.8,
       "bbox": [
         9.9679,
         25.26472,
         54.3774,
         76.24444
       ],
-      "sha256": "c255e8e0324d0c4a40bb24de52cf9c1d5464e6e3a6793f874be86ce3e38a9dad"
+      "sha256": "1d76c91b013d5467cc8c59d39c3caea56d8fb34ac65a5c7e11f897d6e38ea9c2"
     },
     {
       "id": "vietnam-halong",
@@ -693,16 +693,16 @@
       "region": "southeast-asia",
       "kind": "sea",
       "file": "vietnam-halong.json",
-      "bytes": 7406,
+      "bytes": 11017,
       "circleCount": 75,
-      "lengthKm": 1059.2,
+      "lengthKm": 1139.7,
       "bbox": [
         12.24719,
         21.00962,
         106.67904,
         109.18921
       ],
-      "sha256": "4623879ee47ce3c5816aef3153a7fc5ef65c3ae3ede17ad3ba6ec0380c731ce5"
+      "sha256": "386a48bad035a236bc307d51387154a8da35e1de1096eaf39a076011a08f46fe"
     },
     {
       "id": "suedchina-hongkong",
@@ -713,16 +713,16 @@
       "region": "east-asia",
       "kind": "sea",
       "file": "suedchina-hongkong.json",
-      "bytes": 13580,
+      "bytes": 21836,
       "circleCount": 150,
-      "lengthKm": 2569.9,
+      "lengthKm": 2960.9,
       "bbox": [
         22.28183,
         36.06632,
         114.15828,
         129.07524
       ],
-      "sha256": "dbede28bf5ab90252d43bb737f3346b3d2b580cb473e257ed1296ed5c01f39f9"
+      "sha256": "91b9503ebf727af74fbd57a1603ef3976c43678a516281af027e67c62ec1e55e"
     },
     {
       "id": "suedostasien-inseln",
@@ -733,16 +733,16 @@
       "region": "southeast-asia",
       "kind": "sea",
       "file": "suedostasien-inseln.json",
-      "bytes": 7455,
+      "bytes": 10681,
       "circleCount": 73,
-      "lengthKm": 1014.4,
+      "lengthKm": 1075.7,
       "bbox": [
         1.28992,
         8.05924,
         98.38915,
         103.85191
       ],
-      "sha256": "0c61a1d8eb3c0696280684f79b860c2b4325f77aee2851dbda38d71bbe487ba6"
+      "sha256": "2b2d4736594de1e808003e2b9ae136b77fba42757380c85c89b752e0c227bcd1"
     },
     {
       "id": "indonesien-komodo",
@@ -753,16 +753,16 @@
       "region": "southeast-asia",
       "kind": "sea",
       "file": "indonesien-komodo.json",
-      "bytes": 7531,
+      "bytes": 11082,
       "circleCount": 73,
-      "lengthKm": 1033.4,
+      "lengthKm": 1165.2,
       "bbox": [
         -8.695,
         -8.49595,
         115.21762,
         119.89356
       ],
-      "sha256": "663274797a62793bfad2b2b12e909dc23d354943c5e6b138286c3ee18f5cc1f9"
+      "sha256": "34fa7aa9d177fd825f7f33d11520322bed227dac0f66bac88e0e46564c38e691"
     },
     {
       "id": "ganges-indien",
@@ -773,16 +773,16 @@
       "region": "south-asia",
       "kind": "river",
       "file": "ganges-indien.json",
-      "bytes": 13112,
+      "bytes": 30800,
       "circleCount": 150,
-      "lengthKm": 683.1,
+      "lengthKm": 1058.4,
       "bbox": [
         22.57363,
         25.60932,
         83.00763,
         88.3251
       ],
-      "sha256": "70d5e573891142e26a73b0b4f016c51d9f4c5b575126c4d3af2a83efe106f7ab"
+      "sha256": "8ebf4564d595a3f8e5eb0b16cfce3bf76db35f6d3ee5e44127bebc16480d038e"
     },
     {
       "id": "australien-ostkueste",
@@ -793,16 +793,16 @@
       "region": "oceania",
       "kind": "sea",
       "file": "australien-ostkueste.json",
-      "bytes": 14003,
+      "bytes": 26497,
       "circleCount": 150,
-      "lengthKm": 4138.9,
+      "lengthKm": 4601,
       "bbox": [
         -33.86984,
         -16.92067,
         145.77219,
         153.0235
       ],
-      "sha256": "ce18cbbbcf9ce5e4a9a85438d2d47a58dcf41f9f71d1299e6894349fa9db521d"
+      "sha256": "97dec37ee9119406861754a93c3d95aafb12c5bcafdbfa7c2d27390735b23450"
     },
     {
       "id": "neuseeland-nordinsel",
@@ -813,16 +813,16 @@
       "region": "oceania",
       "kind": "sea",
       "file": "neuseeland-nordinsel.json",
-      "bytes": 8217,
+      "bytes": 14925,
       "circleCount": 80,
-      "lengthKm": 1135.4,
+      "lengthKm": 2202.8,
       "bbox": [
         -41.29093,
         -36.85209,
         174.00691,
         176.16806
       ],
-      "sha256": "d6b86c35fed8d32f7c773a2fad4ca7f1d013450e77de8e0af9ac715c9866f6d2"
+      "sha256": "dc51a76b7089e3b739a01815b26bd58aa5fbf32299f45b91e250bd84df620fcf"
     },
     {
       "id": "suedsee-tahiti",
@@ -833,16 +833,16 @@
       "region": "pacific",
       "kind": "sea",
       "file": "suedsee-tahiti.json",
-      "bytes": 4870,
+      "bytes": 6702,
       "circleCount": 39,
-      "lengthKm": 522.1,
+      "lengthKm": 526.1,
       "bbox": [
         -17.53738,
         -16.50652,
         -151.75143,
         -149.566
       ],
-      "sha256": "62a3f9fbe4830c4b279e5c2653eacbc405687619b3113691d45beeb1ba6c7bf9"
+      "sha256": "832b0f90a5903601f84744b0bee113d6b5f01ba1f55ee85dd45608cd3d6846d2"
     },
     {
       "id": "fidschi-inseln",
@@ -853,16 +853,16 @@
       "region": "pacific",
       "kind": "sea",
       "file": "fidschi-inseln.json",
-      "bytes": 4293,
+      "bytes": 6465,
       "circleCount": 38,
-      "lengthKm": 519.6,
+      "lengthKm": 610.8,
       "bbox": [
         -18.14159,
         -16.78022,
         177.44828,
         179.3329
       ],
-      "sha256": "f67441ab56553b2641ba4b052339bc1e295c5193df599f77825b9a58a15333fc"
+      "sha256": "17d06826400438078fea0a81e9dfb5c47bb235eca462d2dff44dd44031d5ba9e"
     },
     {
       "id": "afrika-westkueste",
@@ -873,16 +873,16 @@
       "region": "west-africa",
       "kind": "sea",
       "file": "afrika-westkueste.json",
-      "bytes": 13685,
+      "bytes": 34523,
       "circleCount": 150,
-      "lengthKm": 7478.7,
+      "lengthKm": 8268.9,
       "bbox": [
         -22.95576,
         28.12887,
         -17.44794,
         14.50711
       ],
-      "sha256": "57e1a61b3f15ebc66e1b19f58f773a298ddc3bfe695f19bf5522ece02abf20b6"
+      "sha256": "3a37982b24d117df227098742e4c73594bebcf6bf65610de88c46af185a680f1"
     },
     {
       "id": "suedafrika-kueste",
@@ -893,16 +893,16 @@
       "region": "southern-africa",
       "kind": "sea",
       "file": "suedafrika-kueste.json",
-      "bytes": 11649,
+      "bytes": 17325,
       "circleCount": 125,
-      "lengthKm": 1806.6,
+      "lengthKm": 2057.3,
       "bbox": [
         -33.99911,
         -25.96621,
         18.41722,
         32.56745
       ],
-      "sha256": "ec3f8a63e84f9bcc5a1d9c96483c976253ab584123518f537d3c53e5973f067e"
+      "sha256": "249b514f11cb3e38968a2d84081a1949ec932aea6ace25cd08d101b42b9b8262"
     },
     {
       "id": "madagaskar-ostafrika",
@@ -913,16 +913,16 @@
       "region": "east-africa",
       "kind": "sea",
       "file": "madagaskar-ostafrika.json",
-      "bytes": 13619,
+      "bytes": 21005,
       "circleCount": 150,
-      "lengthKm": 2773.3,
+      "lengthKm": 2865.9,
       "bbox": [
         -13.40541,
         -4.05052,
         39.20743,
         55.45236
       ],
-      "sha256": "804cad2ac2c78e003ef06f95f259743956b05551a2e4cca41090ad113152fe33"
+      "sha256": "52cc9d0f049503be6bc3f1c486406f79c69f3b081625d0fc58ad23d657cf408e"
     },
     {
       "id": "douro-portugal",
@@ -933,16 +933,16 @@
       "region": "western-europe",
       "kind": "river",
       "file": "douro-portugal.json",
-      "bytes": 4083,
+      "bytes": 6658,
       "circleCount": 36,
-      "lengthKm": 125.3,
+      "lengthKm": 153.3,
       "bbox": [
         41.08184,
         41.19105,
         -8.61035,
         -7.14241
       ],
-      "sha256": "209e170cbbdc6197fe2ec9a7144c69a203c4c7534667150f5cce919fb7eb2331"
+      "sha256": "b7a6f83c44c9cd58b2c37536ba66865879f83599b62e5eb31da6970606b1f282"
     },
     {
       "id": "rhone-frankreich",
@@ -953,16 +953,16 @@
       "region": "western-europe",
       "kind": "river",
       "file": "rhone-frankreich.json",
-      "bytes": 6364,
+      "bytes": 10898,
       "circleCount": 63,
-      "lengthKm": 234.7,
+      "lengthKm": 265.9,
       "bbox": [
         43.67762,
         45.75781,
         4.63097,
         4.87477
       ],
-      "sha256": "bc9a4d95ae6483a3ecdf3c1b48cd9dce5cc47d714a5ed403b17af832336d143b"
+      "sha256": "bbf7336e82d052747cb4c4125c8bbf524154342c951531a57e2a2014af320c65"
     },
     {
       "id": "seine-normandie",
@@ -973,16 +973,16 @@
       "region": "western-europe",
       "kind": "river",
       "file": "seine-normandie.json",
-      "bytes": 5190,
+      "bytes": 12367,
       "circleCount": 49,
-      "lengthKm": 178.6,
+      "lengthKm": 320,
       "bbox": [
         48.8535,
         49.44046,
         0.23389,
         2.34839
       ],
-      "sha256": "fa4a00f26aedc6f866b16c11f16f716844e3aed457671e9437ada151394ea090"
+      "sha256": "b3972e82391ea538d3b5f03ab6c3ab06c7ec1a4994ccf7b25dbd9f1c0ab2d872"
     },
     {
       "id": "mosel-deutschland",
@@ -993,16 +993,16 @@
       "region": "central-europe",
       "kind": "river",
       "file": "mosel-deutschland.json",
-      "bytes": 3576,
+      "bytes": 9169,
       "circleCount": 29,
-      "lengthKm": 100,
+      "lengthKm": 178.3,
       "bbox": [
         49.75962,
         50.35333,
         6.64419,
         7.5944
       ],
-      "sha256": "eedb98ad2854761a0419c23c55693fb1630147877dad8290f0efc748dd4f0796"
+      "sha256": "3929d800fc659f14c63f4dc0776cd73705a0761e9d2a24b6c7783bf808085b53"
     },
     {
       "id": "wolga-russland",
@@ -1013,16 +1013,16 @@
       "region": "eastern-europe",
       "kind": "river",
       "file": "wolga-russland.json",
-      "bytes": 13922,
+      "bytes": 35818,
       "circleCount": 150,
-      "lengthKm": 1178.2,
+      "lengthKm": 1656.7,
       "bbox": [
         53.19563,
         57.76792,
         37.61748,
         50.10149
       ],
-      "sha256": "dd33bed36e5feabc05a3de4d0a9f2a74084387ed1bacdc4873dfd3d4c753f84e"
+      "sha256": "3c9506a8f2983d5b5f07231d1ecce49ed83d756c370c40a9029f186539ba763e"
     },
     {
       "id": "nordkap-hurtigruten",
@@ -1033,16 +1033,16 @@
       "region": "northern-europe",
       "kind": "sea",
       "file": "nordkap-hurtigruten.json",
-      "bytes": 11569,
+      "bytes": 18446,
       "circleCount": 122,
-      "lengthKm": 1725.7,
+      "lengthKm": 2150.1,
       "bbox": [
         60.39431,
         70.98026,
         5.32592,
         30.0449
       ],
-      "sha256": "db794961af12926f4a01dd1d84e48a8221c6ea917089f2e7b0d42044aadf4efc"
+      "sha256": "92e4d59ee8699cc1afa1c452b6e973a5c8fc6703a760825c284e51f9eb4dbb68"
     }
   ]
 }
